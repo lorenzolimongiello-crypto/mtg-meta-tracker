@@ -3364,6 +3364,19 @@
 "type_line": "Creature — Cat Soldier",
 "uri": "https://scryfall.com/card/soc/132/ajanis-chosen"
 },
+"ajani's mantra": {
+"art": "front/d/e/de4da30d-5c72-4323-b305-7277038b4a05.jpg?1783941022",
+"artist": "James Paick",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/d/e/de4da30d-5c72-4323-b305-7277038b4a05.jpg?1783941022",
+"mana": "{1}{W}",
+"name": "Ajani's Mantra",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/ddh/22/ajanis-mantra"
+},
 "ajani's pridemate": {
 "art": "front/2/2/222c1a68-e34c-4103-b1be-17d4ceaef6ce.jpg?1783909088",
 "artist": "Kevin Sidharta",
@@ -19471,6 +19484,19 @@
 "type_line": "Creature — Vampire",
 "uri": "https://scryfall.com/card/ima/195/blood-baron-of-vizkopa"
 },
+"blood beckoning": {
+"art": "front/e/8/e88b1a28-b769-4e83-89c0-4197197ba29b.jpg?1783908741",
+"artist": "Cristi Balanescu",
+"cmc": 1.0,
+"colors": "B",
+"img": "front/e/8/e88b1a28-b769-4e83-89c0-4197197ba29b.jpg?1783908741",
+"mana": "{B}",
+"name": "Blood Beckoning",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/j25/405/blood-beckoning"
+},
 "blood celebrant": {
 "art": "front/8/0/805de325-6f14-4a52-bb85-f9a9545d82a4.jpg?1783944916",
 "artist": "Ben Thompson",
@@ -21706,6 +21732,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/bbd/56/bonus-round"
+},
+"book of mazarbul": {
+"art": "front/0/4/04dcef75-6f98-4233-ae32-6fe41724c8e0.jpg?1783916289",
+"artist": "Randy Gallegos",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/0/4/04dcef75-6f98-4233-ae32-6fe41724c8e0.jpg?1783916289",
+"mana": "{2}{R}",
+"name": "Book of Mazarbul",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment — Saga",
+"uri": "https://scryfall.com/card/ltr/116/book-of-mazarbul"
 },
 "book of rass": {
 "art": "front/7/5/7522bae1-f57e-4863-8c62-e335b1a7c747.jpg?1783941419",
@@ -28076,6 +28115,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/vow/190/cartographers-survey"
+},
+"cartouche of ambition": {
+"art": "front/e/6/e68b96b1-b75e-4ee1-a6d7-6545a34fef9b.jpg?1783936514",
+"artist": "Kieran Yanner",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/e/6/e68b96b1-b75e-4ee1-a6d7-6545a34fef9b.jpg?1783936514",
+"mana": "{2}{B}",
+"name": "Cartouche of Ambition",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura Cartouche",
+"uri": "https://scryfall.com/card/akh/83/cartouche-of-ambition"
 },
 "cartouche of knowledge": {
 "art": "front/d/6/d68158bf-07c1-43a6-b6e9-bf5f5614b95f.jpg?1783908775",
@@ -35721,6 +35773,19 @@
 "type_line": "Creature — Eldrazi",
 "uri": "https://scryfall.com/card/bfz/4/conduit-of-ruin"
 },
+"conduit of storms": {
+"art": "front/a/6/a60c3aa0-9c6b-4fb2-8ece-b9a02c64c1cf.jpg?1783908127",
+"artist": "Raymond Swanland",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/a/6/a60c3aa0-9c6b-4fb2-8ece-b9a02c64c1cf.jpg?1783908127",
+"mana": "{2}{R}",
+"name": "Conduit of Storms",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Werewolf Horror // Creature — Eldrazi Werewolf",
+"uri": "https://scryfall.com/card/inr/150/conduit-of-storms-conduit-of-emrakul"
+},
 "conduit of worlds": {
 "art": "front/8/3/8380eb8d-d1c3-4f96-b3b9-54845188c1d1.jpg?1783903232",
 "artist": "Le Vuong",
@@ -38853,6 +38918,19 @@
 "type": "Land",
 "type_line": "Land — Desert",
 "uri": "https://scryfall.com/card/otj/255/creosote-heath"
+},
+"crescent island temple": {
+"art": "front/0/4/04c85150-269e-4158-a1b9-bd11bc6b7d79.jpg?1783904960",
+"artist": "Luc Courtois",
+"cmc": 4.0,
+"colors": "R",
+"img": "front/0/4/04c85150-269e-4158-a1b9-bd11bc6b7d79.jpg?1783904960",
+"mana": "{3}{R}",
+"name": "Crescent Island Temple",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment — Shrine",
+"uri": "https://scryfall.com/card/tla/129/crescent-island-temple"
 },
 "crested sunmare": {
 "art": "front/7/3/732fa4c9-11da-4bdb-96af-aa37c74be25f.jpg?1783936066",
@@ -58328,6 +58406,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/trk/148/encounter-the-unknown"
 },
+"encouraging aviator": {
+"art": "front/7/2/72654b84-9902-41db-92ab-a3499c31221c.jpg?1783903694",
+"artist": "Oriana Menendez",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/7/2/72654b84-9902-41db-92ab-a3499c31221c.jpg?1783903694",
+"mana": "{2}{U}",
+"name": "Encouraging Aviator",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Bird Wizard // Instant",
+"uri": "https://scryfall.com/card/sos/46/encouraging-aviator-jump"
+},
 "encroach": {
 "art": "front/f/b/fbd48dac-0a1a-49c4-8daf-11972b990454.jpg?1783946073",
 "artist": "rk post & Mark Tedin",
@@ -70314,6 +70405,19 @@
 "type_line": "Land — Desert",
 "uri": "https://scryfall.com/card/otj/258/forlorn-flats"
 },
+"form of the dragon": {
+"art": "front/1/c/1cfc77f1-290a-4394-bc16-76f3659810f0.jpg?1783943969",
+"artist": "Carl Critchlow",
+"cmc": 7.0,
+"colors": "R",
+"img": "front/1/c/1cfc77f1-290a-4394-bc16-76f3659810f0.jpg?1783943969",
+"mana": "{4}{R}{R}{R}",
+"name": "Form of the Dragon",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/9ed/187/form-of-the-dragon"
+},
 "formidable commons": {
 "art": "front/e/6/e6ca6c3e-f145-42d6-8a17-90770c15afaf.jpg?1789556960",
 "artist": "Marco Gorlei",
@@ -72081,6 +72185,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/dom/94/fungal-infection"
+},
+"fungal plots": {
+"art": "front/c/c/cc306b05-d991-4048-8390-6f404268d249.jpg?1783908644",
+"artist": "Even Amundsen",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/c/c/cc306b05-d991-4048-8390-6f404268d249.jpg?1783908644",
+"mana": "{1}{G}",
+"name": "Fungal Plots",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/j25/658/fungal-plots"
 },
 "fungal reaches": {
 "art": "front/1/a/1a3580d6-345a-46ba-a327-0e924989d6b1.jpg?1783927751",
@@ -77867,6 +77984,45 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/j25/20/go-forth"
 },
+"go-shintai of ancient wars": {
+"art": "front/5/b/5b915e8d-b972-4ae1-a1c3-74d6623963c8.jpg?1783923866",
+"artist": "Johannes Voss",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/5/b/5b915e8d-b972-4ae1-a1c3-74d6623963c8.jpg?1783923866",
+"mana": "{2}{R}",
+"name": "Go-Shintai of Ancient Wars",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Enchantment Creature — Shrine",
+"uri": "https://scryfall.com/card/neo/144/go-shintai-of-ancient-wars"
+},
+"go-shintai of boundless vigor": {
+"art": "front/6/9/691016a1-8630-423c-9a57-061593d170fd.jpg?1783923848",
+"artist": "Johannes Voss",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/6/9/691016a1-8630-423c-9a57-061593d170fd.jpg?1783923848",
+"mana": "{1}{G}",
+"name": "Go-Shintai of Boundless Vigor",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Enchantment Creature — Shrine",
+"uri": "https://scryfall.com/card/neo/187/go-shintai-of-boundless-vigor"
+},
+"go-shintai of hidden cruelty": {
+"art": "front/4/5/45e1ff1e-916b-4455-84cb-4125a79d76de.jpg?1783923886",
+"artist": "Johannes Voss",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/4/5/45e1ff1e-916b-4455-84cb-4125a79d76de.jpg?1783923886",
+"mana": "{3}{B}",
+"name": "Go-Shintai of Hidden Cruelty",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Enchantment Creature — Shrine",
+"uri": "https://scryfall.com/card/neo/97/go-shintai-of-hidden-cruelty"
+},
 "go-shintai of life's origin": {
 "art": "front/9/4/9476fe67-d2d3-4835-8ba6-2a17d18cc141.jpg?1783923985",
 "artist": "Alexander Mokhov",
@@ -77879,6 +78035,32 @@
 "type": "Creature",
 "type_line": "Legendary Enchantment Creature — Shrine",
 "uri": "https://scryfall.com/card/nec/37/go-shintai-of-lifes-origin"
+},
+"go-shintai of lost wisdom": {
+"art": "front/7/e/7ec1192c-25b8-4975-ae6c-86be28ac1840.jpg?1783923903",
+"artist": "Johannes Voss",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/7/e/7ec1192c-25b8-4975-ae6c-86be28ac1840.jpg?1783923903",
+"mana": "{1}{U}",
+"name": "Go-Shintai of Lost Wisdom",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Enchantment Creature — Shrine",
+"uri": "https://scryfall.com/card/neo/55/go-shintai-of-lost-wisdom"
+},
+"go-shintai of shared purpose": {
+"art": "front/0/a/0ab91962-ebad-46f6-9f90-7477c224d93d.jpg?1783923924",
+"artist": "Johannes Voss",
+"cmc": 4.0,
+"colors": "W",
+"img": "front/0/a/0ab91962-ebad-46f6-9f90-7477c224d93d.jpg?1783923924",
+"mana": "{3}{W}",
+"name": "Go-Shintai of Shared Purpose",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Enchantment Creature — Shrine",
+"uri": "https://scryfall.com/card/neo/14/go-shintai-of-shared-purpose"
 },
 "goatnap": {
 "art": "front/7/d/7d8dbec5-ae71-4f82-898a-b930ec677403.jpg?1783904445",
@@ -80869,6 +81051,19 @@
 "type": "Creature",
 "type_line": "Creature — Zombie",
 "uri": "https://scryfall.com/card/mic/120/gravespawn-sovereign"
+},
+"gravestorm": {
+"art": "front/5/e/5e273b71-85ca-49d2-ba96-70cc0ae8d718.jpg?1783945245",
+"artist": "Alex Horley-Orlandelli",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/5/e/5e273b71-85ca-49d2-ba96-70cc0ae8d718.jpg?1783945245",
+"mana": "{B}{B}{B}",
+"name": "Gravestorm",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/ody/141/gravestorm"
 },
 "gravewaker": {
 "art": "front/d/3/d3c5eb7a-abb2-46bd-8fbd-19af63e70c9c.jpg?1783930423",
@@ -89359,6 +89554,58 @@
 "type_line": "Legendary Creature — Human Monk // Legendary Enchantment",
 "uri": "https://scryfall.com/card/sok/103/homura-human-ascendant-homuras-essence"
 },
+"honden of cleansing fire": {
+"art": "front/9/3/93c3a75d-7cae-4199-8e87-915ebb439b62.jpg?1783937632",
+"artist": "Greg Staples",
+"cmc": 4.0,
+"colors": "W",
+"img": "front/9/3/93c3a75d-7cae-4199-8e87-915ebb439b62.jpg?1783937632",
+"mana": "{3}{W}",
+"name": "Honden of Cleansing Fire",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment — Shrine",
+"uri": "https://scryfall.com/card/ema/13/honden-of-cleansing-fire"
+},
+"honden of infinite rage": {
+"art": "front/1/7/174bcea4-4e9c-4de5-b001-6a9df2242e37.jpg?1783937580",
+"artist": "John Avon",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/1/7/174bcea4-4e9c-4de5-b001-6a9df2242e37.jpg?1783937580",
+"mana": "{2}{R}",
+"name": "Honden of Infinite Rage",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment — Shrine",
+"uri": "https://scryfall.com/card/ema/134/honden-of-infinite-rage"
+},
+"honden of life's web": {
+"art": "front/7/6/766562f1-63b2-41d3-b76d-a31bac70fa89.jpg?1783937564",
+"artist": "Rob Alexander",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/7/6/766562f1-63b2-41d3-b76d-a31bac70fa89.jpg?1783937564",
+"mana": "{4}{G}",
+"name": "Honden of Life's Web",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment — Shrine",
+"uri": "https://scryfall.com/card/ema/172/honden-of-lifes-web"
+},
+"honden of night's reach": {
+"art": "front/1/3/135b6adb-5c9c-4852-8c2a-c6f6d9bf96b1.jpg?1783937597",
+"artist": "Jim Nelson",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/1/3/135b6adb-5c9c-4852-8c2a-c6f6d9bf96b1.jpg?1783937597",
+"mana": "{3}{B}",
+"name": "Honden of Night's Reach",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment — Shrine",
+"uri": "https://scryfall.com/card/ema/91/honden-of-nights-reach"
+},
 "honden of seeing winds": {
 "art": "front/9/7/97ffdaad-7b35-4256-9da1-0befc6bd86f4.jpg?1783937614",
 "artist": "Martina Pilcerova",
@@ -92790,6 +93037,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/dmu/54/impede-momentum"
+},
+"impending disaster": {
+"art": "front/4/4/44497303-9686-4810-bf0f-876dd9696cab.jpg?1783946235",
+"artist": "Pete Venters",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/4/4/44497303-9686-4810-bf0f-876dd9696cab.jpg?1783946235",
+"mana": "{1}{R}",
+"name": "Impending Disaster",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/ulg/82/impending-disaster"
 },
 "impending flux": {
 "art": "front/9/8/98cc159d-74f7-41fe-a866-c18d96219794.jpg?1783914651",
@@ -96366,6 +96626,19 @@
 "type_line": "Creature — Angel",
 "uri": "https://scryfall.com/card/ody/288/iridescent-angel"
 },
+"iridescent drake": {
+"art": "front/5/c/5c99c962-aa33-4e19-96b2-7a05b97d06d4.jpg?1783933841",
+"artist": "Donato Giancola",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/5/c/5c99c962-aa33-4e19-96b2-7a05b97d06d4.jpg?1783933841",
+"mana": "{3}{U}",
+"name": "Iridescent Drake",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Drake",
+"uri": "https://scryfall.com/card/uma/59/iridescent-drake"
+},
 "iridescent hornbeetle": {
 "art": "front/2/1/214ef641-b08c-42d0-94a5-3054fa7fcebc.jpg?1783929341",
 "artist": "Simon Dominic",
@@ -97860,6 +98133,19 @@
 "type": "Creature",
 "type_line": "Creature — Plant",
 "uri": "https://scryfall.com/card/tdc/260/jaddi-offshoot"
+},
+"jade mage": {
+"art": "front/9/9/995140fa-dc1f-4b75-9cea-079ea03c485f.jpg?1783915629",
+"artist": "Milivoj Ćeran",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/9/9/995140fa-dc1f-4b75-9cea-079ea03c485f.jpg?1783915629",
+"mana": "{1}{G}",
+"name": "Jade Mage",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Human Shaman",
+"uri": "https://scryfall.com/card/cmm/298/jade-mage"
 },
 "jade orb of dragonkind": {
 "art": "front/1/b/1b32bae4-65e4-4bdb-8bc5-b98a5aac1568.jpg?1783922712",
@@ -110053,6 +110339,19 @@
 "type_line": "Artifact Creature — Book Illusion",
 "uri": "https://scryfall.com/card/fra/172/living-library"
 },
+"living lightning": {
+"art": "front/0/1/010d93c7-4764-4271-9765-fde1d79f46a0.jpg?1783912536",
+"artist": "Caio Monteiro",
+"cmc": 4.0,
+"colors": "R",
+"img": "front/0/1/010d93c7-4764-4271-9765-fde1d79f46a0.jpg?1783912536",
+"mana": "{3}{R}",
+"name": "Living Lightning",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Elemental Shaman",
+"uri": "https://scryfall.com/card/clu/142/living-lightning"
+},
 "living lore": {
 "art": "front/1/5/15b137fb-3f90-4a44-a225-cff5ca153190.jpg?1783927564",
 "artist": "Jason Felix",
@@ -110936,6 +111235,19 @@
 "type": "Creature",
 "type_line": "Creature — Dog",
 "uri": "https://scryfall.com/card/hob/1/long-bodied-grey-dog"
+},
+"long-lost lances": {
+"art": "front/c/1/c1d49a74-231a-4d38-abfe-3e9b4afff9c2.jpg?1784377219",
+"artist": "Marta Nael",
+"cmc": 2.0,
+"colors": "",
+"img": "front/c/1/c1d49a74-231a-4d38-abfe-3e9b4afff9c2.jpg?1784377219",
+"mana": "{2}",
+"name": "Long-Lost Lances",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact — Equipment",
+"uri": "https://scryfall.com/card/hoc/7/long-lost-lances"
 },
 "long-range sensor": {
 "art": "front/7/b/7bc56147-9920-401d-8e4e-93d497e8b67a.jpg?1783906066",
@@ -127925,6 +128237,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Human Detective",
 "uri": "https://scryfall.com/card/mkc/4/nelly-borca-impulsive-accuser"
+},
+"nemata, grove guardian": {
+"art": "front/d/6/d60e3465-46ae-486f-8deb-6e2f1ac71a1b.jpg?1783915626",
+"artist": "John Avon",
+"cmc": 6.0,
+"colors": "G",
+"img": "front/d/6/d60e3465-46ae-486f-8deb-6e2f1ac71a1b.jpg?1783915626",
+"mana": "{4}{G}{G}",
+"name": "Nemata, Grove Guardian",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Creature — Treefolk",
+"uri": "https://scryfall.com/card/cmm/307/nemata-grove-guardian"
 },
 "nemata, primeval warden": {
 "art": "front/a/d/adcd556d-351f-4faf-9456-0e47def69a69.jpg?1783921281",
@@ -147127,6 +147452,19 @@
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/dft/239/racers-scoreboard"
 },
+"rack and ruin": {
+"art": "front/a/4/a46e8f6a-3a1a-4c30-9348-4b31882267eb.jpg?1783946233",
+"artist": "Donato Giancola",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/a/4/a46e8f6a-3a1a-4c30-9348-4b31882267eb.jpg?1783946233",
+"mana": "{2}{R}",
+"name": "Rack and Ruin",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/ulg/89/rack-and-ruin"
+},
 "rackling": {
 "art": "front/1/0/10f82f2e-a6db-491b-b253-82c34cd6c940.jpg?1783945808",
 "artist": "D. Alexander Gregory",
@@ -160411,6 +160749,45 @@
 "type_line": "Legendary Enchantment — Shrine",
 "uri": "https://scryfall.com/card/m21/203/sanctum-of-fruitful-harvest"
 },
+"sanctum of shattered heights": {
+"art": "front/4/8/482ae7f4-3950-4766-8392-eea753e29426.jpg?1783930686",
+"artist": "Johannes Voss",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/4/8/482ae7f4-3950-4766-8392-eea753e29426.jpg?1783930686",
+"mana": "{2}{R}",
+"name": "Sanctum of Shattered Heights",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment — Shrine",
+"uri": "https://scryfall.com/card/m21/157/sanctum-of-shattered-heights"
+},
+"sanctum of stone fangs": {
+"art": "front/d/1/d1439412-618c-483d-89b9-5ea37f0f1edc.jpg?1783930700",
+"artist": "Johannes Voss",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/d/1/d1439412-618c-483d-89b9-5ea37f0f1edc.jpg?1783930700",
+"mana": "{1}{B}",
+"name": "Sanctum of Stone Fangs",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment — Shrine",
+"uri": "https://scryfall.com/card/m21/120/sanctum-of-stone-fangs"
+},
+"sanctum of tranquil light": {
+"art": "front/3/4/34a5478a-1a2c-4117-b543-da083ed2b562.jpg?1783930735",
+"artist": "Johannes Voss",
+"cmc": 1.0,
+"colors": "W",
+"img": "front/3/4/34a5478a-1a2c-4117-b543-da083ed2b562.jpg?1783930735",
+"mana": "{W}",
+"name": "Sanctum of Tranquil Light",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment — Shrine",
+"uri": "https://scryfall.com/card/m21/33/sanctum-of-tranquil-light"
+},
 "sanctum of ugin": {
 "art": "front/8/6/86798d03-9f2d-46bd-a660-13c8dd5535ce.jpg?1783938173",
 "artist": "James Paick",
@@ -161385,6 +161762,19 @@
 "type": "Creature",
 "type_line": "Creature — Satyr",
 "uri": "https://scryfall.com/card/trc/469/satyr-wayfinder"
+},
+"saurian symbiote": {
+"art": "front/b/3/b32224ef-cfd4-42ef-857a-24386590c360.jpg?1783908864",
+"artist": "Aldo Domínguez",
+"cmc": 4.0,
+"colors": "G",
+"img": "front/b/3/b32224ef-cfd4-42ef-857a-24386590c360.jpg?1783908864",
+"mana": "{3}{G}",
+"name": "Saurian Symbiote",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Fungus Dinosaur",
+"uri": "https://scryfall.com/card/j25/23/saurian-symbiote"
 },
 "sauron's ransom": {
 "art": "front/6/b/6b98850c-ad69-42da-b91a-8dc5e226c444.jpg?1783916244",
@@ -169576,6 +169966,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/mm2/95/shrivel"
 },
+"shroofus sproutsire": {
+"art": "front/d/2/d29839f0-afe0-4caa-9628-655738aecce4.jpg?1783908855",
+"artist": "Yukihiro Maruo",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/d/2/d29839f0-afe0-4caa-9628-655738aecce4.jpg?1783908855",
+"mana": "{2}{G}",
+"name": "Shroofus Sproutsire",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Saproling",
+"uri": "https://scryfall.com/card/j25/54/shroofus-sproutsire"
+},
 "shrouded lore": {
 "art": "front/a/2/a26bf956-90eb-4221-a8e0-c8414d819072.jpg?1783943150",
 "artist": "Kev Walker",
@@ -173190,6 +173593,19 @@
 "type_line": "Legendary Creature — Fungus",
 "uri": "https://scryfall.com/card/cmm/356/slimefoot-the-stowaway"
 },
+"slimy piper": {
+"art": "front/e/8/e89dd05a-e21e-4252-ba18-9f3329c6d4dd.jpg?1783908863",
+"artist": "Borja Pindado",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/e/8/e89dd05a-e21e-4252-ba18-9f3329c6d4dd.jpg?1783908863",
+"mana": "{1}{G}",
+"name": "Slimy Piper",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Fungus Bard",
+"uri": "https://scryfall.com/card/j25/25/slimy-piper"
+},
 "sling-gang lieutenant": {
 "art": "front/f/8/f82aec21-441b-4fcd-b666-61723bd79531.jpg?1783933120",
 "artist": "Craig J Spearing",
@@ -175582,6 +175998,19 @@
 "type_line": "Enchantment — Aura",
 "uri": "https://scryfall.com/card/me2/112/soul-kiss"
 },
+"soul link": {
+"art": "front/4/2/425e0ca4-8592-4802-b7c4-6e3323edd78c.jpg?1783945331",
+"artist": "Jeff Easley",
+"cmc": 3.0,
+"colors": "BW",
+"img": "front/4/2/425e0ca4-8592-4802-b7c4-6e3323edd78c.jpg?1783945331",
+"mana": "{1}{W}{B}",
+"name": "Soul Link",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/apc/120/soul-link"
+},
 "soul manipulation": {
 "art": "front/8/c/8c052464-0e9c-4ac6-af50-ef81711972c8.jpg?1783929455",
 "artist": "Carl Critchlow",
@@ -176192,6 +176621,19 @@
 "type": "Creature",
 "type_line": "Creature — Snake Spirit Avatar",
 "uri": "https://scryfall.com/card/tmt/78/south-wind-avatar"
+},
+"southern air temple": {
+"art": "front/5/c/5c172f9b-2184-4736-9f90-74ce08596292.jpg?1783904994",
+"artist": "Salvatorre Zee Yazzie",
+"cmc": 4.0,
+"colors": "W",
+"img": "front/5/c/5c172f9b-2184-4736-9f90-74ce08596292.jpg?1783904994",
+"mana": "{3}{W}",
+"name": "Southern Air Temple",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment — Shrine",
+"uri": "https://scryfall.com/card/tla/36/southern-air-temple"
 },
 "souvenir snatcher": {
 "art": "front/f/7/f7845c68-ab08-4fb3-a1af-167ba6c8b82a.jpg?1783931219",
@@ -179142,6 +179584,19 @@
 "type_line": "Creature — Spider",
 "uri": "https://scryfall.com/card/eld/176/sporecap-spider"
 },
+"sporecrown thallid": {
+"art": "front/c/7/c777a938-c413-4eb5-a5fe-c1710dc18ab0.jpg?1783908618",
+"artist": "Bram Sels",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/c/7/c777a938-c413-4eb5-a5fe-c1710dc18ab0.jpg?1783908618",
+"mana": "{1}{G}",
+"name": "Sporecrown Thallid",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Fungus",
+"uri": "https://scryfall.com/card/j25/718/sporecrown-thallid"
+},
 "sporemound": {
 "art": "front/9/0/90594c9c-95a5-4d3c-9005-863fa710cdbd.jpg?1783908620",
 "artist": "Svetlin Velinov",
@@ -179154,6 +179609,19 @@
 "type": "Creature",
 "type_line": "Creature — Fungus",
 "uri": "https://scryfall.com/card/j25/719/sporemound"
+},
+"sporesower thallid": {
+"art": "front/b/a/babc8043-bfed-45e3-9d04-1967534f77b2.jpg?1783927771",
+"artist": "Ron Spencer",
+"cmc": 4.0,
+"colors": "G",
+"img": "front/b/a/babc8043-bfed-45e3-9d04-1967534f77b2.jpg?1783927771",
+"mana": "{2}{G}{G}",
+"name": "Sporesower Thallid",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Fungus",
+"uri": "https://scryfall.com/card/tsr/231/sporesower-thallid"
 },
 "sporeweb weaver": {
 "art": "front/e/6/e6ab63c8-0adc-4d74-aee5-a58ce5c0dad8.jpg?1783930666",
@@ -179193,6 +179661,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Aura",
 "uri": "https://scryfall.com/card/dsk/117/sporogenic-infection"
+},
+"sporoloth ancient": {
+"art": "front/5/7/57a96041-1b20-464e-9119-93c19675ac46.jpg?1783927770",
+"artist": "James Kei",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/5/7/57a96041-1b20-464e-9119-93c19675ac46.jpg?1783927770",
+"mana": "{3}{G}{G}",
+"name": "Sporoloth Ancient",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Fungus",
+"uri": "https://scryfall.com/card/tsr/232/sporoloth-ancient"
 },
 "spot, felis catus": {
 "art": "front/c/c/ccdc8c1a-68ba-4498-a336-13676d8de107.jpg?1792508380",
@@ -184900,6 +185381,19 @@
 "type": "Creature",
 "type_line": "Creature — Angel",
 "uri": "https://scryfall.com/card/afc/74/sunblast-angel"
+},
+"sunbond": {
+"art": "front/9/f/9f14bbff-8a3c-4aa0-a5aa-0dd6cb23b2a3.jpg?1783939574",
+"artist": "Noah Bradley",
+"cmc": 4.0,
+"colors": "W",
+"img": "front/9/f/9f14bbff-8a3c-4aa0-a5aa-0dd6cb23b2a3.jpg?1783939574",
+"mana": "{3}{W}",
+"name": "Sunbond",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/bng/28/sunbond"
 },
 "suncleanser": {
 "art": "front/3/6/3644df41-b690-4581-ac7d-c85cec75411f.jpg?1783934596",
@@ -192284,6 +192778,45 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Human Cleric",
 "uri": "https://scryfall.com/card/tdc/306/thalisse-reverent-medium"
+},
+"thallid": {
+"art": "front/6/9/69d20d28-76e9-4e6e-95c3-f88c51dfabfd.jpg?1783939970",
+"artist": "Trevor Claxton",
+"cmc": 1.0,
+"colors": "G",
+"img": "front/6/9/69d20d28-76e9-4e6e-95c3-f88c51dfabfd.jpg?1783939970",
+"mana": "{G}",
+"name": "Thallid",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Fungus",
+"uri": "https://scryfall.com/card/mma/167/thallid"
+},
+"thallid germinator": {
+"art": "front/7/9/799e835b-98ad-41b2-a8a9-a7c661efd86f.jpg?1783927768",
+"artist": "Tom Wänerstrand",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/7/9/799e835b-98ad-41b2-a8a9-a7c661efd86f.jpg?1783927768",
+"mana": "{2}{G}",
+"name": "Thallid Germinator",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Fungus",
+"uri": "https://scryfall.com/card/tsr/236/thallid-germinator"
+},
+"thallid shell-dweller": {
+"art": "front/9/e/9e1fd5ff-79a2-43d9-bd69-94be175d19b4.jpg?1783927768",
+"artist": "Carl Critchlow",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/9/e/9e1fd5ff-79a2-43d9-bd69-94be175d19b4.jpg?1783927768",
+"mana": "{1}{G}",
+"name": "Thallid Shell-Dweller",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Fungus",
+"uri": "https://scryfall.com/card/tsr/237/thallid-shell-dweller"
 },
 "thancred waters": {
 "art": "front/c/c/cc74ea74-05cf-4a33-84df-94ec34e816fe.jpg?1783906364",
@@ -212643,6 +213176,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/pcy/133/vitalizing-wind"
 },
+"vitaspore thallid": {
+"art": "front/c/a/cad14bc9-b90e-48e0-9e72-173874dab6bc.jpg?1783943138",
+"artist": "Christopher Moeller",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/c/a/cad14bc9-b90e-48e0-9e72-173874dab6bc.jpg?1783943138",
+"mana": "{1}{G}",
+"name": "Vitaspore Thallid",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Fungus",
+"uri": "https://scryfall.com/card/plc/143/vitaspore-thallid"
+},
 "vito, thorn of the dusk rose": {
 "art": "front/5/d/5deb74ff-15df-4894-b074-9a98731bd2c0.jpg?1783908850",
 "artist": "Susumu Kuroi",
@@ -220352,6 +220898,19 @@
 "type_line": "Creature — Human Peasant",
 "uri": "https://scryfall.com/card/tle/221/wolf-cove-villager"
 },
+"wolf-skull shaman": {
+"art": "front/8/0/804ef999-0d44-420e-ad0c-a6dcf8e9c392.jpg?1783942775",
+"artist": "Jim Murray",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/8/0/804ef999-0d44-420e-ad0c-a6dcf8e9c392.jpg?1783942775",
+"mana": "{1}{G}",
+"name": "Wolf-Skull Shaman",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Elf Shaman",
+"uri": "https://scryfall.com/card/mor/140/wolf-skull-shaman"
+},
 "wolfbitten captive": {
 "art": "front/1/3/1303e02a-ef69-4817-bca5-02c74774b811.jpg?1783940805",
 "artist": "Zoltan Boros",
@@ -220741,6 +221300,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/ons/244/words-of-war"
+},
+"words of waste": {
+"art": "front/d/2/d2dcb8ed-23e7-4cee-9f43-042232c6035a.jpg?1783945061",
+"artist": "Jerry Tiritilli",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/d/2/d2dcb8ed-23e7-4cee-9f43-042232c6035a.jpg?1783945061",
+"mana": "{2}{B}",
+"name": "Words of Waste",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/ons/182/words-of-waste"
 },
 "words of wilding": {
 "art": "front/f/d/fdb9565f-5b09-4127-b169-3146079dab84.jpg?1783945032",
