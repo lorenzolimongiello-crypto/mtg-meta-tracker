@@ -15675,6 +15675,19 @@
 "type_line": "Creature — Goblin",
 "uri": "https://scryfall.com/card/wwk/72/bazaar-trader"
 },
+"be'lakor, the dark master": {
+"art": "front/6/2/62b6ecb2-ac7e-4528-b53c-2cb4f1e38349.jpg?1783920950",
+"artist": "Daarken",
+"cmc": 6.0,
+"colors": "BRU",
+"img": "front/6/2/62b6ecb2-ac7e-4528-b53c-2cb4f1e38349.jpg?1783920950",
+"mana": "{3}{U}{B}{R}",
+"name": "Be'lakor, the Dark Master",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Legendary Creature — Demon Noble",
+"uri": "https://scryfall.com/card/40k/6/belakor-the-dark-master"
+},
 "beacon bolt": {
 "art": "front/3/9/39c9e4b5-364b-4c0b-bb47-266563a6abf2.jpg?1783934142",
 "artist": "Titus Lunter",
@@ -24723,6 +24736,19 @@
 "type_line": "Legendary Creature — Human Ally",
 "uri": "https://scryfall.com/card/c16/30/bruse-tarl-boorish-herder"
 },
+"bruse tarl, roving rancher": {
+"art": "front/2/8/286c55c2-dcc1-4e87-a83f-9981d28ab62d.jpg?1783911798",
+"artist": "Forrest Imel",
+"cmc": 4.0,
+"colors": "RW",
+"img": "front/2/8/286c55c2-dcc1-4e87-a83f-9981d28ab62d.jpg?1783911798",
+"mana": "{2}{R}{W}",
+"name": "Bruse Tarl, Roving Rancher",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Warrior",
+"uri": "https://scryfall.com/card/otj/198/bruse-tarl-roving-rancher"
+},
 "brush off": {
 "art": "front/1/5/151eab82-d20f-433b-b3bb-1d44e2871d5c.jpg?1783903697",
 "artist": "Genel Jumalon",
@@ -30338,6 +30364,19 @@
 "type": "Creature",
 "type_line": "Creature — Elemental",
 "uri": "https://scryfall.com/card/m21/136/chandras-incinerator"
+},
+"chandra's pyreling": {
+"art": "front/e/7/e7744fcf-2336-489d-bc05-f3fce78713a9.jpg?1783930694",
+"artist": "Josu Hernaiz",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/e/7/e7744fcf-2336-489d-bc05-f3fce78713a9.jpg?1783930694",
+"mana": "{1}{R}",
+"name": "Chandra's Pyreling",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Elemental Lizard",
+"uri": "https://scryfall.com/card/m21/138/chandras-pyreling"
 },
 "chandra's pyrohelix": {
 "art": "front/1/c/1c482f51-9222-4e9e-a9fd-bb14a0afe156.jpg?1783933431",
@@ -58328,6 +58367,19 @@
 "type_line": "Legendary Creature — Merfolk Wizard",
 "uri": "https://scryfall.com/card/eoc/71/emry-lurker-of-the-loch"
 },
+"enchanted evening": {
+"art": "front/5/0/5033a7b0-39b0-4c49-b332-7ea62d85455d.jpg?1783942737",
+"artist": "Rebecca Guay",
+"cmc": 5.0,
+"colors": "UW",
+"img": "front/5/0/5033a7b0-39b0-4c49-b332-7ea62d85455d.jpg?1783942737",
+"mana": "{3}{W/U}{W/U}",
+"name": "Enchanted Evening",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/shm/140/enchanted-evening"
+},
 "enchanted river's grasp": {
 "art": "front/a/d/ad40a4b9-9fab-49c1-8e9f-6e0776966833.jpg?1785497045",
 "artist": "Javier Charro",
@@ -62591,6 +62643,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Rogue",
 "uri": "https://scryfall.com/card/snc/12/extraction-specialist"
+},
+"extractor demon": {
+"art": "front/c/8/c8d09723-3729-44b7-8f3d-3de47c135849.jpg?1783934758",
+"artist": "Carl Critchlow",
+"cmc": 6.0,
+"colors": "B",
+"img": "front/c/8/c8d09723-3729-44b7-8f3d-3de47c135849.jpg?1783934758",
+"mana": "{4}{B}{B}",
+"name": "Extractor Demon",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Demon",
+"uri": "https://scryfall.com/card/cm2/62/extractor-demon"
 },
 "extraordinary journey": {
 "art": "front/a/6/a69fb480-a9fc-4f09-ac4e-3ce52c485ea9.jpg?1783915121",
@@ -82053,6 +82118,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/ddr/51/grim-discovery"
 },
+"grim feast": {
+"art": "front/a/6/a69dc4ac-7354-465e-b859-d8556f3b1498.jpg?1783947053",
+"artist": "Mike Kimble",
+"cmc": 3.0,
+"colors": "BG",
+"img": "front/a/6/a69dc4ac-7354-465e-b859-d8556f3b1498.jpg?1783947053",
+"mana": "{1}{B}{G}",
+"name": "Grim Feast",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/mir/265/grim-feast"
+},
 "grim flayer": {
 "art": "front/b/2/b29e5af4-feb6-485a-a631-bfc42fa1b13a.jpg?1783909593",
 "artist": "Mathias Kollros",
@@ -83157,6 +83235,19 @@
 "type": "Creature",
 "type_line": "Creature — Troll Wizard",
 "uri": "https://scryfall.com/card/soc/271/guardian-augmenter"
+},
+"guardian beast": {
+"art": "front/6/8/68f362bb-6391-49de-bce6-2682ec100b6b.jpg?1783941446",
+"artist": "Ken Meyer, Jr.",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/6/8/68f362bb-6391-49de-bce6-2682ec100b6b.jpg?1783941446",
+"mana": "{3}{B}",
+"name": "Guardian Beast",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Beast",
+"uri": "https://scryfall.com/card/me4/85/guardian-beast"
 },
 "guardian gladewalker": {
 "art": "front/5/8/587eed42-5111-4161-9af5-bf76556c542a.jpg?1783928212",
@@ -87630,6 +87721,19 @@
 "type_line": "Creature — Merfolk Warrior",
 "uri": "https://scryfall.com/card/lcc/158/herald-of-secret-streams"
 },
+"herald of slaanesh": {
+"art": "front/0/4/04a1852a-9b23-4834-852e-b018df88f497.jpg?1783920889",
+"artist": "Alexander Mokhov",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/0/4/04a1852a-9b23-4834-852e-b018df88f497.jpg?1783920889",
+"mana": "{2}{R}",
+"name": "Herald of Slaanesh",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Demon",
+"uri": "https://scryfall.com/card/40k/77/herald-of-slaanesh"
+},
 "herald of the host": {
 "art": "front/e/8/e8d57d75-275d-45c8-85f4-aab230af35b2.jpg?1783915721",
 "artist": "Nils Hamm",
@@ -88032,6 +88136,19 @@
 "type": "Artifact",
 "type_line": "Legendary Artifact",
 "uri": "https://scryfall.com/card/dmc/185/heroes-podium"
+},
+"heroes' reunion": {
+"art": "front/9/9/99b56515-f688-495c-b721-2b9abc6628c2.jpg?1783940338",
+"artist": "Howard Lyon",
+"cmc": 2.0,
+"colors": "GW",
+"img": "front/9/9/99b56515-f688-495c-b721-2b9abc6628c2.jpg?1783940338",
+"mana": "{G}{W}",
+"name": "Heroes' Reunion",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/rtr/168/heroes-reunion"
 },
 "heroic feast": {
 "art": "front/3/2/32d05c3d-cf03-492e-a956-2e77c36e36c4.jpg?1783902917",
@@ -102723,6 +102840,19 @@
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/dsk/251/keys-to-the-house"
 },
+"khabal ghoul": {
+"art": "front/9/8/98f443cb-55bb-4e83-826a-98261287bfd3.jpg?1783942950",
+"artist": "Douglas Shuler",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/9/8/98f443cb-55bb-4e83-826a-98261287bfd3.jpg?1783942950",
+"mana": "{2}{B}",
+"name": "Khabál Ghoul",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Zombie",
+"uri": "https://scryfall.com/card/me1/75/khab%C3%A1l-ghoul"
+},
 "khalni ambush": {
 "art": "front/9/9/99535539-aa73-41ed-86ab-21c97b92620d.jpg?1783929343",
 "artist": "Grzegorz Rutkowski",
@@ -109299,6 +109429,19 @@
 "type_line": "Legendary Creature — Fox Advisor",
 "uri": "https://scryfall.com/card/neo/25/light-paws-emperors-voice"
 },
+"lightfoot rogue": {
+"art": "front/9/f/9f88de61-8dee-46b3-91b2-d4cdb4db36bf.jpg?1783926492",
+"artist": "Michele Parisi",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/9/f/9f88de61-8dee-46b3-91b2-d4cdb4db36bf.jpg?1783926492",
+"mana": "{1}{B}",
+"name": "Lightfoot Rogue",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Halfling Rogue",
+"uri": "https://scryfall.com/card/afr/111/lightfoot-rogue"
+},
 "lightfoot technique": {
 "art": "front/b/a/baac1a41-d44d-4184-9147-b4233e73de65.jpg?1783907413",
 "artist": "Craig J Spearing",
@@ -115380,6 +115523,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/dsk/189/manifest-dread"
+},
+"manifold insights": {
+"art": "front/e/9/e9c67dc7-dee8-4e62-bf4e-a371f1688975.jpg?1783934765",
+"artist": "Tommy Arnold",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/e/9/e9c67dc7-dee8-4e62-bf4e-a371f1688975.jpg?1783934765",
+"mana": "{2}{U}",
+"name": "Manifold Insights",
+"rarity": "rare",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/cm2/44/manifold-insights"
 },
 "manifold key": {
 "art": "front/0/f/0f5a15cd-a359-48c9-9280-ce139f1fb061.jpg?1783922673",
@@ -142863,6 +143019,19 @@
 "type_line": "Artifact — Equipment",
 "uri": "https://scryfall.com/card/sld/2450/pre-war-formalwear"
 },
+"preacher": {
+"art": "front/d/8/d8e6f74c-0c69-4b83-ba4e-4470f50c1fb4.jpg?1783942963",
+"artist": "Quinton Hoover",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/d/8/d8e6f74c-0c69-4b83-ba4e-4470f50c1fb4.jpg?1783942963",
+"mana": "{1}{W}{W}",
+"name": "Preacher",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Human Cleric",
+"uri": "https://scryfall.com/card/me1/24/preacher"
+},
 "preacher of the schism": {
 "art": "front/8/9/89345f55-2b32-4356-945a-d56dded39909.jpg?1783913774",
 "artist": "Donato Giancola",
@@ -150403,6 +150572,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/fin/195/reach-the-horizon"
 },
+"reach through mists": {
+"art": "front/0/b/0b6d5d29-4f38-4229-ac50-c4fa97fcc536.jpg?1783936579",
+"artist": "Anthony S. Waters",
+"cmc": 1.0,
+"colors": "U",
+"img": "front/0/b/0b6d5d29-4f38-4229-ac50-c4fa97fcc536.jpg?1783936579",
+"mana": "{U}",
+"name": "Reach Through Mists",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant — Arcane",
+"uri": "https://scryfall.com/card/dds/7/reach-through-mists"
+},
 "read the bones": {
 "art": "front/f/4/f411a143-2580-4358-b46e-d390cdba965f.jpg?1783908713",
 "artist": "Lars Grant-West",
@@ -151390,6 +151572,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/fra/147/recursive-recruitment"
+},
+"recycle": {
+"art": "front/3/5/35698c86-4552-4c04-8f51-099bb2dbce6d.jpg?1783938457",
+"artist": "Phil Foglio",
+"cmc": 6.0,
+"colors": "G",
+"img": "front/3/5/35698c86-4552-4c04-8f51-099bb2dbce6d.jpg?1783938457",
+"mana": "{4}{G}{G}",
+"name": "Recycle",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/tpr/189/recycle"
 },
 "red death, shipwrecker": {
 "art": "front/e/d/edf616fa-b9a0-4f7a-b7ee-32ce3a08d466.jpg?1783912387",
@@ -152675,6 +152870,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/j25/349/remand"
+},
+"reminisce": {
+"art": "front/6/3/63bd18e9-7c55-4456-8f3d-9bea6606cbb4.jpg?1783940415",
+"artist": "Ralph Horsley",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/6/3/63bd18e9-7c55-4456-8f3d-9bea6606cbb4.jpg?1783940415",
+"mana": "{2}{U}",
+"name": "Reminisce",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/ddj/22/reminisce"
 },
 "remnant elemental": {
 "art": "front/8/3/830d5532-3b24-470e-912f-f0f5df1cb530.jpg?1783905947",
@@ -168146,6 +168354,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/frc/44/shark-typhoon"
 },
+"sharkey, tyrant of the shire": {
+"art": "front/e/0/e0e446bd-8295-4fca-957a-e4710a15d8e8.jpg?1783916244",
+"artist": "Matt Stewart",
+"cmc": 4.0,
+"colors": "BU",
+"img": "front/e/0/e0e446bd-8295-4fca-957a-e4710a15d8e8.jpg?1783916244",
+"mana": "{2}{U}{B}",
+"name": "Sharkey, Tyrant of the Shire",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Avatar Rogue",
+"uri": "https://scryfall.com/card/ltr/229/sharkey-tyrant-of-the-shire"
+},
 "sharktocrab": {
 "art": "front/e/c/ec7933b5-15de-4ed7-af0c-626f81726338.jpg?1783913276",
 "artist": "Jehan Choo",
@@ -177048,6 +177269,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/cmm/809/spatial-contortion"
+},
+"spawn of mayhem": {
+"art": "front/c/7/c78aa786-a6ea-429f-a9e1-48f848578af3.jpg?1783912544",
+"artist": "Victor Adame Minguez",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/c/7/c78aa786-a6ea-429f-a9e1-48f848578af3.jpg?1783912544",
+"mana": "{2}{B}{B}",
+"name": "Spawn of Mayhem",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Creature — Demon",
+"uri": "https://scryfall.com/card/clu/122/spawn-of-mayhem"
 },
 "spawn of thraxes": {
 "art": "front/e/1/e13aa40e-c626-486d-8abc-10aa68542c5b.jpg?1783939418",
@@ -189178,6 +189412,19 @@
 "type_line": "Legendary Creature — Gorgon Wizard // Sorcery",
 "uri": "https://scryfall.com/card/sos/237/tam-observant-sequencer-deep-sight"
 },
+"tam, the possibility": {
+"art": "front/6/5/6529d399-677e-45a6-ac3e-12a0b10f6c37.jpg?1789644886",
+"artist": "Martina Fačková",
+"cmc": 3.0,
+"colors": "BGRUW",
+"img": "front/6/5/6529d399-677e-45a6-ac3e-12a0b10f6c37.jpg?1789644886",
+"mana": "{1}{G}{U}",
+"name": "Tam, the Possibility",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Gorgon Wizard",
+"uri": "https://scryfall.com/card/fra/276/tam-the-possibility"
+},
 "tameshi, reality architect": {
 "art": "front/2/6/26594b52-3e9c-4cde-88df-1f4e9e16676e.jpg?1783923894",
 "artist": "Scott M. Fischer",
@@ -201085,6 +201332,19 @@
 "type": "Creature",
 "type_line": "Creature — Demon",
 "uri": "https://scryfall.com/card/tsr/146/tombstalker"
+},
+"tombstone stairwell": {
+"art": "front/f/8/f8fe2f99-7ec2-490c-8ec3-aa2fb4680826.jpg?1783947085",
+"artist": "Dom!",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/f/8/f8fe2f99-7ec2-490c-8ec3-aa2fb4680826.jpg?1783947085",
+"mana": "{2}{B}{B}",
+"name": "Tombstone Stairwell",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "World Enchantment",
+"uri": "https://scryfall.com/card/mir/149/tombstone-stairwell"
 },
 "tombstone, career criminal": {
 "art": "front/d/3/d3cd086b-8ffe-452f-9bb1-cc235058a3af.jpg?1783903236",
@@ -224433,6 +224693,32 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Goblin Warrior",
 "uri": "https://scryfall.com/card/dds/41/zo-zu-the-punisher"
+},
+"zoanthrope": {
+"art": "front/a/7/a71d6605-4a8a-473b-9f8d-0ba2f70a34e0.jpg?1783920827",
+"artist": "Billy Christian",
+"cmc": 2.0,
+"colors": "RU",
+"img": "front/a/7/a71d6605-4a8a-473b-9f8d-0ba2f70a34e0.jpg?1783920827",
+"mana": "{X}{U}{R}",
+"name": "Zoanthrope",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Tyranid",
+"uri": "https://scryfall.com/card/40k/149/zoanthrope"
+},
+"zodiac goat": {
+"art": "front/5/2/52510462-2802-4e16-87d4-da376ee2e3be.jpg?1783946102",
+"artist": "Qi Baocheng",
+"cmc": 1.0,
+"colors": "R",
+"img": "front/5/2/52510462-2802-4e16-87d4-da376ee2e3be.jpg?1783946102",
+"mana": "{R}",
+"name": "Zodiac Goat",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Goat",
+"uri": "https://scryfall.com/card/ptk/132/zodiac-goat"
 },
 "zodiark, umbral god": {
 "art": "front/9/b/9ba292d5-5139-42ea-950d-0a638445277f.jpg?1783906608",
