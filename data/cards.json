@@ -32458,6 +32458,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/fin/92/circle-of-power"
 },
+"circle of protection: artifacts": {
+"art": "front/b/0/b09e7267-3d71-4724-b3e7-ae5a6a1f002a.jpg?1783944411",
+"artist": "Terese Nielsen",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/b/0/b09e7267-3d71-4724-b3e7-ae5a6a1f002a.jpg?1783944411",
+"mana": "{1}{W}",
+"name": "Circle of Protection: Artifacts",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/5dn/8/circle-of-protection:-artifacts"
+},
 "circle of protection: black": {
 "art": "front/e/d/edab2933-5970-4a17-ac00-abcd2c048fdc.jpg?1783944114",
 "artist": "Christopher Rush",
@@ -52269,6 +52282,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Dragon",
 "uri": "https://scryfall.com/card/fdn/760/drakuseth-maw-of-flames"
+},
+"dralnu's crusade": {
+"art": "front/8/4/844976c7-c8f7-435a-9bd4-1fea3c635030.jpg?1783918430",
+"artist": "Arnie Swekel",
+"cmc": 3.0,
+"colors": "BR",
+"img": "front/8/4/844976c7-c8f7-435a-9bd4-1fea3c635030.jpg?1783918430",
+"mana": "{1}{B}{R}",
+"name": "Dralnu's Crusade",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/dmr/189/dralnus-crusade"
 },
 "dramatic reversal": {
 "art": "front/2/a/2ad14406-4504-4951-83f0-82c298964d6c.jpg?1783904806",
@@ -90048,6 +90074,19 @@
 "type_line": "Artifact Creature — Golem",
 "uri": "https://scryfall.com/card/hou/163/hollow-one"
 },
+"hollow specter": {
+"art": "front/2/d/2db779fd-0e01-417b-aee2-786db2c0b8c8.jpg?1783944913",
+"artist": "rk post",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/2/d/2db779fd-0e01-417b-aee2-786db2c0b8c8.jpg?1783944913",
+"mana": "{1}{B}{B}",
+"name": "Hollow Specter",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Specter",
+"uri": "https://scryfall.com/card/lgn/75/hollow-specter"
+},
 "hollowhead sliver": {
 "art": "front/c/4/c444a566-bcb1-424b-b66b-55ce87e4d98f.jpg?1783915431",
 "artist": "Johan Grenier",
@@ -123518,6 +123557,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/tpr/146/mogg-infestation"
+},
+"mogg maniac": {
+"art": "front/d/f/df726d89-5246-4ece-89ff-f059e06e4460.jpg?1783938468",
+"artist": "Brian Snõddy",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/d/f/df726d89-5246-4ece-89ff-f059e06e4460.jpg?1783938468",
+"mana": "{1}{R}",
+"name": "Mogg Maniac",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Goblin",
+"uri": "https://scryfall.com/card/tpr/147/mogg-maniac"
 },
 "mogg mob": {
 "art": "front/f/1/f1457aa8-9f70-4586-b595-6a722879f6ae.jpg?1783911270",
@@ -171877,6 +171929,19 @@
 "type_line": "Creature — Archon",
 "uri": "https://scryfall.com/card/c18/75/silent-sentinel"
 },
+"silent specter": {
+"art": "front/b/f/bfd891ba-cf6a-4b83-a421-3a7c346ada31.jpg?1783945063",
+"artist": "Daren Bader",
+"cmc": 6.0,
+"colors": "B",
+"img": "front/b/f/bfd891ba-cf6a-4b83-a421-3a7c346ada31.jpg?1783945063",
+"mana": "{4}{B}{B}",
+"name": "Silent Specter",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Specter",
+"uri": "https://scryfall.com/card/ons/169/silent-specter"
+},
 "silent-blade oni": {
 "art": "front/7/a/7ae71886-9e93-4d1c-b8f7-da7aafa83cf9.jpg?1783911895",
 "artist": "Steve Prescott",
@@ -218986,6 +219051,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/2xm/75/well-of-ideas"
+},
+"well of life": {
+"art": "front/b/f/bf3f4fc3-3819-470d-92d9-98cb390f89b9.jpg?1783945766",
+"artist": "Tom Wänerstrand",
+"cmc": 4.0,
+"colors": "",
+"img": "front/b/f/bf3f4fc3-3819-470d-92d9-98cb390f89b9.jpg?1783945766",
+"mana": "{4}",
+"name": "Well of Life",
+"rarity": "uncommon",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/pcy/141/well-of-life"
 },
 "well of lost dreams": {
 "art": "front/a/8/a8c10535-c77e-4a40-b19f-23f7cb691230.jpg?1783927500",
