@@ -10020,6 +10020,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/5dn/23/artificers-intuition"
 },
+"artificial anomaly": {
+"art": "front/7/d/7dfead74-0625-4f6a-b66b-6d5d363a387c.jpg?1793273918",
+"artist": "Jonas De Ro",
+"cmc": 0,
+"colors": "B",
+"img": "front/7/d/7dfead74-0625-4f6a-b66b-6d5d363a387c.jpg?1793273918",
+"mana": "",
+"name": "Artificial Anomaly",
+"rarity": "uncommon",
+"type": "Land",
+"type_line": "Land",
+"uri": "https://scryfall.com/card/trk/276/artificial-anomaly"
+},
 "artificial evolution": {
 "art": "front/f/4/f46894d1-2503-43fa-938e-7bbf19101d13.jpg?1783945088",
 "artist": "Greg Staples",
@@ -24671,6 +24684,19 @@
 "type_line": "Creature — Beast",
 "uri": "https://scryfall.com/card/hop/8/broodstar"
 },
+"brotherhood outcast": {
+"art": "front/5/e/5e96e656-7146-420d-aaae-3aedd773eea2.jpg?1783912418",
+"artist": "Brian Valeza",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/5/e/5e96e656-7146-420d-aaae-3aedd773eea2.jpg?1783912418",
+"mana": "{2}{W}",
+"name": "Brotherhood Outcast",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Human Soldier",
+"uri": "https://scryfall.com/card/pip/12/brotherhood-outcast"
+},
 "brotherhood regalia": {
 "art": "front/8/a/8a6439a6-288d-427e-b14b-a99e8ef8c5cd.jpg?1783910968",
 "artist": "Xabi Gaztelua",
@@ -35812,6 +35838,19 @@
 "type_line": "Land",
 "uri": "https://scryfall.com/card/otj/268/concealed-courtyard"
 },
+"concealing curtains": {
+"art": "front/6/1/612b2e6e-fe8d-49ad-b845-6fa7fa59ffd1.jpg?1783924877",
+"artist": "Brian Valeza",
+"cmc": 1.0,
+"colors": "B",
+"img": "front/6/1/612b2e6e-fe8d-49ad-b845-6fa7fa59ffd1.jpg?1783924877",
+"mana": "{B}",
+"name": "Concealing Curtains",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Wall // Creature — Eye Horror",
+"uri": "https://scryfall.com/card/vow/101/concealing-curtains-revealing-eye"
+},
 "concerted defense": {
 "art": "front/2/3/235c108d-3902-4c2e-919c-a5449cd2dc3c.jpg?1783929399",
 "artist": "Chris Rallis",
@@ -40257,6 +40296,19 @@
 "type": "Creature",
 "type_line": "Artifact Creature — Necron Wizard",
 "uri": "https://scryfall.com/card/40k/33/cryptek"
+},
+"cryptex": {
+"art": "front/f/9/f92a2563-6cfb-4d12-9513-b44d1a7a20ab.jpg?1783912829",
+"artist": "Yeong-Hao Han",
+"cmc": 2.0,
+"colors": "",
+"img": "front/f/9/f92a2563-6cfb-4d12-9513-b44d1a7a20ab.jpg?1783912829",
+"mana": "{2}",
+"name": "Cryptex",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/mkm/251/cryptex"
 },
 "cryptic caves": {
 "art": "front/9/d/9d126c8f-a3df-497c-aad5-a448c55f51cc.jpg?1787562439",
@@ -44898,6 +44950,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/me4/75/deathgrip"
+},
+"deathleaper, terror weapon": {
+"art": "front/9/8/9819d50f-aae8-4e92-8dab-01eebace3c1e.jpg?1783920857",
+"artist": "Mirko Failoni",
+"cmc": 4.0,
+"colors": "GR",
+"img": "front/9/8/9819d50f-aae8-4e92-8dab-01eebace3c1e.jpg?1783920857",
+"mana": "{2}{R}{G}",
+"name": "Deathleaper, Terror Weapon",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Tyranid",
+"uri": "https://scryfall.com/card/40k/115/deathleaper-terror-weapon"
 },
 "deathmark": {
 "art": "front/4/2/42592d75-593e-4719-b13b-bca374017e79.jpg?1783908931",
@@ -72810,6 +72875,19 @@
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/one/228/furnace-skullbomb"
 },
+"furnace strider": {
+"art": "front/a/a/aa625ab0-1e79-4497-a5da-98fe1abfd024.jpg?1783918030",
+"artist": "Denis Zhbankov",
+"cmc": 5.0,
+"colors": "R",
+"img": "front/a/a/aa625ab0-1e79-4497-a5da-98fe1abfd024.jpg?1783918030",
+"mana": "{4}{R}",
+"name": "Furnace Strider",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Phyrexian Beast",
+"uri": "https://scryfall.com/card/one/133/furnace-strider"
+},
 "furor of the bitten": {
 "art": "front/c/b/cb0e6279-8a66-4124-9def-fa0c83c26db9.jpg?1783930689",
 "artist": "Randy Gallegos",
@@ -92999,6 +93077,19 @@
 "type_line": "Land — Desert",
 "uri": "https://scryfall.com/card/ecc/153/ifnir-deadlands"
 },
+"igneous inspiration": {
+"art": "front/5/7/5781ad7b-dc1b-4cc1-9e72-6e714b9ba1de.jpg?1783927354",
+"artist": "PINDURSKI",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/5/7/5781ad7b-dc1b-4cc1-9e72-6e714b9ba1de.jpg?1783927354",
+"mana": "{2}{R}",
+"name": "Igneous Inspiration",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/stx/107/igneous-inspiration"
+},
 "ignis scientia": {
 "art": "front/a/b/ab4f9721-5b2c-4371-98a5-3f6714265e57.jpg?1783906569",
 "artist": "Mingchen Shen",
@@ -112665,6 +112756,19 @@
 "type": "Artifact",
 "type_line": "Legendary Artifact — Equipment",
 "uri": "https://scryfall.com/card/big/23/lost-jitte"
+},
+"lost legacy": {
+"art": "front/d/5/d5d0e447-d98e-43d5-9b53-166221c34be2.jpg?1783937205",
+"artist": "Greg Opalinski",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/d/5/d5d0e447-d98e-43d5-9b53-166221c34be2.jpg?1783937205",
+"mana": "{1}{B}{B}",
+"name": "Lost Legacy",
+"rarity": "rare",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/kld/88/lost-legacy"
 },
 "lost leonin": {
 "art": "front/8/2/8209fa5d-2c0e-4827-813b-fff123533f16.jpg?1783941326",
@@ -154483,6 +154587,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/rav/139/reroute"
 },
+"reroute systems": {
+"art": "front/3/b/3bbdba38-2b99-4226-98e3-6d2580345d6d.jpg?1783905991",
+"artist": "Sergey Glushakov",
+"cmc": 1.0,
+"colors": "W",
+"img": "front/3/b/3bbdba38-2b99-4226-98e3-6d2580345d6d.jpg?1783905991",
+"mana": "{W}",
+"name": "Reroute Systems",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/eoe/31/reroute-systems"
+},
 "rescind": {
 "art": "front/0/f/0f138d4b-64ab-490f-a79b-94e516b1c047.jpg?1783939301",
 "artist": "Adam Rex",
@@ -159683,6 +159800,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/m20/35/rule-of-law"
 },
+"rules of acquisition": {
+"art": "front/3/0/307c36ec-6fa1-4d4b-afcd-c3c83b876ee8.jpg?1793013546",
+"artist": "Racrufi",
+"cmc": 5.0,
+"colors": "U",
+"img": "front/3/0/307c36ec-6fa1-4d4b-afcd-c3c83b876ee8.jpg?1793013546",
+"mana": "{3}{U}{U}",
+"name": "Rules of Acquisition",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/trk/78/rules-of-acquisition"
+},
 "rumble arena": {
 "art": "front/3/f/3f5d2c38-663c-4f64-8cfc-c102462e82ef.jpg?1783904908",
 "artist": "Le Vuong",
@@ -160800,6 +160930,19 @@
 "type": "Creature",
 "type_line": "Creature — Elf Warrior",
 "uri": "https://scryfall.com/card/ecl/191/safewright-cavalry"
+},
+"safewright quest": {
+"art": "front/6/1/61edb39b-ff82-4568-971f-baf22e209c88.jpg?1783942714",
+"artist": "Dan Murayama Scott",
+"cmc": 1.0,
+"colors": "GW",
+"img": "front/6/1/61edb39b-ff82-4568-971f-baf22e209c88.jpg?1783942714",
+"mana": "{G/W}",
+"name": "Safewright Quest",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/shm/240/safewright-quest"
 },
 "saffi eriksdotter": {
 "art": "front/4/1/4176dda4-ec5c-4734-bb48-0876304aa219.jpg?1783927758",
@@ -166898,6 +167041,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/m3c/35/selective-obliteration"
 },
+"selesnya archivist": {
+"art": "front/3/a/3af61943-e437-4ddf-988f-820e66c79228.jpg?1783905479",
+"artist": "Caio Cacau",
+"cmc": 4.0,
+"colors": "G",
+"img": "front/3/a/3af61943-e437-4ddf-988f-820e66c79228.jpg?1783905479",
+"mana": "{3}{G}",
+"name": "Damage Control Crew",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Human Citizen",
+"uri": "https://scryfall.com/card/om1/115/damage-control-crew"
+},
 "selesnya charm": {
 "art": "front/6/e/6e52d1a2-064f-4dcb-983d-322aec1776f8.jpg?1783936227",
 "artist": "Zoltan Boros",
@@ -168145,6 +168301,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Centaur Druid",
 "uri": "https://scryfall.com/card/ody/267/seton-krosan-protector"
+},
+"settle beyond reality": {
+"art": "front/c/a/ca74453c-278e-4a6c-aa37-e5654e16b08b.jpg?1783921927",
+"artist": "Anthony Palumbo",
+"cmc": 5.0,
+"colors": "W",
+"img": "front/c/a/ca74453c-278e-4a6c-aa37-e5654e16b08b.jpg?1783921927",
+"mana": "{4}{W}",
+"name": "Settle Beyond Reality",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/2x2/30/settle-beyond-reality"
 },
 "settle the score": {
 "art": "front/e/e/ee181d58-fed1-4f6d-96a3-4bf057ddd36e.jpg?1783930408",
@@ -171499,6 +171668,19 @@
 "type": "Creature",
 "type_line": "Creature — Goblin",
 "uri": "https://scryfall.com/card/plst/M3C-113/siege-gang-lieutenant"
+},
+"siegehorn ceratops": {
+"art": "front/0/a/0a9c4c63-402e-489e-ab0d-1c98309b010a.jpg?1783935269",
+"artist": "Filip Burburan",
+"cmc": 2.0,
+"colors": "GW",
+"img": "front/0/a/0a9c4c63-402e-489e-ab0d-1c98309b010a.jpg?1783935269",
+"mana": "{G}{W}",
+"name": "Siegehorn Ceratops",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Dinosaur",
+"uri": "https://scryfall.com/card/rix/171/siegehorn-ceratops"
 },
 "siegfried, famed swordsman": {
 "art": "front/6/9/69dadb0c-413e-4658-9cdc-23a65df7a800.jpg?1783906357",
@@ -180598,6 +180780,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/tmt/80/splinters-technique"
 },
+"splinter, aging champion": {
+"art": "front/9/a/9a9cd2d2-74ba-497a-828c-ba22fbb9f2b1.jpg?1783904140",
+"artist": "Thomas Chamberlain-Keen",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/9/a/9a9cd2d2-74ba-497a-828c-ba22fbb9f2b1.jpg?1783904140",
+"mana": "{2}{W}",
+"name": "Splinter, Aging Champion",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Mutant Ninja Rat",
+"uri": "https://scryfall.com/card/tmc/104/splinter-aging-champion"
+},
 "splinter, hamato yoshi": {
 "art": "front/9/e/9ea9d072-aa98-405e-a475-26f93cc37e53.jpg?1783904100",
 "artist": "April Prime",
@@ -181351,6 +181546,19 @@
 "type": "Creature",
 "type_line": "Creature — Elemental",
 "uri": "https://scryfall.com/card/ecl/160/squawkroaster"
+},
+"squee's embrace": {
+"art": "front/e/6/e682a705-9341-4d1e-a9c5-d428e50b9a03.jpg?1783945331",
+"artist": "Rebecca Guay",
+"cmc": 2.0,
+"colors": "RW",
+"img": "front/e/6/e682a705-9341-4d1e-a9c5-d428e50b9a03.jpg?1783945331",
+"mana": "{R}{W}",
+"name": "Squee's Embrace",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/apc/122/squees-embrace"
 },
 "squee's revenge": {
 "art": "front/2/b/2b391ee3-c1cd-47bc-9540-977cbc32913e.jpg?1783945330",
@@ -205454,6 +205662,19 @@
 "type_line": "Creature — Ouphe",
 "uri": "https://scryfall.com/card/woe/194/troublemaker-ouphe"
 },
+"troubling tribbles": {
+"art": "front/0/a/0af3e535-83e6-422b-85c5-39d830cb072c.jpg?1792508160",
+"artist": "Filipe Pagliuso",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/0/a/0af3e535-83e6-422b-85c5-39d830cb072c.jpg?1792508160",
+"mana": "{2}{W}",
+"name": "Troubling Tribbles",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Tribble",
+"uri": "https://scryfall.com/card/trk/41/troubling-tribbles"
+},
 "troyan, gutsy explorer": {
 "art": "front/7/2/72968bfe-0fa4-432f-9599-4c32cb143716.jpg?1783903743",
 "artist": "Jesper Ejsing",
@@ -205609,6 +205830,19 @@
 "type": "Creature",
 "type_line": "Creature — Pegasus",
 "uri": "https://scryfall.com/card/clu/77/trusted-pegasus"
+},
+"trusty packbeast": {
+"art": "front/0/f/0fcfe1b5-e35b-4a23-8ca8-4dee2ef94f32.jpg?1783928872",
+"artist": "John Stanko",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/0/f/0fcfe1b5-e35b-4a23-8ca8-4dee2ef94f32.jpg?1783928872",
+"mana": "{2}{W}",
+"name": "Trusty Packbeast",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Beast",
+"uri": "https://scryfall.com/card/cmr/53/trusty-packbeast"
 },
 "truth or consequences": {
 "art": "front/c/e/ce8771cc-1042-47b1-b4fa-459c3eeece04.jpg?1783914622",
@@ -210614,6 +210848,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Human Scout",
 "uri": "https://scryfall.com/card/fin/168/vaan-street-thief"
+},
+"vadmir, new blood": {
+"art": "front/8/2/828b5855-af5a-46a6-8fd4-0a2e28f3bb01.jpg?1783911825",
+"artist": "Andreas Zafiratos",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/8/2/828b5855-af5a-46a6-8fd4-0a2e28f3bb01.jpg?1783911825",
+"mana": "{1}{B}",
+"name": "Vadmir, New Blood",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Vampire Rogue",
+"uri": "https://scryfall.com/card/otj/113/vadmir-new-blood"
 },
 "vadrik, astral archmage": {
 "art": "front/4/5/454666bb-f81d-4845-84aa-d6f8f80ce86a.jpg?1783925550",
