@@ -29689,6 +29689,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/akh/46/censor"
 },
+"centaur chieftain": {
+"art": "front/c/b/cb106dd9-32f4-4716-9578-8e7164cc704a.jpg?1783937569",
+"artist": "Justin Sweet",
+"cmc": 4.0,
+"colors": "G",
+"img": "front/c/b/cb106dd9-32f4-4716-9578-8e7164cc704a.jpg?1783937569",
+"mana": "{3}{G}",
+"name": "Centaur Chieftain",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Centaur",
+"uri": "https://scryfall.com/card/ema/160/centaur-chieftain"
+},
 "centaur garden": {
 "art": "front/c/a/ca041d5e-c65f-4e7e-ae4f-9c748a069aa3.jpg?1783945199",
 "artist": "John Avon",
@@ -76658,6 +76671,19 @@
 "type_line": "Creature — Bird",
 "uri": "https://scryfall.com/card/soc/269/gilded-goose"
 },
+"gilded light": {
+"art": "front/8/f/8ff59aa2-5e97-4e6c-b568-470ac2371bd7.jpg?1783933164",
+"artist": "John Avon",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/8/f/8ff59aa2-5e97-4e6c-b568-470ac2371bd7.jpg?1783933164",
+"mana": "{1}{W}",
+"name": "Gilded Light",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/mh1/12/gilded-light"
+},
 "gilded lotus": {
 "art": "front/2/8/28e619e6-ecc1-49c3-8fa9-ce42becdb9ba.jpg?1783903220",
 "artist": "Domenico Cava",
@@ -114615,6 +114641,19 @@
 "type": "Creature",
 "type_line": "Creature — Cat Rogue",
 "uri": "https://scryfall.com/card/clb/698/mages-attendant"
+},
+"mage's guile": {
+"art": "front/3/0/301cb538-a931-4916-927b-4986046b1158.jpg?1783945082",
+"artist": "Edward P. Beard, Jr.",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/3/0/301cb538-a931-4916-927b-4986046b1158.jpg?1783945082",
+"mana": "{1}{U}",
+"name": "Mage's Guile",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/ons/91/mages-guile"
 },
 "mage-ring network": {
 "art": "front/f/0/f060ea2b-717a-47ae-a4d6-b0594e838459.jpg?1783915386",
@@ -176778,6 +176817,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/blb/32/sonar-strike"
 },
+"song of blood": {
+"art": "front/4/4/4497a1d7-6604-4f2d-9484-1f1d77a6228f.jpg?1783946985",
+"artist": "Eric Peterson",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/4/4/4497a1d7-6604-4f2d-9484-1f1d77a6228f.jpg?1783946985",
+"mana": "{1}{R}",
+"name": "Song of Blood",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/vis/94/song-of-blood"
+},
 "song of creation": {
 "art": "front/b/7/b7320233-1c83-4f61-8c08-cc8361867256.jpg?1783931016",
 "artist": "Noah Bradley",
@@ -179362,6 +179414,19 @@
 "type": "Artifact",
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/afr/121/sphere-of-annihilation"
+},
+"sphere of grace": {
+"art": "front/d/5/d5b49d82-6d11-4294-a367-0b5b45c05e44.jpg?1783945272",
+"artist": "Christopher Moeller",
+"cmc": 4.0,
+"colors": "W",
+"img": "front/d/5/d5b49d82-6d11-4294-a367-0b5b45c05e44.jpg?1783945272",
+"mana": "{3}{W}",
+"name": "Sphere of Grace",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/ody/49/sphere-of-grace"
 },
 "sphere of law": {
 "art": "front/f/3/f3451ddf-efec-474b-884c-64288e5552d2.jpg?1783945271",
