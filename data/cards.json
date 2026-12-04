@@ -44639,6 +44639,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/trk/102/death-is-irrelevant"
 },
+"death match": {
+"art": "front/1/4/143e9057-267a-4c78-b72a-4f8018b627a8.jpg?1783945071",
+"artist": "rk post",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/1/4/143e9057-267a-4c78-b72a-4f8018b627a8.jpg?1783945071",
+"mana": "{3}{B}",
+"name": "Death Match",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/ons/136/death-match"
+},
 "death mutation": {
 "art": "front/0/1/01f33e98-e024-422f-9f18-a938ba1f76af.jpg?1783941181",
 "artist": "Carl Critchlow",
@@ -98172,6 +98185,19 @@
 "type": "Artifact",
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/2xm/264/isochron-scepter"
+},
+"isolate": {
+"art": "front/3/d/3d9ce5eb-eaeb-4c93-8d31-4aeb8fcc4cce.jpg?1783934605",
+"artist": "Victor Adame Minguez",
+"cmc": 1.0,
+"colors": "W",
+"img": "front/3/d/3d9ce5eb-eaeb-4c93-8d31-4aeb8fcc4cce.jpg?1783934605",
+"mana": "{W}",
+"name": "Isolate",
+"rarity": "rare",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/m19/17/isolate"
 },
 "isolated chapel": {
 "art": "front/e/9/e992b8e8-1d0c-4c44-b413-10d6596c9b23.jpg?1793021328",
@@ -154378,6 +154404,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/soc/200/replication-technique"
+},
+"replicator": {
+"art": "front/a/e/ae846f45-d87b-47d4-87f6-2d9aa19c3c40.jpg?1792508444",
+"artist": "William Phifer",
+"cmc": 2.0,
+"colors": "",
+"img": "front/a/e/ae846f45-d87b-47d4-87f6-2d9aa19c3c40.jpg?1792508444",
+"mana": "{2}",
+"name": "Replicator",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/trk/267/replicator"
 },
 "repopulate": {
 "art": "front/a/a/aac77869-97bc-4976-9ee0-3d60e162b78a.jpg?1783946228",
