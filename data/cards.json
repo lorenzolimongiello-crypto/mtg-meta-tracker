@@ -11840,6 +11840,19 @@
 "type_line": "Legendary Creature — Human Citizen",
 "uri": "https://scryfall.com/card/msc/768/aunt-may"
 },
+"auntie blyte, bad influence": {
+"art": "front/8/5/85c18d01-62cd-45c2-94b8-a63a4239311d.jpg?1783919186",
+"artist": "Tatiana Kirgetova",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/8/5/85c18d01-62cd-45c2-94b8-a63a4239311d.jpg?1783919186",
+"mana": "{2}{R}",
+"name": "Auntie Blyte, Bad Influence",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Legendary Creature — Devil Advisor",
+"uri": "https://scryfall.com/card/j22/30/auntie-blyte-bad-influence"
+},
 "auntie ool, cursewretch": {
 "art": "front/9/a/9a2e4252-9fbc-4d43-8935-db2cafaa7b5f.jpg?1783904606",
 "artist": "Daniel Zrom",
@@ -13451,6 +13464,19 @@
 "type": "Creature",
 "type_line": "Creature — Azra Warrior",
 "uri": "https://scryfall.com/card/bbd/75/azra-oddsmaker"
+},
+"azra smokeshaper": {
+"art": "front/f/6/f627e521-2b8f-4d0f-a9d3-cc4e331ce57d.jpg?1783933132",
+"artist": "Aaron Miller",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/f/6/f627e521-2b8f-4d0f-a9d3-cc4e331ce57d.jpg?1783933132",
+"mana": "{3}{B}",
+"name": "Azra Smokeshaper",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Azra Ninja",
+"uri": "https://scryfall.com/card/mh1/79/azra-smokeshaper"
 },
 "azula, cunning usurper": {
 "art": "front/d/a/daf30e1c-436d-4f23-b1d2-570619a4b7f5.jpg?1783904932",
@@ -58211,6 +58237,19 @@
 "type_line": "Creature — Elf",
 "uri": "https://scryfall.com/card/8ed/242/elvish-lyrist"
 },
+"elvish mariner": {
+"art": "front/7/6/7604d357-4196-421f-a5c3-c7cbe79f35cb.jpg?1783916221",
+"artist": "Axel Sauerwald",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/7/6/7604d357-4196-421f-a5c3-c7cbe79f35cb.jpg?1783916221",
+"mana": "{2}{U}",
+"name": "Elvish Mariner",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Elf Pilot",
+"uri": "https://scryfall.com/card/ltr/283/elvish-mariner"
+},
 "elvish mystic": {
 "art": "front/0/8/08b9a296-3b76-4f8f-9d71-7c9af92bb3b4.jpg?1785647413",
 "artist": "Iga Oliwiak",
@@ -69469,6 +69508,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/a25/57/flash"
 },
+"flash counter": {
+"art": "front/d/c/dc14e61f-481a-4bfa-aca0-fb63dc952be6.jpg?1783944802",
+"artist": "Matt Cavotta",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/d/c/dc14e61f-481a-4bfa-aca0-fb63dc952be6.jpg?1783944802",
+"mana": "{1}{U}",
+"name": "Flash Counter",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/8ed/78/flash-counter"
+},
 "flash flood": {
 "art": "front/1/d/1d0aa638-6e51-4fd0-90e3-685db31b2c7a.jpg?1783942236",
 "artist": "Tom Wänerstrand",
@@ -79413,6 +79465,19 @@
 "type": "Creature",
 "type_line": "Creature — Goblin Shaman",
 "uri": "https://scryfall.com/card/j25/555/goblin-arsonist"
+},
+"goblin artillery": {
+"art": "front/6/7/674bd59d-9d6d-434d-974f-3aa1cbd770b5.jpg?1783942373",
+"artist": "Alex Horley-Orlandelli",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/6/7/674bd59d-9d6d-434d-974f-3aa1cbd770b5.jpg?1783942373",
+"mana": "{1}{R}{R}",
+"name": "Goblin Artillery",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Goblin Warrior",
+"uri": "https://scryfall.com/card/m10/138/goblin-artillery"
 },
 "goblin assailant": {
 "art": "front/8/c/8cfefb65-b6e4-44a1-baa9-d3c00ee8ba96.jpg?1783932903",
@@ -136857,6 +136922,19 @@
 "type_line": "Creature — Treefolk Shaman",
 "uri": "https://scryfall.com/card/mor/131/orchard-warden"
 },
+"orcish artillery": {
+"art": "front/6/0/606fca10-0eb8-4f70-80bb-dd9aee50a018.jpg?1783943015",
+"artist": "Jeff Miracola",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/6/0/606fca10-0eb8-4f70-80bb-dd9aee50a018.jpg?1783943015",
+"mana": "{1}{R}{R}",
+"name": "Orcish Artillery",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Orc Warrior",
+"uri": "https://scryfall.com/card/10e/220/orcish-artillery"
+},
 "orcish bowmasters": {
 "art": "front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299",
 "artist": "Maxim Kostin",
@@ -136869,6 +136947,19 @@
 "type": "Creature",
 "type_line": "Creature — Orc Archer",
 "uri": "https://scryfall.com/card/ltr/103/orcish-bowmasters"
+},
+"orcish cannoneers": {
+"art": "front/d/5/d5955be1-4b7c-48d8-939c-e3224466876a.jpg?1783942611",
+"artist": "Dan Frazier",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/d/5/d5955be1-4b7c-48d8-939c-e3224466876a.jpg?1783942611",
+"mana": "{1}{R}{R}",
+"name": "Orcish Cannoneers",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Orc Warrior",
+"uri": "https://scryfall.com/card/me2/138/orcish-cannoneers"
 },
 "orcish lumberjack": {
 "art": "front/1/4/14fb947c-563e-4811-98de-e25bd141a6e5.jpg?1783939269",
@@ -138234,6 +138325,19 @@
 "type": "Creature",
 "type_line": "Creature — Wall",
 "uri": "https://scryfall.com/card/tdc/264/overgrown-battlement"
+},
+"overgrown estate": {
+"art": "front/c/1/c1c48c58-3532-4022-9eec-1a870385cbf3.jpg?1783945332",
+"artist": "Brian Snõddy",
+"cmc": 3.0,
+"colors": "BGW",
+"img": "front/c/1/c1c48c58-3532-4022-9eec-1a870385cbf3.jpg?1783945332",
+"mana": "{W}{B}{G}",
+"name": "Overgrown Estate",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/apc/113/overgrown-estate"
 },
 "overgrown farmland": {
 "art": "front/1/7/178e61e4-472f-42cd-9d3b-4880c2acc527.jpg?1788878246",
@@ -164480,6 +164584,19 @@
 "type_line": "Artifact Creature — Goblin",
 "uri": "https://scryfall.com/card/mh3/135/sarpadian-simulacrum"
 },
+"saru, unthreatened": {
+"art": "front/4/4/445de44d-8af9-4ea3-b165-9e8eb8939820.jpg?1793187139",
+"artist": "Ron Lemen",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/4/4/445de44d-8af9-4ea3-b165-9e8eb8939820.jpg?1793187139",
+"mana": "{2}{G}",
+"name": "Saru, Unthreatened",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Creature — Kelpien Officer",
+"uri": "https://scryfall.com/card/trk/212/saru-unthreatened"
+},
 "sarulf's packmate": {
 "art": "front/6/0/6061113e-7dd8-4739-b4dd-55bb7f9e39a2.jpg?1783928206",
 "artist": "Ilse Gort",
@@ -185135,6 +185252,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/clb/661/stick-together"
 },
+"stick, fearless mentor": {
+"art": "front/7/5/75147899-6eda-41dd-acec-cfe09dc38ba2.jpg?1783903045",
+"artist": "Wayne Wu",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/7/5/75147899-6eda-41dd-acec-cfe09dc38ba2.jpg?1783903045",
+"mana": "{1}{R}",
+"name": "Stick, Fearless Mentor",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Monk Hero",
+"uri": "https://scryfall.com/card/msc/706/stick-fearless-mentor"
+},
 "sticky fingers": {
 "art": "front/3/6/3678fa3d-d41f-4b7a-b25e-6fc5f78876c7.jpg?1783923112",
 "artist": "Mark Behm",
@@ -191816,6 +191946,19 @@
 "type": "Land",
 "type_line": "Land — Mountain Forest",
 "uri": "https://scryfall.com/card/vma/317/taiga"
+},
+"taigam's scheming": {
+"art": "front/8/7/87f4b533-7113-4b36-9c7a-e4cf798c88a9.jpg?1783939084",
+"artist": "Svetlin Velinov",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/8/7/87f4b533-7113-4b36-9c7a-e4cf798c88a9.jpg?1783939084",
+"mana": "{1}{U}",
+"name": "Taigam's Scheming",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/ktk/57/taigams-scheming"
 },
 "taigam, ojutai master": {
 "art": "front/b/4/b47e2781-544f-442c-98d0-43b9d91bab03.jpg?1783935935",
@@ -206948,6 +207091,19 @@
 "type": "Creature",
 "type_line": "Creature — Chimera",
 "uri": "https://scryfall.com/card/ncc/318/treeshaker-chimera"
+},
+"treetop scout": {
+"art": "front/2/f/2fa39646-a609-4b37-b8de-97893ae43c49.jpg?1783944865",
+"artist": "Alan Pollack",
+"cmc": 1.0,
+"colors": "G",
+"img": "front/2/f/2fa39646-a609-4b37-b8de-97893ae43c49.jpg?1783944865",
+"mana": "{G}",
+"name": "Treetop Scout",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Elf Scout",
+"uri": "https://scryfall.com/card/scg/130/treetop-scout"
 },
 "treetop village": {
 "art": "front/1/4/14394198-0993-46ee-a3ea-5c7084a78772.jpg?1783935082",
@@ -224225,6 +224381,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Warlock",
 "uri": "https://scryfall.com/card/soc/230/witch-of-the-moors"
+},
+"witch's cauldron": {
+"art": "front/5/1/51c15046-dd24-41aa-96f3-fb008a6988dd.jpg?1783915660",
+"artist": "Jason A. Engle",
+"cmc": 1.0,
+"colors": "B",
+"img": "front/5/1/51c15046-dd24-41aa-96f3-fb008a6988dd.jpg?1783915660",
+"mana": "{B}",
+"name": "Witch's Cauldron",
+"rarity": "common",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/cmm/199/witchs-cauldron"
 },
 "witch's clinic": {
 "art": "front/d/2/d2422e3e-a923-4516-b87c-cac748354dca.jpg?1783909551",
