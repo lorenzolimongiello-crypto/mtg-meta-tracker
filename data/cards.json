@@ -17157,6 +17157,19 @@
 "type_line": "Legendary Creature — Spirit Dragon",
 "uri": "https://scryfall.com/card/tdm/172/betor-kin-to-all"
 },
+"betrayal": {
+"art": "front/7/f/7f9b5c75-882e-4fe4-827f-584080e91485.jpg?1783947002",
+"artist": "Gary Leach",
+"cmc": 1.0,
+"colors": "U",
+"img": "front/7/f/7f9b5c75-882e-4fe4-827f-584080e91485.jpg?1783947002",
+"mana": "{U}",
+"name": "Betrayal",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/vis/26/betrayal"
+},
 "betrayal of flesh": {
 "art": "front/a/9/a9e2e107-0277-4e5c-81a7-258bb2998f3e.jpg?1783944549",
 "artist": "Wayne England",
@@ -42168,6 +42181,19 @@
 "type": "Creature",
 "type_line": "Artifact Creature — Cyberman",
 "uri": "https://scryfall.com/card/who/176/cybermen-squadron"
+},
+"cybernetic specialist": {
+"art": "front/b/1/b147f16e-a2d6-4d43-9213-9a2723b0d3ef.jpg?1786005495",
+"artist": "Joan Piqué Llorens",
+"cmc": 2.0,
+"colors": "",
+"img": "front/b/1/b147f16e-a2d6-4d43-9213-9a2723b0d3ef.jpg?1786005495",
+"mana": "{2}",
+"name": "Cybernetic Specialist",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Artifact Creature — Human Scientist",
+"uri": "https://scryfall.com/card/trk/262/cybernetic-specialist"
 },
 "cybernetica datasmith": {
 "art": "front/2/8/28624370-ba28-4879-bd43-0a00761e780d.jpg?1783920858",
@@ -95547,6 +95573,19 @@
 "type_line": "Creature — Klingon Warrior Doctor",
 "uri": "https://scryfall.com/card/trc/19/indelicate-healer"
 },
+"index": {
+"art": "front/7/8/785fd0b8-7e98-44f5-8012-b9dadb31f9b0.jpg?1783940505",
+"artist": "Kev Walker",
+"cmc": 1.0,
+"colors": "U",
+"img": "front/7/8/785fd0b8-7e98-44f5-8012-b9dadb31f9b0.jpg?1783940505",
+"mana": "{U}",
+"name": "Index",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/m13/55/index"
+},
 "indomitable ancients": {
 "art": "front/a/4/a4e20d78-8c01-40ed-bc69-89d4d5028552.jpg?1783907123",
 "artist": "Pete Venters",
@@ -107766,6 +107805,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Dragon Spirit",
 "uri": "https://scryfall.com/card/neo/200/kura-the-boundless-sky"
+},
+"kurkesh, onakke ancient": {
+"art": "front/2/e/2e2a0e9e-0e45-4af1-9f03-6fd3652933f9.jpg?1783939173",
+"artist": "Slawomir Maniak",
+"cmc": 4.0,
+"colors": "R",
+"img": "front/2/e/2e2a0e9e-0e45-4af1-9f03-6fd3652933f9.jpg?1783939173",
+"mana": "{2}{R}{R}",
+"name": "Kurkesh, Onakke Ancient",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Ogre Spirit",
+"uri": "https://scryfall.com/card/m15/153/kurkesh-onakke-ancient"
 },
 "kurn, son of mogh": {
 "art": "front/0/3/03fcc84d-45cc-4894-ab35-6d5a799b21ef.jpg?1793196909",
@@ -123792,6 +123844,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/ddt/15/misdirection"
 },
+"misery charm": {
+"art": "front/2/b/2be66eaf-222b-4c40-a9fa-aad56b9218e0.jpg?1783945065",
+"artist": "David Martin",
+"cmc": 1.0,
+"colors": "B",
+"img": "front/2/b/2be66eaf-222b-4c40-a9fa-aad56b9218e0.jpg?1783945065",
+"mana": "{B}",
+"name": "Misery Charm",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/ons/158/misery-charm"
+},
 "misery's shadow": {
 "art": "front/5/1/514c5e77-9ecc-41c9-b104-76343601fafb.jpg?1783920084",
 "artist": "Igor Kieryluk",
@@ -129823,6 +129888,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/chk/230/natures-will"
+},
+"nature's wrath": {
+"art": "front/9/1/91a05306-f3f7-436d-8d8c-58217f04610b.jpg?1783942603",
+"artist": "Liz Danforth",
+"cmc": 6.0,
+"colors": "G",
+"img": "front/9/1/91a05306-f3f7-436d-8d8c-58217f04610b.jpg?1783942603",
+"mana": "{4}{G}{G}",
+"name": "Nature's Wrath",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/me2/172/natures-wrath"
 },
 "nausea": {
 "art": "front/2/5/2569173f-df5e-4518-9fb3-f972210595df.jpg?1783937597",
@@ -137389,6 +137467,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/dmr/18/orims-thunder"
+},
+"orion": {
+"art": "front/d/e/dec37ff4-d6e9-4b87-865b-125b17162465.jpg?1792632952",
+"artist": "Simon Dominic",
+"cmc": 0,
+"colors": "GR",
+"img": "front/d/e/dec37ff4-d6e9-4b87-865b-125b17162465.jpg?1792632952",
+"mana": "",
+"name": "Orion",
+"rarity": "common",
+"type": "Land",
+"type_line": "Land — Planet",
+"uri": "https://scryfall.com/card/trk/288/orion"
 },
 "oriq loremage": {
 "art": "front/2/5/25214a91-2f64-46ee-9834-7fbf684800f7.jpg?1783927363",
@@ -162400,6 +162491,19 @@
 "type_line": "Legendary Creature — Dragon Spirit",
 "uri": "https://scryfall.com/card/clb/806/ryusei-the-falling-star"
 },
+"s.h.i.e.l.d. flying car": {
+"art": "front/8/e/8e651410-b829-4468-b866-a9dd15f909ad.jpg?1783902952",
+"artist": "Paulius Daščioras",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/8/e/8e651410-b829-4468-b866-a9dd15f909ad.jpg?1783902952",
+"mana": "{2}{U}",
+"name": "S.H.I.E.L.D. Flying Car",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact — Vehicle",
+"uri": "https://scryfall.com/card/msh/74/shield-flying-car"
+},
 "s.h.i.e.l.d. helicarrier": {
 "art": "front/3/6/364dc091-3161-4cd7-838c-742b9325fc32.jpg?1783902891",
 "artist": "Arthur Yuan",
@@ -170720,6 +170824,19 @@
 "type_line": "Legendary Creature — Elder Dragon",
 "uri": "https://scryfall.com/card/soc/330/shadrix-silverquill"
 },
+"shai-hulud": {
+"art": "front/b/1/b1ad67bd-6f37-434b-b6b4-876b4c238a43.jpg?1796205057",
+"artist": "Grzegorz Rutkowski",
+"cmc": 9.0,
+"colors": "G",
+"img": "front/b/1/b1ad67bd-6f37-434b-b6b4-876b4c238a43.jpg?1796205057",
+"mana": "{6}{G}{G}{G}",
+"name": "Shai-Hulud",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Creature — Wurm",
+"uri": "https://scryfall.com/card/sld/2920/shai-hulud"
+},
 "shalai and hallar": {
 "art": "front/8/0/80804f25-efc3-44a2-bbae-9a97fec98009.jpg?1783917291",
 "artist": "Mila Pesic",
@@ -176374,6 +176491,19 @@
 "type": "Creature",
 "type_line": "Creature — Elf Archer",
 "uri": "https://scryfall.com/card/m21/206/skyway-sniper"
+},
+"slagstone refinery": {
+"art": "front/d/7/d7dbfa72-2025-455c-8cc4-afbf6c8e141a.jpg?1783920016",
+"artist": "Victor Harmatiuk",
+"cmc": 4.0,
+"colors": "",
+"img": "front/d/7/d7dbfa72-2025-455c-8cc4-afbf6c8e141a.jpg?1783920016",
+"mana": "{4}",
+"name": "Slagstone Refinery",
+"rarity": "uncommon",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/bro/243/slagstone-refinery"
 },
 "slagstorm": {
 "art": "front/9/d/9db2e3a9-b90d-44cd-a2bd-eeb7dbe255b0.jpg?1783909063",
@@ -182847,6 +182977,19 @@
 "type_line": "Legendary Creature — Vulcan Human Scientist",
 "uri": "https://scryfall.com/card/trk/253/spock-always-your-friend"
 },
+"spock, voice of reason": {
+"art": "front/9/e/9e4610a4-42ea-4de8-b46a-555d28ee519d.jpg?1793187627",
+"artist": "JB Casacop",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/9/e/9e4610a4-42ea-4de8-b46a-555d28ee519d.jpg?1793187627",
+"mana": "{2}{U}",
+"name": "Spock, Voice of Reason",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Vulcan Human Scientist",
+"uri": "https://scryfall.com/card/trc/181/spock-voice-of-reason"
+},
 "spoils of evil": {
 "art": "front/f/d/fd368eb6-72f0-42d4-afa5-3daa7de949ff.jpg?1783947494",
 "artist": "Quinton Hoover",
@@ -186291,6 +186434,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/clb/196/storm-kings-thunder"
+},
+"storm of forms": {
+"art": "front/5/f/5fab4f0d-006d-4a94-80ba-924f19b42f63.jpg?1783923367",
+"artist": "Campbell White",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/5/f/5fab4f0d-006d-4a94-80ba-924f19b42f63.jpg?1783923367",
+"mana": "{3}{U}",
+"name": "Storm of Forms",
+"rarity": "rare",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/ncc/32/storm-of-forms"
 },
 "storm of memories": {
 "art": "front/2/5/253266de-0eeb-46c7-9912-145586661fc4.jpg?1783904817",
@@ -212994,6 +213150,19 @@
 "type_line": "Creature — Dragon",
 "uri": "https://scryfall.com/card/rvr/129/utvara-hellkite"
 },
+"uugguu, the omniplasm": {
+"art": "front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.jpg?1792741800",
+"artist": "Franz Vohwinkel",
+"cmc": 3.0,
+"colors": "BGU",
+"img": "front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.jpg?1792741800",
+"mana": "{B}{G}{U}",
+"name": "Uugguu, the Omniplasm",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Ooze",
+"uri": "https://scryfall.com/card/mbc/54/uugguu-the-omniplasm"
+},
 "uurg, spawn of turg": {
 "art": "front/d/1/d1974536-9e4f-4808-9e49-a036ec7bf65c.jpg?1783906023",
 "artist": "Nicholas Gregory",
@@ -217530,6 +217699,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Bard",
 "uri": "https://scryfall.com/card/tdm/33/voice-of-victory"
+},
+"void attendant": {
+"art": "front/b/3/b3ccc905-bd43-4925-8eb9-fb9abcc81e29.jpg?1783911905",
+"artist": "Viktor Titov",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/b/3/b3ccc905-bd43-4925-8eb9-fb9abcc81e29.jpg?1783911905",
+"mana": "{2}{G}",
+"name": "Void Attendant",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Eldrazi Processor",
+"uri": "https://scryfall.com/card/otc/212/void-attendant"
 },
 "void extrapolator": {
 "art": "front/0/e/0eae2efb-bf25-48ee-9c07-9098008110ad.jpg?1789556787",
