@@ -283,6 +283,19 @@
 "type_line": "Creature — Human Monk",
 "uri": "https://scryfall.com/card/2x2/100/abbot-of-keral-keep"
 },
+"abby, merciless soldier": {
+"art": "front/2/8/28e11b59-c677-4235-a377-18921c5131f0.jpg?1783905138",
+"artist": "Wayne Wu",
+"cmc": 3.0,
+"colors": "GR",
+"img": "front/2/8/28e11b59-c677-4235-a377-18921c5131f0.jpg?1783905138",
+"mana": "{1}{R}{G}",
+"name": "Abby, Merciless Soldier",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Survivor",
+"uri": "https://scryfall.com/card/sld/2202/abby-merciless-soldier"
+},
 "abdel adrian, gorion's ward": {
 "art": "front/3/9/396f9198-67b6-45d8-91b4-dc853bff9623.jpg?1783922823",
 "artist": "Karl Kopinski",
@@ -1999,6 +2012,19 @@
 "type_line": "Creature — Turtle",
 "uri": "https://scryfall.com/card/fdn/150/aegis-turtle"
 },
+"aeolipile": {
+"art": "front/5/3/533dc518-125b-4286-b0d3-32cb67c4c13b.jpg?1783942595",
+"artist": "Heather Hudson",
+"cmc": 2.0,
+"colors": "",
+"img": "front/5/3/533dc518-125b-4286-b0d3-32cb67c4c13b.jpg?1783942595",
+"mana": "{2}",
+"name": "Aeolipile",
+"rarity": "common",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/me2/202/aeolipile"
+},
 "aeon engine": {
 "art": "front/e/a/ea4dfdd7-f35a-45d6-9fc7-2c096f92dd5f.jpg?1783932794",
 "artist": "Ralph Horsley",
@@ -2193,6 +2219,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Wizard",
 "uri": "https://scryfall.com/card/j25/283/aether-channeler"
+},
+"aether chaser": {
+"art": "front/2/9/290cde84-d97a-4737-aff2-c443a4e43f7d.jpg?1783936757",
+"artist": "Jason Rainville",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/2/9/290cde84-d97a-4737-aff2-c443a4e43f7d.jpg?1783936757",
+"mana": "{1}{R}",
+"name": "Aether Chaser",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Artificer",
+"uri": "https://scryfall.com/card/aer/76/aether-chaser"
 },
 "aether flash": {
 "art": "front/7/8/780f9197-e910-4c7a-bb4b-2c4a94903c39.jpg?1783945476",
@@ -2882,6 +2921,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Mutant Warrior",
 "uri": "https://scryfall.com/card/pip/89/agent-frank-horrigan"
+},
+"agent maria hill": {
+"art": "front/9/e/9e327c67-1cf1-4d82-903c-b41c8e7cf747.jpg?1783902980",
+"artist": "Jake Murray",
+"cmc": 1.0,
+"colors": "W",
+"img": "front/9/e/9e327c67-1cf1-4d82-903c-b41c8e7cf747.jpg?1783902980",
+"mana": "{W}",
+"name": "Agent Maria Hill",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Spy Hero",
+"uri": "https://scryfall.com/card/msh/2/agent-maria-hill"
 },
 "agent of the iron throne": {
 "art": "front/5/a/5a5984d3-1e76-4d97-9373-b59cfa9c38ae.jpg?1783922772",
@@ -16103,6 +16155,19 @@
 "type": "Creature",
 "type_line": "Creature — Bear",
 "uri": "https://scryfall.com/card/fdn/552/bear-cub"
+},
+"bear trap": {
+"art": "front/e/2/e27c27d6-dc3a-4420-bb35-d97dc216e002.jpg?1783909433",
+"artist": "Michele Giorgi",
+"cmc": 1.0,
+"colors": "",
+"img": "front/e/2/e27c27d6-dc3a-4420-bb35-d97dc216e002.jpg?1783909433",
+"mana": "{1}",
+"name": "Bear Trap",
+"rarity": "common",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/dsk/243/bear-trap"
 },
 "bear umbra": {
 "art": "front/5/a/5a195fb1-f2e9-4e05-8a04-c335e1afbef6.jpg?1783923955",
@@ -34850,6 +34915,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/ody/124/coffin-purge"
 },
+"coffin queen": {
+"art": "front/6/3/632b83e3-f0c5-4135-96db-0bf33e6067aa.jpg?1783938486",
+"artist": "Kaja Foglio",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/6/3/632b83e3-f0c5-4135-96db-0bf33e6067aa.jpg?1783938486",
+"mana": "{2}{B}",
+"name": "Coffin Queen",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Zombie Wizard",
+"uri": "https://scryfall.com/card/tpr/87/coffin-queen"
+},
 "cogwork assembler": {
 "art": "front/e/4/e4bfde3f-f7d3-4902-b3cd-23f3fa53eff4.jpg?1783930116",
 "artist": "Joseph Meehan",
@@ -42650,6 +42728,19 @@
 "type_line": "Legendary Creature — Dwarf Noble",
 "uri": "https://scryfall.com/card/hob/8/d%C3%A1in-lord-of-the-iron-hills"
 },
+"dakkon blackblade": {
+"art": "front/2/3/235bbf86-02ad-497b-b698-e60930bbde9c.jpg?1783942933",
+"artist": "Richard Kane Ferguson",
+"cmc": 6.0,
+"colors": "BUW",
+"img": "front/2/3/235bbf86-02ad-497b-b698-e60930bbde9c.jpg?1783942933",
+"mana": "{2}{W}{U}{U}{B}",
+"name": "Dakkon Blackblade",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Warrior",
+"uri": "https://scryfall.com/card/me1/143/dakkon-blackblade"
+},
 "dakkon, shadow slayer": {
 "art": "front/0/0/0013a9c4-77a1-418d-85c2-bd68b65cd3d4.jpg?1783926818",
 "artist": "Richard Kane Ferguson",
@@ -49384,6 +49475,19 @@
 "type_line": "Creature — Human Pirate",
 "uri": "https://scryfall.com/card/otc/162/dire-fleet-daredevil"
 },
+"dire fleet hoarder": {
+"art": "front/9/c/9cd2e253-db7c-4c34-8cd5-8aca28752a60.jpg?1783908733",
+"artist": "Deruchenko Alexander",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/9/c/9cd2e253-db7c-4c34-8cd5-8aca28752a60.jpg?1783908733",
+"mana": "{1}{B}",
+"name": "Dire Fleet Hoarder",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Pirate",
+"uri": "https://scryfall.com/card/j25/422/dire-fleet-hoarder"
+},
 "dire fleet ravager": {
 "art": "front/0/d/0d114e88-c5bd-416d-b9f1-25be1432c98c.jpg?1783911931",
 "artist": "Bram Sels",
@@ -50592,6 +50696,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/m19/51/divination"
+},
+"divine intervention": {
+"art": "front/e/2/e250897e-a875-4c3c-bfec-4a09143dd587.jpg?1783942247",
+"artist": "Amy Weber",
+"cmc": 8.0,
+"colors": "W",
+"img": "front/e/2/e250897e-a875-4c3c-bfec-4a09143dd587.jpg?1783942247",
+"mana": "{6}{W}{W}",
+"name": "Divine Intervention",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/me3/8/divine-intervention"
 },
 "divine offering": {
 "art": "front/f/e/fe7c7a65-5a96-4986-877b-b34583092bb6.jpg?1783941393",
@@ -61487,6 +61604,19 @@
 "type_line": "Artifact Creature — Human Soldier",
 "uri": "https://scryfall.com/card/mh2/12/esper-sentinel"
 },
+"esper sojourners": {
+"art": "front/8/9/896d502a-d9c3-4101-92af-a8c9d945f47b.jpg?1783942417",
+"artist": "John Avon",
+"cmc": 3.0,
+"colors": "BUW",
+"img": "front/8/9/896d502a-d9c3-4101-92af-a8c9d945f47b.jpg?1783942417",
+"mana": "{W}{U}{B}",
+"name": "Esper Sojourners",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Artifact Creature — Vedalken Wizard",
+"uri": "https://scryfall.com/card/arb/107/esper-sojourners"
+},
 "esper stormblade": {
 "art": "front/e/6/e60ac6f0-fdec-4e2c-86c6-02d36c7bbaf5.jpg?1783942412",
 "artist": "Matt Stewart",
@@ -64216,6 +64346,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Saga // Enchantment Creature — Goblin Shaman",
 "uri": "https://scryfall.com/card/neo/141/fable-of-the-mirror-breaker-reflection-of-kiki-jiki"
+},
+"fabled hero": {
+"art": "front/6/4/642d9a5c-5697-4747-adce-5a71bcf1c086.jpg?1783939820",
+"artist": "Aaron Miller",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/6/4/642d9a5c-5697-4747-adce-5a71bcf1c086.jpg?1783939820",
+"mana": "{1}{W}{W}",
+"name": "Fabled Hero",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Human Soldier",
+"uri": "https://scryfall.com/card/ths/12/fabled-hero"
 },
 "fabled passage": {
 "art": "front/5/e/5ea98881-83bf-4daa-9d53-9e638340ea2e.jpg?1793112001",
@@ -68065,6 +68208,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/soc/213/final-act"
 },
+"final flourish": {
+"art": "front/0/9/09a4dcdb-6939-4d9f-8921-549e0ddc9f63.jpg?1783917010",
+"artist": "Raluca Marinescu",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/0/9/09a4dcdb-6939-4d9f-8921-549e0ddc9f63.jpg?1783917010",
+"mana": "{1}{B}",
+"name": "Final Flourish",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/mom/104/final-flourish"
+},
 "final fortune": {
 "art": "front/f/b/fb80afc3-4887-42a0-afb2-7fa997981fb2.jpg?1783945470",
 "artist": "Greg Hildebrandt & Tim Hildebrandt",
@@ -69845,6 +70001,19 @@
 "type": "Creature",
 "type_line": "Artifact Creature — Necron",
 "uri": "https://scryfall.com/card/40k/34/flayed-one"
+},
+"flayer husk": {
+"art": "front/2/0/20b394f9-644d-426e-801b-110774092018.jpg?1783930109",
+"artist": "Igor Kieryluk",
+"cmc": 1.0,
+"colors": "",
+"img": "front/2/0/20b394f9-644d-426e-801b-110774092018.jpg?1783930109",
+"mana": "{1}",
+"name": "Flayer Husk",
+"rarity": "common",
+"type": "Artifact",
+"type_line": "Artifact — Equipment",
+"uri": "https://scryfall.com/card/2xm/256/flayer-husk"
 },
 "flayer of loyalties": {
 "art": "front/3/3/33f3ee0c-1e73-42b6-841d-0a878a80002a.jpg?1783915487",
@@ -73316,6 +73485,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/dft/126/fuel-the-flames"
+},
+"fugitive codebreaker": {
+"art": "front/b/6/b682bf8a-06dc-4828-bc46-9e1427bf981f.jpg?1783912881",
+"artist": "Joseph Weston",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/b/6/b682bf8a-06dc-4828-bc46-9e1427bf981f.jpg?1783912881",
+"mana": "{1}{R}",
+"name": "Fugitive Codebreaker",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Goblin Rogue",
+"uri": "https://scryfall.com/card/mkm/127/fugitive-codebreaker"
 },
 "fugitive droid": {
 "art": "front/5/0/50c4e65f-00dc-4fc5-bd5c-8482c2848f4c.jpg?1783904115",
@@ -79049,6 +79231,19 @@
 "type": "Creature",
 "type_line": "Creature — Vampire Soldier",
 "uri": "https://scryfall.com/card/lci/15/glorifier-of-suffering"
+},
+"glorious charge": {
+"art": "front/f/8/f8672cfd-e34b-4587-9e24-015e03c7574d.jpg?1783940518",
+"artist": "Izzy",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/f/8/f8672cfd-e34b-4587-9e24-015e03c7574d.jpg?1783940518",
+"mana": "{1}{W}",
+"name": "Glorious Charge",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/m13/15/glorious-charge"
 },
 "glorious decay": {
 "art": "front/a/3/a335f396-1004-4fee-842a-a35ff6ba17f2.jpg?1783903658",
@@ -95066,6 +95261,19 @@
 "type_line": "Creature — Orc Warlock",
 "uri": "https://scryfall.com/card/sos/195/imperious-inkmage"
 },
+"imperious mindbreaker": {
+"art": "front/9/5/95a9e722-d7a3-4a19-afd6-6c617aaf8eda.jpg?1783924996",
+"artist": "Olivier Bernard",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/9/5/95a9e722-d7a3-4a19-afd6-6c617aaf8eda.jpg?1783924996",
+"mana": "{1}{U}{U}",
+"name": "Imperious Mindbreaker",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Human Wizard",
+"uri": "https://scryfall.com/card/voc/33/imperious-mindbreaker"
+},
 "imperious oligarch": {
 "art": "front/f/d/fd27ba9e-5b9c-468f-9a44-bf2e89138e72.jpg?1783933646",
 "artist": "Johannes Voss",
@@ -96183,6 +96391,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/rvr/78/infernal-tutor"
+},
+"infernal vessel": {
+"art": "front/8/7/877b6330-2d0b-4f2f-a848-f10b06fb4ef5.jpg?1783909112",
+"artist": "Franz Vohwinkel",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/8/7/877b6330-2d0b-4f2f-a848-f10b06fb4ef5.jpg?1783909112",
+"mana": "{2}{B}",
+"name": "Infernal Vessel",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Human Cleric",
+"uri": "https://scryfall.com/card/fdn/63/infernal-vessel"
 },
 "inferno of the star mounts": {
 "art": "front/c/7/c788c6a6-20d9-4a93-a898-330b085226c4.jpg?1783926476",
@@ -101709,6 +101930,19 @@
 "type_line": "Legendary Creature — Zombie Knight",
 "uri": "https://scryfall.com/card/moc/253/josu-vess-lich-knight"
 },
+"jotun grunt": {
+"art": "front/9/1/91a2217c-8478-479b-a146-2d78f407a36f.jpg?1783941253",
+"artist": "Franz Vohwinkel",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/9/1/91a2217c-8478-479b-a146-2d78f407a36f.jpg?1783941253",
+"mana": "{1}{W}",
+"name": "Jötun Grunt",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Giant Soldier",
+"uri": "https://scryfall.com/card/cmd/16/j%C3%B6tun-grunt"
+},
 "journey of discovery": {
 "art": "front/a/3/a3f4356f-8cfb-43ed-bdf9-6191bb563388.jpg?1783944533",
 "artist": "John Matson",
@@ -102579,6 +102813,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Cat Beast",
 "uri": "https://scryfall.com/card/iko/224/kaheera-the-orphanguard"
+},
+"kai winn, faithless leader": {
+"art": "front/9/7/973ab6cd-fc23-4816-aa08-f77c93e1b1d6.jpg?1793013575",
+"artist": "Wei Guan",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/9/7/973ab6cd-fc23-4816-aa08-f77c93e1b1d6.jpg?1793013575",
+"mana": "{1}{B}",
+"name": "Kai Winn, Faithless Leader",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Bajoran Cleric",
+"uri": "https://scryfall.com/card/trk/118/kai-winn-faithless-leader"
 },
 "kain, traitorous dragoon": {
 "art": "front/f/8/f8c86be0-e1b3-4a78-9254-238dd936914b.jpg?1783906617",
@@ -104998,6 +105245,19 @@
 "type_line": "Legendary Creature — Astartes Berserker",
 "uri": "https://scryfall.com/card/40k/79/kh%C3%A2rn-the-betrayer"
 },
+"khenra spellspear": {
+"art": "front/d/c/dc1454ce-bb49-4b4f-bbca-d77387fa4966.jpg?1783916992",
+"artist": "Artur Nakhodkin",
+"cmc": 2.0,
+"colors": "RU",
+"img": "front/d/c/dc1454ce-bb49-4b4f-bbca-d77387fa4966.jpg?1783916992",
+"mana": "{1}{R}",
+"name": "Khenra Spellspear",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Jackal Warrior // Creature — Phyrexian Jackal",
+"uri": "https://scryfall.com/card/mom/151/khenra-spellspear-gitaxian-spellstalker"
+},
 "kher keep": {
 "art": "front/1/5/15ca0b68-33a1-4d25-b622-d3f5ba05b0a5.jpg?1789599901",
 "artist": "Paolo Parente",
@@ -105583,6 +105843,19 @@
 "type_line": "Legendary Creature — Human Villain",
 "uri": "https://scryfall.com/card/msc/661/kingpin-wilson-fisk"
 },
+"kinjalli's caller": {
+"art": "front/6/2/625211d4-c89c-4aee-a0b0-4bfabd3509ad.jpg?1783935799",
+"artist": "Sara Winters",
+"cmc": 1.0,
+"colors": "W",
+"img": "front/6/2/625211d4-c89c-4aee-a0b0-4bfabd3509ad.jpg?1783935799",
+"mana": "{W}",
+"name": "Kinjalli's Caller",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Cleric",
+"uri": "https://scryfall.com/card/xln/18/kinjallis-caller"
+},
 "kinjalli's sunwing": {
 "art": "front/0/4/04421508-b5ac-4466-9f77-dfef478d3cc2.jpg?1783913896",
 "artist": "Simon Dominic",
@@ -106141,6 +106414,19 @@
 "type": "Land",
 "type_line": "Land",
 "uri": "https://scryfall.com/card/vma/301/kjeldoran-outpost"
+},
+"kjeldoran war cry": {
+"art": "front/3/2/320b2b02-a3ff-4f68-93e6-8539d7caa005.jpg?1783943369",
+"artist": "Michael Phillippi",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/3/2/320b2b02-a3ff-4f68-93e6-8539d7caa005.jpg?1783943369",
+"mana": "{1}{W}",
+"name": "Kjeldoran War Cry",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/csp/13/kjeldoran-war-cry"
 },
 "klauth's will": {
 "art": "front/7/6/761e1f77-5231-4008-829f-99650b429fb3.jpg?1783926238",
@@ -109547,6 +109833,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Human Detective",
 "uri": "https://scryfall.com/card/clu/36/lavinia-foil-to-conspiracy"
+},
+"law-rune enforcer": {
+"art": "front/2/f/2f160c0f-d9c9-4fc1-b61c-a2154bc21879.jpg?1783912564",
+"artist": "Eric Deschamps",
+"cmc": 1.0,
+"colors": "W",
+"img": "front/2/f/2f160c0f-d9c9-4fc1-b61c-a2154bc21879.jpg?1783912564",
+"mana": "{W}",
+"name": "Law-Rune Enforcer",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Soldier",
+"uri": "https://scryfall.com/card/clu/64/law-rune-enforcer"
 },
 "lawless broker": {
 "art": "front/3/8/381b4e3b-85d7-4f61-b395-f278f212bda7.jpg?1783930418",
@@ -113900,6 +114199,19 @@
 "type": "Creature",
 "type_line": "Creature — Demon",
 "uri": "https://scryfall.com/card/rvr/81/lord-of-the-void"
+},
+"lord of tresserhorn": {
+"art": "front/1/d/1d9d8732-9ff2-42e4-bdfc-723cb6a76969.jpg?1783942931",
+"artist": "Anson Maddocks",
+"cmc": 4.0,
+"colors": "BRU",
+"img": "front/1/d/1d9d8732-9ff2-42e4-bdfc-723cb6a76969.jpg?1783942931",
+"mana": "{1}{U}{B}{R}",
+"name": "Lord of Tresserhorn",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Zombie",
+"uri": "https://scryfall.com/card/me1/149/lord-of-tresserhorn"
 },
 "lord skitter's blessing": {
 "art": "front/8/4/84f343a9-883f-4532-ae66-be6470d67d38.jpg?1783915106",
@@ -120113,6 +120425,19 @@
 "type_line": "Legendary Enchantment",
 "uri": "https://scryfall.com/card/dsk/108/meathook-massacre-ii"
 },
+"meatsqueak, hoard lord": {
+"art": "front/9/1/9121582e-5a24-45c6-8c81-c296e379b3fb.jpg?1792740008",
+"artist": "Filipe Pagliuso",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/9/1/9121582e-5a24-45c6-8c81-c296e379b3fb.jpg?1792740008",
+"mana": "{2}{G}",
+"name": "Meatsqueak, Hoard Lord",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Squirrel",
+"uri": "https://scryfall.com/card/mbc/32/meatsqueak-hoard-lord"
+},
 "mech hangar": {
 "art": "front/c/0/c093984d-38cd-4b49-b179-1e289ab442d1.jpg?1783923817",
 "artist": "Julian Kok Joon Wen",
@@ -123064,6 +123389,19 @@
 "type_line": "Creature — Dwarf Knight // Instant — Adventure",
 "uri": "https://scryfall.com/card/woe/141/minecart-daredevil-ride-the-rails"
 },
+"miner's guidewing": {
+"art": "front/9/0/9048cd9d-df3f-4705-a5f4-e5b09760c631.jpg?1783913810",
+"artist": "Allen Douglas",
+"cmc": 1.0,
+"colors": "W",
+"img": "front/9/0/9048cd9d-df3f-4705-a5f4-e5b09760c631.jpg?1783913810",
+"mana": "{W}",
+"name": "Miner's Guidewing",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Bird",
+"uri": "https://scryfall.com/card/lci/24/miners-guidewing"
+},
 "mines of moria": {
 "art": "front/0/b/0be723d6-4ada-4c3f-b87b-8ab83a4bbb8f.jpg?1783916232",
 "artist": "Arthur Yuan",
@@ -124039,6 +124377,19 @@
 "type_line": "Creature — Human Wizard",
 "uri": "https://scryfall.com/card/fdn/47/mischievous-mystic"
 },
+"mischievous poltergeist": {
+"art": "front/d/1/d11803b8-d1df-454d-93ec-b1bb276843b6.jpg?1783946182",
+"artist": "DiTerlizzi",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/d/1/d11803b8-d1df-454d-93ec-b1bb276843b6.jpg?1783946182",
+"mana": "{2}{B}",
+"name": "Mischievous Poltergeist",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Spirit",
+"uri": "https://scryfall.com/card/6ed/144/mischievous-poltergeist"
+},
 "mischievous quanar": {
 "art": "front/d/c/dc48c2db-f5b4-4c24-a5fa-00750b7ff56f.jpg?1783944885",
 "artist": "Lars Grant-West",
@@ -124493,6 +124844,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Human Villain",
 "uri": "https://scryfall.com/card/msh/176/mister-hyde-monster-within"
+},
+"mister immortal": {
+"art": "front/c/a/ca30b59b-e475-422e-8332-44144db78177.jpg?1783903036",
+"artist": "Lucio Parrillo",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/c/a/ca30b59b-e475-422e-8332-44144db78177.jpg?1783903036",
+"mana": "{1}{G}",
+"name": "Mister Immortal",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Mutant Hero",
+"uri": "https://scryfall.com/card/msc/727/mister-immortal"
 },
 "mister negative": {
 "art": "front/2/c/2c9cb13d-55ff-4e26-aa49-755f8bcebc11.jpg?1783905315",
@@ -132553,6 +132917,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Aura",
 "uri": "https://scryfall.com/card/zen/28/nimbus-wings"
+},
+"nin, the pain artist": {
+"art": "front/0/0/005ad65e-cf0b-48e9-a314-2ebba5a1400c.jpg?1783935879",
+"artist": "Brad Rigney",
+"cmc": 2.0,
+"colors": "RU",
+"img": "front/0/0/005ad65e-cf0b-48e9-a314-2ebba5a1400c.jpg?1783935879",
+"mana": "{U}{R}",
+"name": "Nin, the Pain Artist",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Vedalken Wizard",
+"uri": "https://scryfall.com/card/c17/183/nin-the-pain-artist"
 },
 "nine lives": {
 "art": "front/e/7/e70b7a73-484e-48f1-944c-3d38866cdc20.jpg?1783930737",
@@ -142018,6 +142395,19 @@
 "type_line": "Creature — Spirit",
 "uri": "https://scryfall.com/card/bok/139/petalmane-baku"
 },
+"petals of insight": {
+"art": "front/1/3/134c8764-028e-4f7f-988d-ffd4d3827eb6.jpg?1783939994",
+"artist": "Anthony S. Waters",
+"cmc": 5.0,
+"colors": "U",
+"img": "front/1/3/134c8764-028e-4f7f-988d-ffd4d3827eb6.jpg?1783939994",
+"mana": "{4}{U}",
+"name": "Petals of Insight",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery — Arcane",
+"uri": "https://scryfall.com/card/mma/60/petals-of-insight"
+},
 "peter parker": {
 "art": "front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg?1783905367",
 "artist": "Thanh Tuấn",
@@ -143798,6 +144188,19 @@
 "type": "Creature",
 "type_line": "Artifact Creature — Construct",
 "uri": "https://scryfall.com/card/dft/238/pit-automaton"
+},
+"pit fight": {
+"art": "front/4/4/4459499c-099b-47d5-b73d-774ff120230f.jpg?1783912517",
+"artist": "Matt Stewart",
+"cmc": 2.0,
+"colors": "GR",
+"img": "front/4/4/4459499c-099b-47d5-b73d-774ff120230f.jpg?1783912517",
+"mana": "{1}{R/G}",
+"name": "Pit Fight",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/clu/202/pit-fight"
 },
 "pit of offerings": {
 "art": "front/b/c/bc7d3957-b483-4a1f-a244-293c90032f5e.jpg?1783913719",
@@ -147750,6 +148153,19 @@
 "type": "Creature",
 "type_line": "Creature — Eldrazi Drone",
 "uri": "https://scryfall.com/card/ogw/46/prophet-of-distortion"
+},
+"prophet of kruphix": {
+"art": "front/4/5/45de923f-fdab-460c-96f4-f62aefa9ad73.jpg?1783939727",
+"artist": "Winona Nelson",
+"cmc": 5.0,
+"colors": "GU",
+"img": "front/4/5/45de923f-fdab-460c-96f4-f62aefa9ad73.jpg?1783939727",
+"mana": "{3}{G}{U}",
+"name": "Prophet of Kruphix",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Human Wizard",
+"uri": "https://scryfall.com/card/ths/199/prophet-of-kruphix"
 },
 "prophet of the scarab": {
 "art": "front/0/2/0208b947-78d9-45bd-855f-846d9a7c547d.jpg?1783907751",
@@ -158214,6 +158630,19 @@
 "type_line": "Legendary Creature — Human Villain",
 "uri": "https://scryfall.com/card/spm/140/rhino-barreling-brute"
 },
+"rhino, terrible trampler": {
+"art": "front/4/b/4bce41d3-d59a-4d70-8df3-1cbb3a13be94.jpg?1783903035",
+"artist": "Erikas Perl",
+"cmc": 6.0,
+"colors": "G",
+"img": "front/4/b/4bce41d3-d59a-4d70-8df3-1cbb3a13be94.jpg?1783903035",
+"mana": "{4}{G}{G}",
+"name": "Rhino, Terrible Trampler",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Villain",
+"uri": "https://scryfall.com/card/msc/730/rhino-terrible-trampler"
+},
 "rhoda, geist avenger": {
 "art": "front/c/4/c434e774-c908-46b9-ba18-52e1efe092de.jpg?1783925007",
 "artist": "Randy Vargas",
@@ -159006,6 +159435,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/ltr/220/ringsight"
+},
+"rinoa, angel wing": {
+"art": "front/7/6/76a9b08e-53f7-48d7-a024-3e2bf2318391.jpg?1783904654",
+"artist": "Lius Lasahido",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/7/6/76a9b08e-53f7-48d7-a024-3e2bf2318391.jpg?1783904654",
+"mana": "{2}{W}",
+"name": "Rinoa, Angel Wing",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Rebel Warlock",
+"uri": "https://scryfall.com/card/fic/450/rinoa-angel-wing"
 },
 "rionya, fire dancer": {
 "art": "front/0/8/086e68b5-0f89-46d0-9a04-7f8658a9ab53.jpg?1783903772",
@@ -160398,6 +160840,19 @@
 "type_line": "Legendary Creature — Rhino Mutant",
 "uri": "https://scryfall.com/card/tmc/33/rocksteady-mutant-marauder"
 },
+"rocky rebuke": {
+"art": "front/5/2/52fd910f-6d42-41f5-a4be-f375aa254ea2.jpg?1783904937",
+"artist": "Hokyoung Kim",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/5/2/52fd910f-6d42-41f5-a4be-f375aa254ea2.jpg?1783904937",
+"mana": "{1}{G}",
+"name": "Rocky Rebuke",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/tla/193/rocky-rebuke"
+},
 "rocky tar pit": {
 "art": "front/2/a/2aa1f7c6-f888-4384-9626-f106571e164c.jpg?1783906008",
 "artist": "Jeff Miracola",
@@ -160761,6 +161216,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/msc/808/romantic-rendezvous"
+},
+"romulus": {
+"art": "front/1/b/1bce111b-b07c-4589-9b6d-f0b5f320808c.jpg?1792632971",
+"artist": "Carlos Dattoli",
+"cmc": 0,
+"colors": "BU",
+"img": "front/1/b/1bce111b-b07c-4589-9b6d-f0b5f320808c.jpg?1792632971",
+"mana": "",
+"name": "Romulus",
+"rarity": "common",
+"type": "Land",
+"type_line": "Land — Planet",
+"uri": "https://scryfall.com/card/trk/294/romulus"
 },
 "rona's vortex": {
 "art": "front/b/d/bdf96533-f28a-4465-893b-0c9394d5b8d7.jpg?1783921346",
@@ -161450,6 +161918,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/c21/101/rout"
+},
+"roving actuator": {
+"art": "front/1/1/1111173b-ea49-4de4-b5b0-07d768c626b9.jpg?1783905948",
+"artist": "Sergey Glushakov",
+"cmc": 4.0,
+"colors": "R",
+"img": "front/1/1/1111173b-ea49-4de4-b5b0-07d768c626b9.jpg?1783905948",
+"mana": "{3}{R}",
+"name": "Roving Actuator",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Artifact Creature — Robot",
+"uri": "https://scryfall.com/card/eoe/157/roving-actuator"
 },
 "roving harper": {
 "art": "front/c/6/c6b0ed9c-9a99-4a50-80a9-396420a8dcf9.jpg?1783922804",
@@ -167119,6 +167600,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/usg/213/scrap"
 },
+"scrap compactor": {
+"art": "front/1/2/12ccd555-60d4-49a1-b022-1e119344172a.jpg?1783907846",
+"artist": "Viko Menezes",
+"cmc": 1.0,
+"colors": "",
+"img": "front/1/2/12ccd555-60d4-49a1-b022-1e119344172a.jpg?1783907846",
+"mana": "{1}",
+"name": "Scrap Compactor",
+"rarity": "common",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/dft/242/scrap-compactor"
+},
 "scrap mastery": {
 "art": "front/b/c/bc6d966e-fa6b-4eb4-b854-7425f5553518.jpg?1783934737",
 "artist": "Dan Murayama Scott",
@@ -167339,6 +167833,19 @@
 "type": "Creature",
 "type_line": "Creature — Siren Bard",
 "uri": "https://scryfall.com/card/fra/65/screeching-soulbreaker"
+},
+"scribe of the mindful": {
+"art": "front/3/4/34ffaefe-1b9e-418d-9760-b7d546f03542.jpg?1783936514",
+"artist": "Bastien L. Deharme",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/3/4/34ffaefe-1b9e-418d-9760-b7d546f03542.jpg?1783936514",
+"mana": "{2}{U}",
+"name": "Scribe of the Mindful",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Cleric",
+"uri": "https://scryfall.com/card/akh/68/scribe-of-the-mindful"
 },
 "scriv, the obligator": {
 "art": "front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867",
@@ -167703,6 +168210,19 @@
 "type": "Creature",
 "type_line": "Creature — Cat",
 "uri": "https://scryfall.com/card/j25/24/scythecat-cub"
+},
+"scytheclaw": {
+"art": "front/a/1/a1fc07f5-170f-43a1-9f65-a3f702655226.jpg?1783915591",
+"artist": "James Paick",
+"cmc": 5.0,
+"colors": "",
+"img": "front/a/1/a1fc07f5-170f-43a1-9f65-a3f702655226.jpg?1783915591",
+"mana": "{5}",
+"name": "Scytheclaw",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact — Equipment",
+"uri": "https://scryfall.com/card/cmm/408/scytheclaw"
 },
 "scytheclaw raptor": {
 "art": "front/9/4/9436cf62-56d6-4662-9982-72e9be80d25c.jpg?1783913756",
@@ -170486,6 +171006,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/ktk/54/set-adrift"
 },
+"set phasers to . . .": {
+"art": "front/5/4/54dbf416-973d-46c8-b9be-e863283d328b.jpg?1784036750",
+"artist": "Elizabeth Peiró",
+"cmc": 1.0,
+"colors": "W",
+"img": "front/5/4/54dbf416-973d-46c8-b9be-e863283d328b.jpg?1784036750",
+"mana": "{W}",
+"name": "Set Phasers to . . .",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/trk/34/set-phasers-to-"
+},
 "setessan champion": {
 "art": "front/7/6/7680a8e1-cd59-43c5-8f06-426b918692c8.jpg?1783915420",
 "artist": "Emrah Elmasli",
@@ -170563,6 +171096,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Aura",
 "uri": "https://scryfall.com/card/dmr/176/setons-desire"
+},
+"seton's scout": {
+"art": "front/7/3/732bf7bb-5326-4742-8311-96ddbfe14b38.jpg?1783945140",
+"artist": "Mark Romanoski",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/7/3/732bf7bb-5326-4742-8311-96ddbfe14b38.jpg?1783945140",
+"mana": "{1}{G}",
+"name": "Seton's Scout",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Centaur Druid Scout Archer",
+"uri": "https://scryfall.com/card/tor/138/setons-scout"
 },
 "seton, krosan protector": {
 "art": "front/6/4/641a3bae-9146-4e70-862a-86a56f7c3816.jpg?1783945212",
@@ -170706,6 +171252,19 @@
 "type": "Creature",
 "type_line": "Creature — Zombie",
 "uri": "https://scryfall.com/card/10e/177/severed-legion"
+},
+"severed strands": {
+"art": "front/8/4/84b6b9f4-23ce-44e7-8251-68b687cd7221.jpg?1783908712",
+"artist": "Zack Stella",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/8/4/84b6b9f4-23ce-44e7-8251-68b687cd7221.jpg?1783908712",
+"mana": "{1}{B}",
+"name": "Severed Strands",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/j25/488/severed-strands"
 },
 "sevinne's reclamation": {
 "art": "front/8/d/8deab1ef-4219-4767-a3c4-b61250d0ebe0.jpg?1783903800",
@@ -175673,6 +176232,19 @@
 "type_line": "Creature — Dragon",
 "uri": "https://scryfall.com/card/tdc/233/skarrgan-hellkite"
 },
+"skarrgan pit-skulk": {
+"art": "front/3/0/30991c55-f39d-41f3-b584-f535f5f70f5a.jpg?1783936561",
+"artist": "Liam Sharp",
+"cmc": 1.0,
+"colors": "G",
+"img": "front/3/0/30991c55-f39d-41f3-b584-f535f5f70f5a.jpg?1783936561",
+"mana": "{G}",
+"name": "Skarrgan Pit-Skulk",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Warrior",
+"uri": "https://scryfall.com/card/dds/50/skarrgan-pit-skulk"
+},
 "skateboard": {
 "art": "front/d/e/deadb6d8-3eea-4261-a07c-8536df89e85c.jpg?1783904067",
 "artist": "Hokyoung Kim",
@@ -176934,6 +177506,19 @@
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/evg/25/slate-of-ancestry"
 },
+"slaughter": {
+"art": "front/8/f/8ff06c7d-5e78-4bcf-864b-34487f6555b2.jpg?1783946516",
+"artist": "Pete Venters",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/8/f/8ff06c7d-5e78-4bcf-864b-34487f6555b2.jpg?1783946516",
+"mana": "{2}{B}{B}",
+"name": "Slaughter",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/exo/74/slaughter"
+},
 "slaughter games": {
 "art": "front/b/f/bf37391d-db35-40a7-908a-abb53895793c.jpg?1783940332",
 "artist": "Steve Prescott",
@@ -177128,6 +177713,19 @@
 "type": "Artifact",
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/iko/240/sleeper-dart"
+},
+"sleeping potion": {
+"art": "front/6/f/6f79f4b2-71cd-4f78-a161-d75b162c745e.jpg?1783945624",
+"artist": "Daren Bader",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/6/f/6f79f4b2-71cd-4f78-a161-d75b162c745e.jpg?1783945624",
+"mana": "{1}{U}",
+"name": "Sleeping Potion",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/pls/34/sleeping-potion"
 },
 "sleight of hand": {
 "art": "front/8/0/80dea5c0-ada3-488a-9f2b-f895b92c762f.jpg?1783915115",
@@ -184966,6 +185564,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/nec/110/starstorm"
 },
+"start from scratch": {
+"art": "front/5/5/55c99486-ae64-4293-81fb-a4b02e8fcae6.jpg?1783927350",
+"artist": "Bayard Wu",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/5/5/55c99486-ae64-4293-81fb-a4b02e8fcae6.jpg?1783927350",
+"mana": "{2}{R}",
+"name": "Start from Scratch",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery — Lesson",
+"uri": "https://scryfall.com/card/stx/114/start-from-scratch"
+},
 "start the tardis": {
 "art": "front/f/3/f3574926-dd5a-4997-b9e2-7b051bc59c57.jpg?1783914664",
 "artist": "Mandy Jurgens",
@@ -187357,6 +187968,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Alien Cleric",
 "uri": "https://scryfall.com/card/who/160/strax-sontaran-nurse"
+},
+"stray from history": {
+"art": "front/a/a/aac57a7f-a28b-486a-8d85-c620702a9cc0.jpg?1793359454",
+"artist": "Joel Chaim Holtzman",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/a/a/aac57a7f-a28b-486a-8d85-c620702a9cc0.jpg?1793359454",
+"mana": "{2}{B}",
+"name": "Stray from History",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/trk/130/stray-from-history"
 },
 "stream of consciousness": {
 "art": "front/4/f/4faef057-8734-442b-a213-c309c219cdee.jpg?1783933834",
@@ -195183,6 +195807,19 @@
 "type": "Land",
 "type_line": "Land",
 "uri": "https://scryfall.com/card/trk/302/temporal-anomaly"
+},
+"temporal aperture": {
+"art": "front/5/b/5b5c2555-c707-4814-933a-c275b9ebc0a3.jpg?1783946302",
+"artist": "Michael Sutfin",
+"cmc": 2.0,
+"colors": "",
+"img": "front/5/b/5b5c2555-c707-4814-933a-c275b9ebc0a3.jpg?1783946302",
+"mana": "{2}",
+"name": "Temporal Aperture",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/usg/310/temporal-aperture"
 },
 "temporal cascade": {
 "art": "front/d/a/daf180c6-7ab6-4922-9f5e-73b4f2c9488a.jpg?1783944551",
@@ -203452,6 +204089,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/mmq/108/thwart"
 },
+"thwart the enemy": {
+"art": "front/a/7/a7101f35-d8c9-4320-bffc-8bb25000d103.jpg?1783931029",
+"artist": "Chris Rallis",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/a/7/a7101f35-d8c9-4320-bffc-8bb25000d103.jpg?1783931029",
+"mana": "{2}{G}",
+"name": "Thwart the Enemy",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/iko/173/thwart-the-enemy"
+},
 "thwart the grave": {
 "art": "front/c/c/cc339d3b-9c89-4679-bc83-8399d9a864c7.jpg?1783922439",
 "artist": "Wylie Beckert",
@@ -204283,6 +204933,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Aura",
 "uri": "https://scryfall.com/card/dsc/107/timely-ward"
+},
+"timesifter": {
+"art": "front/5/6/561cab0e-8874-4534-bf79-0c1488a9f0a5.jpg?1783944498",
+"artist": "Dany Orizio",
+"cmc": 5.0,
+"colors": "",
+"img": "front/5/6/561cab0e-8874-4534-bf79-0c1488a9f0a5.jpg?1783944498",
+"mana": "{5}",
+"name": "Timesifter",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/mrd/262/timesifter"
 },
 "timestream navigator": {
 "art": "front/0/8/086afafe-6b6c-4a54-8ce7-0040295d309c.jpg?1783913879",
@@ -207079,6 +207742,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/ltc/25/trap-the-trespassers"
 },
+"trapjaw tyrant": {
+"art": "front/b/2/b2c280c8-3471-4ae1-be96-0f392b095ce2.jpg?1783935330",
+"artist": "Chris Rahn",
+"cmc": 5.0,
+"colors": "W",
+"img": "front/b/2/b2c280c8-3471-4ae1-be96-0f392b095ce2.jpg?1783935330",
+"mana": "{3}{W}{W}",
+"name": "Trapjaw Tyrant",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Creature — Dinosaur",
+"uri": "https://scryfall.com/card/rix/29/trapjaw-tyrant"
+},
 "trapmaker's snare": {
 "art": "front/9/c/9cbc98ab-9f8a-41ed-b368-22f1f4ae594b.jpg?1783942157",
 "artist": "Daarken",
@@ -209054,6 +209730,19 @@
 "type": "Creature",
 "type_line": "Creature — Mutant Ninja Fox",
 "uri": "https://scryfall.com/card/tmt/26/turncoat-kunoichi"
+},
+"turntimber grove": {
+"art": "front/d/0/d0c5c07b-df81-4941-ae7e-2d38e317059d.jpg?1783938247",
+"artist": "Rob Alexander",
+"cmc": 0,
+"colors": "G",
+"img": "front/d/0/d0c5c07b-df81-4941-ae7e-2d38e317059d.jpg?1783938247",
+"mana": "",
+"name": "Turntimber Grove",
+"rarity": "common",
+"type": "Land",
+"type_line": "Land",
+"uri": "https://scryfall.com/card/ddp/34/turntimber-grove"
 },
 "turntimber ranger": {
 "art": "front/a/2/a24bba56-3256-489b-82a2-22748388e110.jpg?1783942129",
@@ -211186,6 +211875,19 @@
 "type": "Creature",
 "type_line": "Creature — Human",
 "uri": "https://scryfall.com/card/tsb/51/uncle-istvan"
+},
+"uncontrolled infestation": {
+"art": "front/d/9/d9ead6c3-a4e9-43e0-ae2a-6eb73033bc49.jpg?1783944870",
+"artist": "Tony Szczudlo",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/d/9/d9ead6c3-a4e9-43e0-ae2a-6eb73033bc49.jpg?1783944870",
+"mana": "{1}{R}",
+"name": "Uncontrolled Infestation",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/scg/108/uncontrolled-infestation"
 },
 "uncover the moon-letters": {
 "art": "front/7/9/79edf5f6-f6b6-4271-bd2a-14a980f30616.jpg?1785496445",
@@ -218909,6 +219611,19 @@
 "type_line": "Creature — Rat",
 "uri": "https://scryfall.com/card/woe/116/voracious-vermin"
 },
+"vorapede": {
+"art": "front/f/2/f20ad28c-80a0-47c4-a5b6-685569d6a718.jpg?1783931156",
+"artist": "Slawomir Maniak",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/f/2/f20ad28c-80a0-47c4-a5b6-685569d6a718.jpg?1783931156",
+"mana": "{2}{G}{G}{G}",
+"name": "Vorapede",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Creature — Insect",
+"uri": "https://scryfall.com/card/c20/195/vorapede"
+},
 "vorel of the hull clade": {
 "art": "front/8/2/82c8cac8-29ce-43cc-bdb4-428c614d8545.jpg?1783913841",
 "artist": "Mike Bierek",
@@ -220377,6 +221092,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/bbd/187/wars-toll"
+},
+"war-torch goblin": {
+"art": "front/2/5/259469b3-1212-4030-97ae-a84f132798d4.jpg?1783943643",
+"artist": "Alex Horley-Orlandelli",
+"cmc": 1.0,
+"colors": "R",
+"img": "front/2/5/259469b3-1212-4030-97ae-a84f132798d4.jpg?1783943643",
+"mana": "{R}",
+"name": "War-Torch Goblin",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Goblin Warrior",
+"uri": "https://scryfall.com/card/rav/151/war-torch-goblin"
 },
 "warbriar blessing": {
 "art": "front/8/2/828a7b4e-fc9d-4db4-bcf1-58b76cb32d0e.jpg?1783908613",
@@ -226071,6 +226799,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Artificer",
 "uri": "https://scryfall.com/card/moc/245/workshop-elders"
+},
+"workshop warchief": {
+"art": "front/2/7/27851834-688f-4929-967d-dfa015194f7f.jpg?1783923096",
+"artist": "Zoltan Boros",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/2/7/27851834-688f-4929-967d-dfa015194f7f.jpg?1783923096",
+"mana": "{3}{G}{G}",
+"name": "Workshop Warchief",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Rhino Warrior",
+"uri": "https://scryfall.com/card/snc/165/workshop-warchief"
 },
 "world at war": {
 "art": "front/a/1/a16cc7c1-733c-479a-83d7-67152191ca8b.jpg?1793197516",
