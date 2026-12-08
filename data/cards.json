@@ -25,6 +25,19 @@
 "type_line": "Creature — Goblin Guest",
 "uri": "https://scryfall.com/card/unf/107m/name-sticker-goblin"
 },
+"70,000 light-years from home": {
+"art": "front/0/2/02080f42-863a-471b-992b-67e35ef1b7b7.jpg?1786005780",
+"artist": "Ariel Orea",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/0/2/02080f42-863a-471b-992b-67e35ef1b7b7.jpg?1786005780",
+"mana": "{1}{W}",
+"name": "70,000 Light-Years from Home",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/trk/1/70000-light-years-from-home"
+},
 "_____ goblin": {
 "art": "front/5/8/5819e3f3-da49-4003-88ce-f3b7bb495787.jpg?1784072707",
 "artist": "Chuck Lukacs",
@@ -11827,6 +11840,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/mkm/152/audience-with-trostani"
 },
+"auditore ambush": {
+"art": "front/7/4/7426f3dc-385b-42ea-85cb-853e6035ca6f.jpg?1783910892",
+"artist": "Julia Vasilyeva",
+"cmc": 4.0,
+"colors": "BU",
+"img": "front/7/4/7426f3dc-385b-42ea-85cb-853e6035ca6f.jpg?1783910892",
+"mana": "{2}{U}{B}",
+"name": "Auditore Ambush",
+"rarity": "rare",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/acr/295/auditore-ambush"
+},
 "augmenter pugilist": {
 "art": "front/d/9/d9131fc3-018a-4975-8795-47be3956160d.jpg?1783927337",
 "artist": "Volkan Baǵa",
@@ -12931,6 +12957,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/msh/124/avengers-disassembled"
+},
+"avengers hangar": {
+"art": "front/c/5/c5d03ebb-1ce9-4a6b-b13e-a72f0b075ae8.jpg?1783902886",
+"artist": "Pablo Mendoza",
+"cmc": 0,
+"colors": "UW",
+"img": "front/c/5/c5d03ebb-1ce9-4a6b-b13e-a72f0b075ae8.jpg?1783902886",
+"mana": "",
+"name": "Avengers Hangar",
+"rarity": "common",
+"type": "Land",
+"type_line": "Land",
+"uri": "https://scryfall.com/card/msh/259/avengers-hangar"
 },
 "avengers quinjet": {
 "art": "front/c/0/c090d4b3-b108-4596-9d6d-738eb5e2249c.jpg?1783903263",
@@ -24593,6 +24632,19 @@
 "type_line": "Legendary Creature — Cat Soldier",
 "uri": "https://scryfall.com/card/j25/58/brimaz-king-of-oreskos"
 },
+"brimstone roundup": {
+"art": "front/b/d/bd13011e-a4fc-4107-988f-60cfc851ecd3.jpg?1783911825",
+"artist": "Milivoj Ćeran",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/b/d/bd13011e-a4fc-4107-988f-60cfc851ecd3.jpg?1783911825",
+"mana": "{1}{R}",
+"name": "Brimstone Roundup",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/otj/115/brimstone-roundup"
+},
 "brimstone volley": {
 "art": "front/9/4/94fa0577-f02a-4d24-835b-fef8d849b37a.jpg?1783930170",
 "artist": "Eytan Zana",
@@ -33680,6 +33732,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/msc/124/cleansing-nova"
 },
+"cleansing ray": {
+"art": "front/7/b/7bf94184-e745-469a-9d55-af0ddacbb9cf.jpg?1783935341",
+"artist": "Anthony Palumbo",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/7/b/7bf94184-e745-469a-9d55-af0ddacbb9cf.jpg?1783935341",
+"mana": "{1}{W}",
+"name": "Cleansing Ray",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/rix/4/cleansing-ray"
+},
 "cleansing wildfire": {
 "art": "front/4/9/492d77e5-acc6-41b8-8930-f39d69234919.jpg?1783929361",
 "artist": "Mathias Kollros",
@@ -37566,6 +37631,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/clb/12/contraband-livestock"
+},
+"contractual safeguard": {
+"art": "front/f/0/f0428cba-a895-4dbd-b495-8f358bb632cf.jpg?1783923376",
+"artist": "Gaboleps",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/f/0/f0428cba-a895-4dbd-b495-8f358bb632cf.jpg?1783923376",
+"mana": "{2}{W}",
+"name": "Contractual Safeguard",
+"rarity": "rare",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/ncc/14/contractual-safeguard"
 },
 "control magic": {
 "art": "front/8/4/84992800-9bad-4598-afd4-f1e59d2e0956.jpg?1783936297",
@@ -56456,6 +56534,19 @@
 "type_line": "Creature — Elemental Crab",
 "uri": "https://scryfall.com/card/blb/48/eddymurk-crab"
 },
+"eddytrail hawk": {
+"art": "front/8/1/81dcaec6-4cb9-46d8-aed1-46f33c67dff2.jpg?1783937235",
+"artist": "James Paick",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/8/1/81dcaec6-4cb9-46d8-aed1-46f33c67dff2.jpg?1783937235",
+"mana": "{1}{W}",
+"name": "Eddytrail Hawk",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Bird",
+"uri": "https://scryfall.com/card/kld/12/eddytrail-hawk"
+},
 "edea, possessed sorceress": {
 "art": "front/6/d/6db60c73-5943-49da-9a8a-f4a382a1c0f0.jpg?1783904655",
 "artist": "Lius Lasahido",
@@ -56936,6 +57027,32 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Elemental God // Legendary Creature — Elemental God",
 "uri": "https://scryfall.com/card/ecl/13/eirdu-carrier-of-dawn-isilu-carrier-of-twilight"
+},
+"eivor, battle-ready": {
+"art": "front/4/2/4242961d-87e8-4dd2-bdea-5d765a5cf136.jpg?1783910900",
+"artist": "Fajareka Setiawan",
+"cmc": 5.0,
+"colors": "RW",
+"img": "front/4/2/4242961d-87e8-4dd2-bdea-5d765a5cf136.jpg?1783910900",
+"mana": "{3}{R}{W}",
+"name": "Eivor, Battle-Ready",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Assassin Warrior",
+"uri": "https://scryfall.com/card/acr/274/eivor-battle-ready"
+},
+"eivor, wolf-kissed": {
+"art": "front/8/8/88667198-3bec-413c-b41e-de96abc8db7b.jpg?1783910972",
+"artist": "Justyna Dura",
+"cmc": 6.0,
+"colors": "GRW",
+"img": "front/8/8/88667198-3bec-413c-b41e-de96abc8db7b.jpg?1783910972",
+"mana": "{3}{R}{G}{W}",
+"name": "Eivor, Wolf-Kissed",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Assassin Warrior",
+"uri": "https://scryfall.com/card/acr/54/eivor-wolf-kissed"
 },
 "eject": {
 "art": "front/a/e/aec83c9a-8ec4-4a5a-b27f-0e74a2b3d21e.jpg?1783906636",
@@ -68415,6 +68532,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/c18/180/finest-hour"
+},
+"firbolg flutist": {
+"art": "front/7/3/73255900-11ac-4a82-bd30-2dc24addd8e6.jpg?1783922740",
+"artist": "Joseph Weston",
+"cmc": 6.0,
+"colors": "R",
+"img": "front/7/3/73255900-11ac-4a82-bd30-2dc24addd8e6.jpg?1783922740",
+"mana": "{4}{R}{R}",
+"name": "Firbolg Flutist",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Giant Bard",
+"uri": "https://scryfall.com/card/clb/174/firbolg-flutist"
 },
 "firdoch core": {
 "art": "front/8/e/8e45cd37-bf97-4742-978d-96f96ed653cd.jpg?1783904397",
@@ -91777,6 +91907,19 @@
 "type_line": "Kindred Enchantment — Elemental",
 "uri": "https://scryfall.com/card/ecc/64/hoofprints-of-the-stag"
 },
+"hookblade": {
+"art": "front/e/1/e17eca56-f658-410f-b505-8cbc87d4f253.jpg?1783910987",
+"artist": "Thanh Tuấn",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/e/1/e17eca56-f658-410f-b505-8cbc87d4f253.jpg?1783910987",
+"mana": "{1}{W}",
+"name": "Hookblade",
+"rarity": "uncommon",
+"type": "Artifact",
+"type_line": "Artifact — Equipment",
+"uri": "https://scryfall.com/card/acr/6/hookblade"
+},
 "hookblade veteran": {
 "art": "front/5/5/551d1f1e-8bc0-4196-8998-0aa7db23b388.jpg?1783910896",
 "artist": "Borja Pindado",
@@ -95494,6 +95637,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Aura",
 "uri": "https://scryfall.com/card/inr/69/imprisoned-in-the-moon"
+},
+"improbable alliance": {
+"art": "front/2/9/29ab3610-342d-4a67-9be8-a7efb89a4b46.jpg?1783917129",
+"artist": "Zoltan Boros",
+"cmc": 2.0,
+"colors": "RU",
+"img": "front/2/9/29ab3610-342d-4a67-9be8-a7efb89a4b46.jpg?1783917129",
+"mana": "{U}{R}",
+"name": "Improbable Alliance",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/moc/329/improbable-alliance"
 },
 "improvisation capstone": {
 "art": "front/d/0/d01fe6e9-49ee-4708-833e-75cd5a9f167c.jpg?1783903667",
@@ -100408,6 +100564,19 @@
 "type": "Creature",
 "type_line": "Creature — Rabbit Warrior",
 "uri": "https://scryfall.com/card/blc/9/jacked-rabbit"
+},
+"jacob frye": {
+"art": "front/2/3/23422e75-e1c7-484b-aa1f-155ef9a998ec.jpg?1783910980",
+"artist": "Lie Setiawan",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/2/3/23422e75-e1c7-484b-aa1f-155ef9a998ec.jpg?1783910980",
+"mana": "{2}{B}",
+"name": "Jacob Frye",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Assassin",
+"uri": "https://scryfall.com/card/acr/27/jacob-frye"
 },
 "jacob hauken, inspector": {
 "art": "front/6/b/6b4529c3-8edb-4909-b910-806450a39d2e.jpg?1783924901",
@@ -107806,6 +107975,19 @@
 "type_line": "Legendary Creature — Zombie Horror",
 "uri": "https://scryfall.com/card/c16/34/kraum-ludevics-opus"
 },
+"kraum, violent cacophony": {
+"art": "front/9/5/958a3e6b-7e20-40ea-8b2c-7c728934b5e5.jpg?1783911792",
+"artist": "Artur Nakhodkin",
+"cmc": 4.0,
+"colors": "RU",
+"img": "front/9/5/958a3e6b-7e20-40ea-8b2c-7c728934b5e5.jpg?1783911792",
+"mana": "{2}{U}{R}",
+"name": "Kraum, Violent Cacophony",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Creature — Zombie Horror",
+"uri": "https://scryfall.com/card/otj/214/kraum-violent-cacophony"
+},
 "krav, the unredeemed": {
 "art": "front/6/7/67bd3c49-ff73-4630-a4ee-c782f03e511d.jpg?1783934878",
 "artist": "Randy Vargas",
@@ -108260,6 +108442,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Saga // Enchantment Creature — Human Shaman",
 "uri": "https://scryfall.com/card/neo/152/kumano-faces-kakkazan-etching-of-kumano"
+},
+"kumena's awakening": {
+"art": "front/3/a/3a86f499-a2d4-47f1-9fc1-b543e5ad5c82.jpg?1783935323",
+"artist": "Zack Stella",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/3/a/3a86f499-a2d4-47f1-9fc1-b543e5ad5c82.jpg?1783935323",
+"mana": "{2}{U}{U}",
+"name": "Kumena's Awakening",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/rix/42/kumenas-awakening"
 },
 "kumena, tyrant of orazca": {
 "art": "front/a/e/aebcbb35-2973-41bf-811a-e2413ef45c3e.jpg?1783913849",
@@ -121854,6 +122049,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/2xm/59/metallic-rebuke"
+},
+"metallurgeon": {
+"art": "front/8/6/8667b405-b871-4d66-936a-55569ac7d682.jpg?1783941917",
+"artist": "Warren Mahy",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/8/6/8667b405-b871-4d66-936a-55569ac7d682.jpg?1783941917",
+"mana": "{1}{W}",
+"name": "Metallurgeon",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Artifact Creature — Human Artificer",
+"uri": "https://scryfall.com/card/arc/2/metallurgeon"
 },
 "metallurgic summonings": {
 "art": "front/3/a/3a769d7e-c749-4845-ba87-808f0386df80.jpg?1783927564",
@@ -153328,6 +153536,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/me2/27/ravages-of-war"
 },
+"raven clan war-axe": {
+"art": "front/0/1/01de51d1-bbea-407c-b19e-dfef7fce1510.jpg?1783910892",
+"artist": "Kim Sokol",
+"cmc": 3.0,
+"colors": "RW",
+"img": "front/0/1/01de51d1-bbea-407c-b19e-dfef7fce1510.jpg?1783910892",
+"mana": "{1}{R}{W}",
+"name": "Raven Clan War-Axe",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact — Equipment",
+"uri": "https://scryfall.com/card/acr/297/raven-clan-war-axe"
+},
 "raven eagle": {
 "art": "front/2/2/2262f24b-db6b-4f86-96d0-47a20fc015ab.jpg?1783904964",
 "artist": "Robin Olausson",
@@ -159656,6 +159877,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/znc/53/rise-from-the-grave"
+},
+"rise from the tides": {
+"art": "front/a/1/a16fccff-ca97-4416-b42f-86d314b1d0af.jpg?1783908155",
+"artist": "Dave Kendall",
+"cmc": 6.0,
+"colors": "U",
+"img": "front/a/1/a16fccff-ca97-4416-b42f-86d314b1d0af.jpg?1783908155",
+"mana": "{5}{U}",
+"name": "Rise from the Tides",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/inr/82/rise-from-the-tides"
 },
 "rise of the dark realms": {
 "art": "front/8/6/8645bf0c-631f-4003-bd24-3e069ae23513.jpg?1783909071",
@@ -193091,6 +193325,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/ktk/57/taigams-scheming"
 },
+"taigam, master opportunist": {
+"art": "front/8/6/8693d631-05f6-414d-9e49-6385746e8960.jpg?1783907388",
+"artist": "Joshua Raphael",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/8/6/8693d631-05f6-414d-9e49-6385746e8960.jpg?1783907388",
+"mana": "{1}{U}",
+"name": "Taigam, Master Opportunist",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Monk",
+"uri": "https://scryfall.com/card/tdm/60/taigam-master-opportunist"
+},
 "taigam, ojutai master": {
 "art": "front/b/4/b47e2781-544f-442c-98d0-43b9d91bab03.jpg?1783935935",
 "artist": "Simon Dominic",
@@ -200318,6 +200565,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Saga // Enchantment Creature — Fox Monk",
 "uri": "https://scryfall.com/card/neo/34/the-restoration-of-eiganjo-architect-of-restoration"
+},
+"the revelations of ezio": {
+"art": "front/e/d/ed77def5-ac92-4907-805d-261cae0db357.jpg?1783910980",
+"artist": "Lixin Yin",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/e/d/ed77def5-ac92-4907-805d-261cae0db357.jpg?1783910980",
+"mana": "{2}{B}",
+"name": "The Revelations of Ezio",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment — Saga",
+"uri": "https://scryfall.com/card/acr/31/the-revelations-of-ezio"
 },
 "the ring goes south": {
 "art": "front/3/c/3c8a4c7d-527c-49ea-a115-a9e747c0fd03.jpg?1783916261",
@@ -217219,6 +217479,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/con/38/view-from-above"
 },
+"viewpoint synchronization": {
+"art": "front/b/0/b0f10999-c7c2-462e-bd75-e3710f7a3364.jpg?1783910975",
+"artist": "Daniel Correia",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/b/0/b0f10999-c7c2-462e-bd75-e3710f7a3364.jpg?1783910975",
+"mana": "{4}{G}",
+"name": "Viewpoint Synchronization",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/acr/43/viewpoint-synchronization"
+},
 "vigean graftmage": {
 "art": "front/4/a/4aa0a951-0018-41bb-8e82-c3844983a753.jpg?1783938416",
 "artist": "Alan Pollack",
@@ -222769,6 +223042,19 @@
 "type": "Creature",
 "type_line": "Creature — Drix Artificer",
 "uri": "https://scryfall.com/card/eoe/169/weftstalker-ardent"
+},
+"weftwalking": {
+"art": "front/3/9/39d48ddd-4529-4284-9da3-5272ad362b9b.jpg?1783905972",
+"artist": "Rovina Cai",
+"cmc": 6.0,
+"colors": "U",
+"img": "front/3/9/39d48ddd-4529-4284-9da3-5272ad362b9b.jpg?1783905972",
+"mana": "{4}{U}{U}",
+"name": "Weftwalking",
+"rarity": "mythic",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/eoe/86/weftwalking"
 },
 "weight of spires": {
 "art": "front/d/5/d5f26a87-4562-450c-800b-7d4acc1ae17b.jpg?1783943416",
