@@ -31522,6 +31522,19 @@
 "type_line": "Creature — Dragon",
 "uri": "https://scryfall.com/card/clb/784/chaos-dragon"
 },
+"chaos maw": {
+"art": "front/8/0/8094908b-1d3a-42df-bc27-8456fbb98e65.jpg?1783936032",
+"artist": "Steve Argyle",
+"cmc": 7.0,
+"colors": "R",
+"img": "front/8/0/8094908b-1d3a-42df-bc27-8456fbb98e65.jpg?1783936032",
+"mana": "{5}{R}{R}",
+"name": "Chaos Maw",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Hellion",
+"uri": "https://scryfall.com/card/hou/87/chaos-maw"
+},
 "chaos mutation": {
 "art": "front/c/c/ccaa5e8d-7113-4b9a-af63-ea61b93a8e5e.jpg?1783920860",
 "artist": "Lie Setiawan",
@@ -49838,6 +49851,19 @@
 "type": "Creature",
 "type_line": "Creature — Elf Druid // Land",
 "uri": "https://scryfall.com/card/mh3/250/disciple-of-freyalise-garden-of-freyalise"
+},
+"disciple of grace": {
+"art": "front/1/d/1d1790cb-34e4-4f23-8a13-1906fd9a956f.jpg?1783945098",
+"artist": "Thomas M. Baxa",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/1/d/1d1790cb-34e4-4f23-8a13-1906fd9a956f.jpg?1783945098",
+"mana": "{1}{W}",
+"name": "Disciple of Grace",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Cleric",
+"uri": "https://scryfall.com/card/ons/25/disciple-of-grace"
 },
 "disciple of griselbrand": {
 "art": "front/3/0/30c9c0f0-2668-4163-8158-fada2d953cb3.jpg?1783939676",
@@ -166560,6 +166586,19 @@
 "type_line": "Land",
 "uri": "https://scryfall.com/card/mh2/254/scalding-tarn"
 },
+"scalding tongs": {
+"art": "front/3/4/34136f2c-3edd-4ca3-b1ef-1fdcaa4518a0.jpg?1783946601",
+"artist": "Randy Gallegos",
+"cmc": 2.0,
+"colors": "",
+"img": "front/3/4/34136f2c-3edd-4ca3-b1ef-1fdcaa4518a0.jpg?1783946601",
+"mana": "{2}",
+"name": "Scalding Tongs",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/tmp/307/scalding-tongs"
+},
 "scalding viper": {
 "art": "front/5/8/58e72bfb-6f64-4647-afb6-b5ad4737121c.jpg?1783915062",
 "artist": "Andrew Mar",
@@ -172110,6 +172149,19 @@
 "type": "Creature",
 "type_line": "Creature — Plant Zombie",
 "uri": "https://scryfall.com/card/ddj/57/shambling-shell"
+},
+"shambling swarm": {
+"art": "front/b/5/b5b93715-985f-4719-a3c3-044c2a150e96.jpg?1783945152",
+"artist": "Arnie Swekel",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/b/5/b5b93715-985f-4719-a3c3-044c2a150e96.jpg?1783945152",
+"mana": "{1}{B}{B}{B}",
+"name": "Shambling Swarm",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Horror",
+"uri": "https://scryfall.com/card/tor/82/shambling-swarm"
 },
 "shambling vent": {
 "art": "front/1/f/1f5bf05a-04a1-4dde-845b-eced21a785fa.jpg?1783922366",
@@ -188956,6 +189008,19 @@
 "type": "Creature",
 "type_line": "Artifact Creature — Construct",
 "uri": "https://scryfall.com/card/vma/285/su-chi"
+},
+"su-chi cave guard": {
+"art": "front/b/b/bb04dad2-4561-4cef-9cee-80d6f1a44bee.jpg?1783920012",
+"artist": "Dmitry Burmak",
+"cmc": 8.0,
+"colors": "",
+"img": "front/b/b/bb04dad2-4561-4cef-9cee-80d6f1a44bee.jpg?1783920012",
+"mana": "{8}",
+"name": "Su-Chi Cave Guard",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Artifact Creature — Construct",
+"uri": "https://scryfall.com/card/bro/249/su-chi-cave-guard"
 },
 "subcommander t'pol": {
 "art": "front/7/d/7d90016d-c2cb-457b-9d97-c3b9411c46e3.jpg?1793013074",
