@@ -44431,6 +44431,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/blb/9/dawns-truce"
 },
+"dawn-blessed pennant": {
+"art": "front/2/9/294266b6-0343-4fa5-90b8-0adf7df490e4.jpg?1783904399",
+"artist": "Igor Krstic",
+"cmc": 1.0,
+"colors": "",
+"img": "front/2/9/294266b6-0343-4fa5-90b8-0adf7df490e4.jpg?1783904399",
+"mana": "{1}",
+"name": "Dawn-Blessed Pennant",
+"rarity": "uncommon",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/ecl/254/dawn-blessed-pennant"
+},
 "dawnbreak reclaimer": {
 "art": "front/b/6/b6d097f4-4831-4611-81d9-3a09b7926d1a.jpg?1783934774",
 "artist": "Tyler Jacobson",
@@ -96158,6 +96171,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/m13/55/index"
 },
+"indominus rex, alpha": {
+"art": "front/2/5/25e6ebfb-8f0b-44f0-a911-103ade41c6bc.jpg?1783913634",
+"artist": "Miro Petrov",
+"cmc": 5.0,
+"colors": "BGU",
+"img": "front/2/5/25e6ebfb-8f0b-44f0-a911-103ade41c6bc.jpg?1783913634",
+"mana": "{1}{U/B}{U/B}{G}{G}",
+"name": "Indominus Rex, Alpha",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Dinosaur Mutant",
+"uri": "https://scryfall.com/card/rex/14/indominus-rex-alpha"
+},
 "indomitable ancients": {
 "art": "front/a/4/a4e20d78-8c01-40ed-bc69-89d4d5028552.jpg?1783907123",
 "artist": "Pete Venters",
@@ -98926,6 +98952,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/ddj/31/invoke-the-firemind"
+},
+"invoke the winds": {
+"art": "front/a/d/ad7b423a-bfd1-47aa-bd2c-64a169b96924.jpg?1783923902",
+"artist": "Olivier Bernard",
+"cmc": 5.0,
+"colors": "U",
+"img": "front/a/d/ad7b423a-bfd1-47aa-bd2c-64a169b96924.jpg?1783923902",
+"mana": "{1}{U}{U}{U}{U}",
+"name": "Invoke the Winds",
+"rarity": "rare",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/neo/58/invoke-the-winds"
 },
 "involuntary employment": {
 "art": "front/f/3/f3ad3d62-2f24-4562-b3fa-809213dbc4a4.jpg?1783909064",
@@ -145007,6 +145046,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Orc Efreet",
 "uri": "https://scryfall.com/card/soc/250/plargg-and-nassari"
+},
+"plasm capture": {
+"art": "front/1/1/11ee15d5-1c93-4c30-911f-32e2aabf020e.jpg?1783911896",
+"artist": "Chase Stone",
+"cmc": 4.0,
+"colors": "GU",
+"img": "front/1/1/11ee15d5-1c93-4c30-911f-32e2aabf020e.jpg?1783911896",
+"mana": "{G}{G}{U}{U}",
+"name": "Plasm Capture",
+"rarity": "rare",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/otc/237/plasm-capture"
 },
 "plasma bolt": {
 "art": "front/a/1/a1a1834b-76c2-4496-b8c5-18b69ab34c4c.jpg?1783905948",
