@@ -33914,6 +33914,19 @@
 "type_line": "Creature — Shapeshifter",
 "uri": "https://scryfall.com/card/c19/82/clever-impersonator"
 },
+"clickslither": {
+"art": "front/3/a/3ab74f04-8aaa-438e-97b4-bfa1db4c5442.jpg?1783938767",
+"artist": "Kev Walker",
+"cmc": 4.0,
+"colors": "R",
+"img": "front/3/a/3ab74f04-8aaa-438e-97b4-bfa1db4c5442.jpg?1783938767",
+"mana": "{1}{R}{R}{R}",
+"name": "Clickslither",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Insect",
+"uri": "https://scryfall.com/card/evg/34/clickslither"
+},
 "cliffgate": {
 "art": "front/5/5/557470dc-c594-4b26-81b9-356bedb0c215.jpg?1783922659",
 "artist": "Emmanuel Shiu",
