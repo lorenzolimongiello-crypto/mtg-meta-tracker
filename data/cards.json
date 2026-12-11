@@ -13673,6 +13673,19 @@
 "type_line": "Creature — Human Pirate",
 "uri": "https://scryfall.com/card/lcc/144/azure-fleet-admiral"
 },
+"azusa's many journeys": {
+"art": "front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+"artist": "Lindsey Look",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+"mana": "{1}{G}",
+"name": "Azusa's Many Journeys",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment — Saga // Enchantment Creature — Human Monk",
+"uri": "https://scryfall.com/card/neo/172/azusas-many-journeys-likeness-of-the-seeker"
+},
 "azusa, lost but seeking": {
 "art": "front/2/f/2fe97fbe-a6d6-4e96-8c26-f81bcdf579a1.jpg?1783915637",
 "artist": "Winona Nelson",
@@ -14881,6 +14894,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Human Wizard",
 "uri": "https://scryfall.com/card/aer/28/baral-chief-of-compliance"
+},
+"barbara wright": {
+"art": "front/4/1/414bdd33-549d-4690-917c-ea48decffbbb.jpg?1783914681",
+"artist": "Irina Nordsol",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/4/1/414bdd33-549d-4690-917c-ea48decffbbb.jpg?1783914681",
+"mana": "{1}{W}",
+"name": "Barbara Wright",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Advisor",
+"uri": "https://scryfall.com/card/who/14/barbara-wright"
 },
 "barbarian class": {
 "art": "front/6/4/647c2269-bdc7-4455-9158-73abbff6e50e.jpg?1783926485",
@@ -25801,6 +25827,19 @@
 "type": "Land",
 "type_line": "Land",
 "uri": "https://scryfall.com/card/eoc/150/buried-ruin"
+},
+"buried treasure": {
+"art": "front/4/c/4c9c45b6-dedd-4481-a06a-c83ace2f18fa.jpg?1783913727",
+"artist": "Jarel Threat",
+"cmc": 2.0,
+"colors": "",
+"img": "front/4/c/4c9c45b6-dedd-4481-a06a-c83ace2f18fa.jpg?1783913727",
+"mana": "{2}",
+"name": "Buried Treasure",
+"rarity": "common",
+"type": "Artifact",
+"type_line": "Artifact — Treasure",
+"uri": "https://scryfall.com/card/lci/246/buried-treasure"
 },
 "burn at the stake": {
 "art": "front/d/4/d46e9902-81fb-4a3c-9f2f-d3faf031631d.jpg?1783940688",
@@ -45328,6 +45367,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/trk/102/death-is-irrelevant"
 },
+"death kiss": {
+"art": "front/5/3/537b9888-70c5-4bee-8f26-d1457fdf1167.jpg?1783922503",
+"artist": "Daren Bader",
+"cmc": 6.0,
+"colors": "R",
+"img": "front/5/3/537b9888-70c5-4bee-8f26-d1457fdf1167.jpg?1783922503",
+"mana": "{5}{R}",
+"name": "Death Kiss",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Beholder",
+"uri": "https://scryfall.com/card/clb/675/death-kiss"
+},
 "death match": {
 "art": "front/1/4/143e9057-267a-4c78-b72a-4f8018b627a8.jpg?1783945071",
 "artist": "rk post",
@@ -55728,6 +55780,19 @@
 "type_line": "Legendary Creature — Human Warrior",
 "uri": "https://scryfall.com/card/sld/428/baldin-century-herdmaster"
 },
+"eager construct": {
+"art": "front/7/5/75bcd27b-e530-4001-977b-0f563dcb8ed1.jpg?1783908608",
+"artist": "Craig J Spearing",
+"cmc": 2.0,
+"colors": "",
+"img": "front/7/5/75bcd27b-e530-4001-977b-0f563dcb8ed1.jpg?1783908608",
+"mana": "{2}",
+"name": "Eager Construct",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Artifact Creature — Construct",
+"uri": "https://scryfall.com/card/j25/749/eager-construct"
+},
 "eagle of the great shelf": {
 "art": "front/3/f/3feca644-5f65-4477-bbc8-d505cec6f3a5.jpg?1784797947",
 "artist": "Yuhong Ding",
@@ -60043,6 +60108,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/mic/116/endless-ranks-of-the-dead"
+},
+"endless sands": {
+"art": "front/f/4/f436df63-41b9-416d-8e41-035261d4d0cc.jpg?1783931127",
+"artist": "Noah Bradley",
+"cmc": 0,
+"colors": "",
+"img": "front/f/4/f436df63-41b9-416d-8e41-035261d4d0cc.jpg?1783931127",
+"mana": "",
+"name": "Endless Sands",
+"rarity": "rare",
+"type": "Land",
+"type_line": "Land — Desert",
+"uri": "https://scryfall.com/card/c20/272/endless-sands"
 },
 "endrek sahr, master breeder": {
 "art": "front/1/2/123490fb-5908-45f2-b376-7959ccdf9c3e.jpg?1783915678",
@@ -76840,6 +76918,19 @@
 "type_line": "Legendary Creature — Fungus Shaman",
 "uri": "https://scryfall.com/card/2x2/216/ghave-guru-of-spores"
 },
+"ghen, arcanum weaver": {
+"art": "front/4/b/4b335496-05d2-40f5-a52c-10029f7fa008.jpg?1783928775",
+"artist": "Kieran Yanner",
+"cmc": 3.0,
+"colors": "BRW",
+"img": "front/4/b/4b335496-05d2-40f5-a52c-10029f7fa008.jpg?1783928775",
+"mana": "{R}{W}{B}",
+"name": "Ghen, Arcanum Weaver",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Wizard",
+"uri": "https://scryfall.com/card/cmr/275/ghen-arcanum-weaver"
+},
 "ghirapur aether grid": {
 "art": "front/4/e/4ec852e9-bff8-4a07-8bc9-165484494c62.jpg?1783917147",
 "artist": "Cynthia Sheppard",
@@ -81337,6 +81428,19 @@
 "type": "Creature",
 "type_line": "Artifact Creature — Dinosaur Thopter",
 "uri": "https://scryfall.com/card/mat/31/gold-forged-thopteryx"
+},
+"goldberry, river-daughter": {
+"art": "front/b/f/bf4f0a7c-620e-4ed8-8da3-fa6564e8a0cd.jpg?1783916317",
+"artist": "Marie Magny",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/b/f/bf4f0a7c-620e-4ed8-8da3-fa6564e8a0cd.jpg?1783916317",
+"mana": "{1}{U}",
+"name": "Goldberry, River-Daughter",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Nymph",
+"uri": "https://scryfall.com/card/ltr/52/goldberry-river-daughter"
 },
 "goldbug, humanity's ally": {
 "art": "front/8/e/8e4a8db9-ef57-4ea0-952c-1e5d343fb5d9.jpg?1783919904",
@@ -91152,6 +91256,19 @@
 "type": "Land",
 "type_line": "Land",
 "uri": "https://scryfall.com/card/ogw/171/hissing-quagmire"
+},
+"historian's boon": {
+"art": "front/0/d/0da48d1e-0dec-461a-9a1d-477408b297e6.jpg?1783921470",
+"artist": "Irina Nordsol",
+"cmc": 4.0,
+"colors": "W",
+"img": "front/0/d/0da48d1e-0dec-461a-9a1d-477408b297e6.jpg?1783921470",
+"mana": "{3}{W}",
+"name": "Historian's Boon",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/dmc/21/historians-boon"
 },
 "history of benalia": {
 "art": "front/d/1/d134385d-b01c-41c7-bb2d-30722b44dc5a.jpg?1783935041",
@@ -121841,6 +121958,19 @@
 "type": "Creature",
 "type_line": "Creature — Merfolk Noble",
 "uri": "https://scryfall.com/card/lcc/164/merfolk-sovereign"
+},
+"merfolk traders": {
+"art": "front/e/b/ebacbf23-4b69-481c-aaf7-5de7b4a6db6f.jpg?1783946741",
+"artist": "DiTerlizzi",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/e/b/ebacbf23-4b69-481c-aaf7-5de7b4a6db6f.jpg?1783946741",
+"mana": "{1}{U}",
+"name": "Merfolk Traders",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Merfolk",
+"uri": "https://scryfall.com/card/wth/43/merfolk-traders"
 },
 "merfolk trickster": {
 "art": "front/3/5/359b2f2b-7b58-47b6-b00c-8616f981e3a3.jpg?1783935025",
@@ -175205,6 +175335,19 @@
 "type_line": "Artifact Creature — Scarecrow",
 "uri": "https://scryfall.com/card/jmp/485/signpost-scarecrow"
 },
+"sigurd, jarl of ravensthorpe": {
+"art": "front/2/5/25ceade9-f12a-4724-b198-312fb4b1210b.jpg?1783910967",
+"artist": "Alexander Gering",
+"cmc": 3.0,
+"colors": "GRW",
+"img": "front/2/5/25ceade9-f12a-4724-b198-312fb4b1210b.jpg?1783910967",
+"mana": "{R}{G}{W}",
+"name": "Sigurd, Jarl of Ravensthorpe",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Warrior",
+"uri": "https://scryfall.com/card/acr/66/sigurd-jarl-of-ravensthorpe"
+},
 "silas renn, seeker adept": {
 "art": "front/4/e/4e3fe912-1374-47c7-b73f-89ef55c479c1.jpg?1783937082",
 "artist": "Joseph Meehan",
@@ -175984,6 +176127,19 @@
 "type": "Artifact",
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/big/6/simulacrum-synthesizer"
+},
+"sin prodder": {
+"art": "front/d/b/db89172e-0542-4858-9e65-38b1bac8cdeb.jpg?1783930377",
+"artist": "Jack Wang",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/d/b/db89172e-0542-4858-9e65-38b1bac8cdeb.jpg?1783930377",
+"mana": "{2}{R}",
+"name": "Sin Prodder",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Devil",
+"uri": "https://scryfall.com/card/jmp/363/sin-prodder"
 },
 "sin, spira's punishment": {
 "art": "front/6/5/659be746-bd31-4a70-8cec-7798da78b0b5.jpg?1783906563",
@@ -188944,6 +189100,19 @@
 "type_line": "Land",
 "uri": "https://scryfall.com/card/clu/21/study"
 },
+"study break": {
+"art": "front/e/f/ef7cd813-0781-4fd7-8748-2716e1eeb4b9.jpg?1783927382",
+"artist": "Cristi Balanescu",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/e/f/ef7cd813-0781-4fd7-8748-2716e1eeb4b9.jpg?1783927382",
+"mana": "{1}{W}",
+"name": "Study Break",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/stx/34/study-break"
+},
 "study hall": {
 "art": "front/9/3/93f812bc-7663-4504-b566-79e2c0a0f845.jpg?1783903718",
 "artist": "Andreas Rocha",
@@ -198252,6 +198421,19 @@
 "type_line": "Legendary Creature — Avatar Demon",
 "uri": "https://scryfall.com/card/ltr/195/the-balrog-durins-bane"
 },
+"the bath song": {
+"art": "front/f/b/fb11c04f-6f17-4da4-bbf6-0bd09de6e544.jpg?1783916322",
+"artist": "JB Casacop",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/f/b/fb11c04f-6f17-4da4-bbf6-0bd09de6e544.jpg?1783916322",
+"mana": "{3}{U}",
+"name": "The Bath Song",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment — Saga",
+"uri": "https://scryfall.com/card/ltr/40/the-bath-song"
+},
 "the battle of bywater": {
 "art": "front/9/b/9bae7a4d-9117-43c5-a048-80a0ddadc034.jpg?1783916337",
 "artist": "Tomas Duchek",
@@ -199253,6 +199435,19 @@
 "type_line": "Legendary Creature — Time Lord Doctor",
 "uri": "https://scryfall.com/card/who/128/the-first-doctor"
 },
+"the first iroan games": {
+"art": "front/4/b/4b05ada5-8e5f-4158-bd28-e6c24e4a2299.jpg?1783931539",
+"artist": "Noah Bradley",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/4/b/4b05ada5-8e5f-4158-bd28-e6c24e4a2299.jpg?1783931539",
+"mana": "{2}{G}",
+"name": "The First Iroan Games",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment — Saga",
+"uri": "https://scryfall.com/card/thb/170/the-first-iroan-games"
+},
 "the first sliver": {
 "art": "front/0/6/06d4fbe1-8a2f-4958-bb85-1a1e5f1e8d87.jpg?1783933086",
 "artist": "Svetlin Velinov",
@@ -199590,6 +199785,19 @@
 "type": "Artifact",
 "type_line": "Legendary Artifact",
 "uri": "https://scryfall.com/card/trk/265/the-holodeck"
+},
+"the horus heresy": {
+"art": "front/c/9/c9551a51-2bbd-425b-a634-185921a96865.jpg?1783920846",
+"artist": "Roman Tishenin",
+"cmc": 6.0,
+"colors": "BRU",
+"img": "front/c/9/c9551a51-2bbd-425b-a634-185921a96865.jpg?1783920846",
+"mana": "{3}{U}{B}{R}",
+"name": "The Horus Heresy",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment — Saga",
+"uri": "https://scryfall.com/card/40k/126/the-horus-heresy"
 },
 "the howling abomination": {
 "art": "front/5/a/5aa862c3-69a3-4d6c-abe8-201e1868c204.jpg?1783917774",
@@ -206272,6 +206480,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Elf Scout",
 "uri": "https://scryfall.com/card/war/224/tolsimir-friend-to-wolves"
+},
+"tom bombadil": {
+"art": "front/2/a/2ab04c49-76a1-4896-8dca-8cb4c615f489.jpg?1783916244",
+"artist": "Dmitry Burmak",
+"cmc": 5.0,
+"colors": "BGRUW",
+"img": "front/2/a/2ab04c49-76a1-4896-8dca-8cb4c615f489.jpg?1783916244",
+"mana": "{W}{U}{B}{R}{G}",
+"name": "Tom Bombadil",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Legendary Creature — God Bard",
+"uri": "https://scryfall.com/card/ltr/234/tom-bombadil"
 },
 "tom paris, risk-taker": {
 "art": "front/0/4/04ea9781-885c-479b-9b96-c08ba56a6438.jpg?1793111792",
@@ -221417,6 +221638,19 @@
 "type": "Creature",
 "type_line": "Legendary Artifact Creature — Human Hero",
 "uri": "https://scryfall.com/card/msh/238/war-machine-legacy-of-iron"
+},
+"war of the last alliance": {
+"art": "front/6/0/60ddf2cd-5b33-4c8a-a610-8e6a15404dde.jpg?1783916322",
+"artist": "Alexander Forssberg",
+"cmc": 4.0,
+"colors": "W",
+"img": "front/6/0/60ddf2cd-5b33-4c8a-a610-8e6a15404dde.jpg?1783916322",
+"mana": "{3}{W}",
+"name": "War of the Last Alliance",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment — Saga",
+"uri": "https://scryfall.com/card/ltr/36/war-of-the-last-alliance"
 },
 "war priest of thune": {
 "art": "front/b/2/b222a639-dd46-40f9-835d-3c68b74c295e.jpg?1783937622",
