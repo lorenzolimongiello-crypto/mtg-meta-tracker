@@ -1466,6 +1466,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/rvr/99/act-of-treason"
 },
+"act on impulse": {
+"art": "front/b/f/bfe513d1-2509-4051-ba85-49a19479fa5c.jpg?1783939177",
+"artist": "Brad Rigney",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/b/f/bfe513d1-2509-4051-ba85-49a19479fa5c.jpg?1783939177",
+"mana": "{2}{R}",
+"name": "Act on Impulse",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/m15/126/act-on-impulse"
+},
 "activated sleeper": {
 "art": "front/3/4/343d01cf-9806-4c2d-a993-ddc9ed248d7f.jpg?1783921470",
 "artist": "Mathias Kollros",
@@ -19913,6 +19926,19 @@
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/fic/34/blitzball-stadium"
 },
+"blizzard strix": {
+"art": "front/2/1/217dfa26-d3ad-4fe8-9db4-ddd753a4b679.jpg?1783933150",
+"artist": "Suzanne Helmigh",
+"cmc": 5.0,
+"colors": "U",
+"img": "front/2/1/217dfa26-d3ad-4fe8-9db4-ddd753a4b679.jpg?1783933150",
+"mana": "{4}{U}",
+"name": "Blizzard Strix",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Snow Creature — Bird",
+"uri": "https://scryfall.com/card/mh1/42/blizzard-strix"
+},
 "bloated contaminator": {
 "art": "front/4/1/411bda96-6c65-475d-9850-0a9b3eefa553.jpg?1783918018",
 "artist": "Johann Bodin",
@@ -30287,6 +30313,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/dtk/8/center-soul"
 },
+"central elevator": {
+"art": "front/e/5/e548befc-4cd4-46be-951f-045452261cda.jpg?1783909499",
+"artist": "Cristi Balanescu",
+"cmc": 7.0,
+"colors": "U",
+"img": "front/e/5/e548befc-4cd4-46be-951f-045452261cda.jpg?1783909499",
+"mana": "{3}{U}",
+"name": "Central Elevator // Promising Stairs",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment — Room // Enchantment — Room",
+"uri": "https://scryfall.com/card/dsk/44/central-elevator-promising-stairs"
+},
 "cephalid broker": {
 "art": "front/a/5/a5b435ee-82cc-41df-a09f-cf3602e31c23.jpg?1783935550",
 "artist": "Dave Dorman",
@@ -33316,6 +33355,19 @@
 "type_line": "Creature — Elf Druid Soldier",
 "uri": "https://scryfall.com/card/bro/175/citanul-stalwart"
 },
+"citizen v, helmut zemo": {
+"art": "front/4/c/4c2bdc18-9648-44a2-97dd-b0e03789d186.jpg?1783903065",
+"artist": "Toni Infante",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/4/c/4c2bdc18-9648-44a2-97dd-b0e03789d186.jpg?1783903065",
+"mana": "{2}{B}",
+"name": "Citizen V, Helmut Zemo",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Noble Villain",
+"uri": "https://scryfall.com/card/msc/650/citizen-v-helmut-zemo"
+},
 "citizen's crowbar": {
 "art": "front/b/6/b68896f5-1e13-400a-a327-b6c6f00858b7.jpg?1783923162",
 "artist": "Slawomir Maniak",
@@ -33445,6 +33497,19 @@
 "type": "Creature",
 "type_line": "Artifact Creature — Construct",
 "uri": "https://scryfall.com/card/bro/233/cityscape-leveler"
+},
+"civic wayfinder": {
+"art": "front/5/e/5e9754ec-18d1-4c0f-abdd-49ce2d778083.jpg?1783937272",
+"artist": "Cyril Van Der Haegen",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/5/e/5e9754ec-18d1-4c0f-abdd-49ce2d778083.jpg?1783937272",
+"mana": "{2}{G}",
+"name": "Civic Wayfinder",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Elf Druid Warrior",
+"uri": "https://scryfall.com/card/ddr/5/civic-wayfinder"
 },
 "clachan festival": {
 "art": "front/3/2/324b5234-ffbf-4801-a475-8f693679ae2f.jpg?1783904510",
@@ -67402,6 +67467,19 @@
 "type_line": "Legendary Creature — Human Warrior",
 "uri": "https://scryfall.com/card/tdm/184/felothar-dawn-of-the-abzan"
 },
+"femeref enchantress": {
+"art": "front/2/0/20ba72c7-7957-4d02-b41e-c0132fe1f2e6.jpg?1783946978",
+"artist": "D. Alexander Gregory",
+"cmc": 2.0,
+"colors": "GW",
+"img": "front/2/0/20ba72c7-7957-4d02-b41e-c0132fe1f2e6.jpg?1783946978",
+"mana": "{G}{W}",
+"name": "Femeref Enchantress",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Human Druid",
+"uri": "https://scryfall.com/card/vis/129/femeref-enchantress"
+},
 "feral abomination": {
 "art": "front/b/2/b2890cb5-7899-42f4-9686-a8b5ac796c23.jpg?1783932993",
 "artist": "Darek Zabrocki",
@@ -81000,6 +81078,19 @@
 "type_line": "Creature — Goblin Warrior",
 "uri": "https://scryfall.com/card/m19/144/goblin-trashmaster"
 },
+"goblin trenches": {
+"art": "front/0/6/06625dee-d2e6-4efa-a385-5113d0fe78ac.jpg?1783937552",
+"artist": "Filip Burburan",
+"cmc": 3.0,
+"colors": "RW",
+"img": "front/0/6/06625dee-d2e6-4efa-a385-5113d0fe78ac.jpg?1783937552",
+"mana": "{1}{R}{W}",
+"name": "Goblin Trenches",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/ema/203/goblin-trenches"
+},
 "goblin vandal": {
 "art": "front/b/7/b7ad3b81-f706-4b33-b1ec-7600182a5232.jpg?1783946726",
 "artist": "Franz Vohwinkel",
@@ -83222,6 +83313,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Trill Human Officer",
 "uri": "https://scryfall.com/card/trk/238/gray-and-adira-forever-joined"
+},
+"gray harbor merfolk": {
+"art": "front/1/b/1b211832-907e-43d6-81af-c58fdd427303.jpg?1783922787",
+"artist": "Ben Wootten",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/1/b/1b211832-907e-43d6-81af-c58fdd427303.jpg?1783922787",
+"mana": "{1}{U}",
+"name": "Gray Harbor Merfolk",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Merfolk Rogue",
+"uri": "https://scryfall.com/card/clb/75/gray-harbor-merfolk"
 },
 "gray merchant of asphodel": {
 "art": "front/0/0/00d001d0-fd29-4b7c-9d0e-9131b995f910.jpg?1783909617",
@@ -89736,6 +89840,19 @@
 "type_line": "Creature — Demon",
 "uri": "https://scryfall.com/card/aer/64/herald-of-anguish"
 },
+"herald of dromoka": {
+"art": "front/8/9/8987b2af-66d6-4271-a139-37e544cdec62.jpg?1783938615",
+"artist": "Zack Stella",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/8/9/8987b2af-66d6-4271-a139-37e544cdec62.jpg?1783938615",
+"mana": "{1}{W}",
+"name": "Herald of Dromoka",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Warrior",
+"uri": "https://scryfall.com/card/dtk/22/herald-of-dromoka"
+},
 "herald of eternal dawn": {
 "art": "front/c/9/c9fdfebf-98e0-4718-bac3-6eee1cd0623d.jpg?1783909125",
 "artist": "Martina Fačková",
@@ -90619,6 +90736,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Druid",
 "uri": "https://scryfall.com/card/aer/110/hidden-herbalists"
+},
+"hidden herd": {
+"art": "front/2/0/20f07992-1f81-440a-a80a-164c44d0a471.jpg?1783946314",
+"artist": "Andrew Robinson",
+"cmc": 1.0,
+"colors": "G",
+"img": "front/2/0/20f07992-1f81-440a-a80a-164c44d0a471.jpg?1783946314",
+"mana": "{G}",
+"name": "Hidden Herd",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/usg/262/hidden-herd"
 },
 "hidden hideout": {
 "art": "front/f/3/f356522c-018d-43c7-988a-9ef9829ae75c.jpg?1783904160",
@@ -112133,6 +112263,19 @@
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/mrd/197/lifespark-spellbomb"
 },
+"lifespring druid": {
+"art": "front/a/3/a3657719-7d4d-46db-a5f4-699ee2032ebe.jpg?1783938187",
+"artist": "Willian Murai",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/a/3/a3657719-7d4d-46db-a5f4-699ee2032ebe.jpg?1783938187",
+"mana": "{2}{G}",
+"name": "Lifespring Druid",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Elf Druid",
+"uri": "https://scryfall.com/card/bfz/177/lifespring-druid"
+},
 "lifestream's blessing": {
 "art": "front/4/8/48b4101b-3428-4b6b-818a-6097a093e9b5.jpg?1783906352",
 "artist": "Kotakan",
@@ -127445,6 +127588,19 @@
 "type_line": "Legendary Creature — Vampire Scientist Villain",
 "uri": "https://scryfall.com/card/spm/137/morbius-the-living-vampire"
 },
+"morcant's eyes": {
+"art": "front/a/7/a730b254-ff7c-4f89-a559-b44ad7fd6c6c.jpg?1783904431",
+"artist": "David Palumbo",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/a/7/a730b254-ff7c-4f89-a559-b44ad7fd6c6c.jpg?1783904431",
+"mana": "{1}{G}",
+"name": "Morcant's Eyes",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Kindred Enchantment — Elf",
+"uri": "https://scryfall.com/card/ecl/185/morcants-eyes"
+},
 "morcant's loyalist": {
 "art": "front/1/7/175c6b1c-8790-41a2-ae15-5031206c410f.jpg?1783904405",
 "artist": "Evyn Fong",
@@ -130421,6 +130577,19 @@
 "type": "Creature",
 "type_line": "Creature — Zombie Insect",
 "uri": "https://scryfall.com/card/j25/468/nantuko-husk"
+},
+"nantuko mentor": {
+"art": "front/4/8/48cb5283-d384-490e-a0a5-2d10c1acc8cc.jpg?1783945213",
+"artist": "John Matson",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/4/8/48cb5283-d384-490e-a0a5-2d10c1acc8cc.jpg?1783945213",
+"mana": "{2}{G}",
+"name": "Nantuko Mentor",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Insect Druid",
+"uri": "https://scryfall.com/card/ody/255/nantuko-mentor"
 },
 "nantuko shade": {
 "art": "front/f/b/fb4c5dd4-79dc-4bd2-8c18-897924a4a959.jpg?1783918476",
@@ -139743,6 +139912,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/dmr/96/oversold-cemetery"
 },
+"overwhelmed apprentice": {
+"art": "front/8/6/8659092e-4fe8-42be-ab03-efc99ed37436.jpg?1783932651",
+"artist": "Jason Rainville",
+"cmc": 1.0,
+"colors": "U",
+"img": "front/8/6/8659092e-4fe8-42be-ab03-efc99ed37436.jpg?1783932651",
+"mana": "{U}",
+"name": "Overwhelmed Apprentice",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Human Wizard",
+"uri": "https://scryfall.com/card/eld/60/overwhelmed-apprentice"
+},
 "overwhelming denial": {
 "art": "front/3/3/33ff1000-1a4e-43f6-aa02-1dbe9fac6901.jpg?1783937918",
 "artist": "Jama Jurabaev",
@@ -139755,6 +139937,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/ogw/61/overwhelming-denial"
+},
+"overwhelming instinct": {
+"art": "front/2/d/2d9e3793-7ddc-45c5-b25d-acd5cb96026f.jpg?1783945038",
+"artist": "Ron Spears",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/2/d/2d9e3793-7ddc-45c5-b25d-acd5cb96026f.jpg?1783945038",
+"mana": "{2}{G}",
+"name": "Overwhelming Instinct",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/ons/276/overwhelming-instinct"
 },
 "overwhelming intellect": {
 "art": "front/9/6/9624bbf9-15b0-40f9-9f02-f2af3f1220f8.jpg?1783940412",
@@ -142004,6 +142199,19 @@
 "type": "Creature",
 "type_line": "Creature — Pegasus // Instant — Adventure",
 "uri": "https://scryfall.com/card/clb/36/pegasus-guardian-rescue-the-foal"
+},
+"pegasus stampede": {
+"art": "front/7/4/7418d65f-1017-4f98-b039-db4228769454.jpg?1783938506",
+"artist": "Mark Zug",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/7/4/7418d65f-1017-4f98-b039-db4228769454.jpg?1783938506",
+"mana": "{1}{W}",
+"name": "Pegasus Stampede",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/tpr/24/pegasus-stampede"
 },
 "pelakka predation": {
 "art": "front/e/6/e63f8b20-f45b-4293-9aac-cdc021939be6.jpg?1783929374",
@@ -149194,6 +149402,19 @@
 "type_line": "Artifact — Equipment",
 "uri": "https://scryfall.com/card/who/181/psychic-paper"
 },
+"psychic pickpocket": {
+"art": "front/9/5/956b90ca-1012-4132-bf2f-bc3825ed16ac.jpg?1783923141",
+"artist": "Will Gist",
+"cmc": 5.0,
+"colors": "U",
+"img": "front/9/5/956b90ca-1012-4132-bf2f-bc3825ed16ac.jpg?1783923141",
+"mana": "{4}{U}",
+"name": "Psychic Pickpocket",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Octopus Rogue",
+"uri": "https://scryfall.com/card/snc/54/psychic-pickpocket"
+},
 "psychic possession": {
 "art": "front/e/8/e8364ce0-4c11-4af0-9f4b-e4c20d640dfc.jpg?1783943437",
 "artist": "Mark Tedin",
@@ -156109,6 +156330,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/who/151/regenerations-restored"
+},
+"regenesis": {
+"art": "front/1/8/18a362c1-af92-4094-a7c2-f09952767606.jpg?1783933666",
+"artist": "James Paick",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/1/8/18a362c1-af92-4094-a7c2-f09952767606.jpg?1783933666",
+"mana": "{3}{G}{G}",
+"name": "Regenesis",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/rna/136/regenesis"
 },
 "regent murktide": {
 "art": null,
@@ -209146,6 +209380,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/mm2/132/tribal-flames"
 },
+"tribal unity": {
+"art": "front/f/1/f1379753-0a37-4e33-ac46-8ef33cb98b06.jpg?1783942317",
+"artist": "Ron Spears",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/f/1/f1379753-0a37-4e33-ac46-8ef33cb98b06.jpg?1783942317",
+"mana": "{X}{2}{G}",
+"name": "Tribal Unity",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/hop/80/tribal-unity"
+},
 "tribble cluster": {
 "art": "front/f/0/f00ed9b5-a8dc-4774-af85-ea6be45ac9f3.jpg?1793281181",
 "artist": "Leesha Hannigan",
@@ -214111,6 +214358,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/mh2/270/upheaval"
+},
+"upriser renegade": {
+"art": "front/6/2/62d878c2-a340-4751-adaa-e50b0bb85423.jpg?1783923855",
+"artist": "David Auden Nash",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/6/2/62d878c2-a340-4751-adaa-e50b0bb85423.jpg?1783923855",
+"mana": "{1}{R}",
+"name": "Upriser Renegade",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Human Samurai",
+"uri": "https://scryfall.com/card/neo/170/upriser-renegade"
 },
 "ur-golem's eye": {
 "art": "front/7/a/7a2ea921-8ef9-4a31-b484-73375e828d34.jpg?1783938814",
@@ -219428,6 +219688,19 @@
 "type": "Creature",
 "type_line": "Creature — Spirit Cleric",
 "uri": "https://scryfall.com/card/inr/50/voice-of-the-blessed"
+},
+"voice of the woods": {
+"art": "front/3/0/30582551-8236-41d5-bedf-818f4af97d3f.jpg?1783908612",
+"artist": "Néstor Ossandón Leal",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/3/0/30582551-8236-41d5-bedf-818f4af97d3f.jpg?1783908612",
+"mana": "{3}{G}{G}",
+"name": "Voice of the Woods",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Elf",
+"uri": "https://scryfall.com/card/j25/738/voice-of-the-woods"
 },
 "voice of victory": {
 "art": "front/e/c/ec3de5f4-bb55-4ab9-995f-f3e0dc22c1bb.jpg?1783907401",
