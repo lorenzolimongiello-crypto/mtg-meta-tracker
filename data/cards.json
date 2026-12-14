@@ -1609,6 +1609,19 @@
 "type_line": "Artifact — Equipment",
 "uri": "https://scryfall.com/card/fdc/243/adaptive-omnitool"
 },
+"adaptive sporesinger": {
+"art": "front/3/d/3db6d202-9c6f-4485-9224-173b23de7054.jpg?1783918020",
+"artist": "Dave Kendall",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/3/d/3db6d202-9c6f-4485-9224-173b23de7054.jpg?1783918020",
+"mana": "{2}{G}",
+"name": "Adaptive Sporesinger",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Phyrexian Druid",
+"uri": "https://scryfall.com/card/one/157/adaptive-sporesinger"
+},
 "adaptive training post": {
 "art": "front/6/5/654a1564-0356-44ad-b1ab-8c1a556fc244.jpg?1783907183",
 "artist": "Ben Maier",
@@ -6952,6 +6965,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/ema/79/annihilate"
 },
+"annihilating fire": {
+"art": "front/a/e/ae12fd10-c13e-4777-a233-96204ec75ac1.jpg?1783940358",
+"artist": "Clint Cearley",
+"cmc": 3.0,
+"colors": "R",
+"img": "front/a/e/ae12fd10-c13e-4777-a233-96204ec75ac1.jpg?1783940358",
+"mana": "{1}{R}{R}",
+"name": "Annihilating Fire",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/rtr/85/annihilating-fire"
+},
 "annihilating glare": {
 "art": "front/b/e/be5d0b95-ec12-4e8e-99a0-7aca457f9107.jpg?1783918052",
 "artist": "Konstantin Porubov",
@@ -10682,6 +10708,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Human Rebel Noble",
 "uri": "https://scryfall.com/card/fin/7/ashe-princess-of-dalmasca"
+},
+"ashen ghoul": {
+"art": "front/6/5/65373ddc-7ca0-4284-be3c-ebdd09c1ccb3.jpg?1783942626",
+"artist": "Ron Spencer",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/6/5/65373ddc-7ca0-4284-be3c-ebdd09c1ccb3.jpg?1783942626",
+"mana": "{3}{B}",
+"name": "Ashen Ghoul",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Zombie",
+"uri": "https://scryfall.com/card/me2/78/ashen-ghoul"
 },
 "ashen rider": {
 "art": "front/1/f/1f2054d9-d10f-4127-aece-71c3f0ef547c.jpg?1783921856",
@@ -15362,6 +15401,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Human Wizard",
 "uri": "https://scryfall.com/card/m21/45/barrin-tolarian-archmage"
+},
+"barrow ghoul": {
+"art": "front/f/7/f7055007-83dd-40fe-b2a1-4b3132f636db.jpg?1783946736",
+"artist": "Bryan Talbot",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/f/7/f7055007-83dd-40fe-b2a1-4b3132f636db.jpg?1783946736",
+"mana": "{1}{B}",
+"name": "Barrow Ghoul",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Zombie",
+"uri": "https://scryfall.com/card/wth/61/barrow-ghoul"
 },
 "barrow naughty": {
 "art": "front/6/7/67da5ad8-4de2-4bd4-8b95-f2657e1fdee5.jpg?1783915111",
@@ -22721,6 +22773,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/trc/12/borg-incursion"
 },
+"borg queen, perfection manifest": {
+"art": "front/c/b/cb07e5e4-154e-4ba5-85a4-ecc78f1555d2.jpg?1784036713",
+"artist": "PINDURSKI",
+"cmc": 6.0,
+"colors": "B",
+"img": "front/c/b/cb07e5e4-154e-4ba5-85a4-ecc78f1555d2.jpg?1784036713",
+"mana": "{4}{B}{B}",
+"name": "Borg Queen, Perfection Manifest",
+"rarity": "mythic",
+"type": "Creature",
+"type_line": "Legendary Artifact Creature — Borg Noble",
+"uri": "https://scryfall.com/card/trc/197/borg-queen-perfection-manifest"
+},
 "borg scout sphere": {
 "art": "front/0/8/0813b13e-06a3-403b-ac00-6d6edd74935d.jpg?1793020906",
 "artist": "Lordigan",
@@ -23006,6 +23071,19 @@
 "type": "Creature",
 "type_line": "Creature — Treefolk Shaman",
 "uri": "https://scryfall.com/card/mor/114/bosk-banneret"
+},
+"boss uramon, shadow's reach": {
+"art": "front/1/7/17b3e50c-c878-4131-a1ff-250d62699f4f.jpg?1796744229",
+"artist": "Daren Bader",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/1/7/17b3e50c-c878-4131-a1ff-250d62699f4f.jpg?1796744229",
+"mana": "{3}{B}",
+"name": "Boss Uramon, Shadow's Reach",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Human Rogue",
+"uri": "https://scryfall.com/card/mbc/13/boss-uramon-shadows-reach"
 },
 "boss's chauffeur": {
 "art": "front/1/4/147a0ccf-3408-48c7-b4a8-6d81aed39f18.jpg?1783923377",
@@ -30443,6 +30521,19 @@
 "type_line": "Creature — Octopus Wizard",
 "uri": "https://scryfall.com/card/tor/28/cephalid-illusionist"
 },
+"cephalid sage": {
+"art": "front/f/4/f4186eb4-5c79-4616-9a20-c48a6c3f5a82.jpg?1783937621",
+"artist": "Keith Garletts",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/f/4/f4186eb4-5c79-4616-9a20-c48a6c3f5a82.jpg?1783937621",
+"mana": "{3}{U}",
+"name": "Cephalid Sage",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Octopus",
+"uri": "https://scryfall.com/card/ema/41/cephalid-sage"
+},
 "cephalopod sentry": {
 "art": "front/3/0/30c22eb9-5056-4c0b-a5d8-41e09161eb40.jpg?1783918004",
 "artist": "Mathias Kollros",
@@ -37644,6 +37735,19 @@
 "type": "Creature",
 "type_line": "Creature — Phyrexian Zombie",
 "uri": "https://scryfall.com/card/som/58/contagious-nim"
+},
+"contagious vorrac": {
+"art": "front/1/8/18af2c85-e58f-4043-99d3-e90121348aca.jpg?1783918018",
+"artist": "Maxime Minard",
+"cmc": 3.0,
+"colors": "G",
+"img": "front/1/8/18af2c85-e58f-4043-99d3-e90121348aca.jpg?1783918018",
+"mana": "{2}{G}",
+"name": "Contagious Vorrac",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Phyrexian Boar Beast",
+"uri": "https://scryfall.com/card/one/164/contagious-vorrac"
 },
 "containment construct": {
 "art": "front/f/e/feb09084-0fdb-4226-b536-56d856354b5a.jpg?1783903740",
@@ -53479,6 +53583,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/dmr/189/dralnus-crusade"
 },
+"dramatic entrance": {
+"art": "front/4/5/4562a300-8777-4a47-8650-8a2bc2678def.jpg?1783942744",
+"artist": "Mike Dringenberg",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/4/5/4562a300-8777-4a47-8650-8a2bc2678def.jpg?1783942744",
+"mana": "{3}{G}{G}",
+"name": "Dramatic Entrance",
+"rarity": "rare",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/shm/111/dramatic-entrance"
+},
 "dramatic reversal": {
 "art": "front/2/a/2ad14406-4504-4951-83f0-82c298964d6c.jpg?1783904806",
 "artist": "Maël Ollivier-Henry",
@@ -61759,6 +61876,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Phyrexian Human Wizard",
 "uri": "https://scryfall.com/card/dmu/199/ertai-resurrected"
+},
+"ertai's familiar": {
+"art": "front/3/5/354c9de7-0cdf-4302-9d1a-ae17eca13053.jpg?1783946742",
+"artist": "Kipling West",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/3/5/354c9de7-0cdf-4302-9d1a-ae17eca13053.jpg?1783946742",
+"mana": "{1}{U}",
+"name": "Ertai's Familiar",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Illusion",
+"uri": "https://scryfall.com/card/wth/38/ertais-familiar"
 },
 "ertai's meddling": {
 "art": "front/3/5/35c7e7fa-1493-4ef8-9cdb-b02b07a1ad85.jpg?1783946657",
@@ -80883,6 +81013,19 @@
 "type_line": "Creature — Goblin",
 "uri": "https://scryfall.com/card/vma/167/goblin-lackey"
 },
+"goblin legionnaire": {
+"art": "front/c/6/c684407e-277a-4e32-a978-cdac9548acce.jpg?1783945334",
+"artist": "Mark Romanoski",
+"cmc": 2.0,
+"colors": "RW",
+"img": "front/c/6/c684407e-277a-4e32-a978-cdac9548acce.jpg?1783945334",
+"mana": "{R}{W}",
+"name": "Goblin Legionnaire",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Goblin Soldier",
+"uri": "https://scryfall.com/card/apc/103/goblin-legionnaire"
+},
 "goblin lookout": {
 "art": "front/2/3/23bbe84a-8857-467a-a4a1-e57086cc9501.jpg?1783944906",
 "artist": "Jim Nelson",
@@ -92790,6 +92933,19 @@
 "type": "Artifact",
 "type_line": "Artifact — Equipment",
 "uri": "https://scryfall.com/card/5dn/132/horned-helm"
+},
+"horned kavu": {
+"art": "front/e/c/ecd79fbf-626d-4549-917b-435f16b973d9.jpg?1783945606",
+"artist": "Michael Sutfin",
+"cmc": 2.0,
+"colors": "GR",
+"img": "front/e/c/ecd79fbf-626d-4549-917b-435f16b973d9.jpg?1783945606",
+"mana": "{R}{G}",
+"name": "Horned Kavu",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Kavu",
+"uri": "https://scryfall.com/card/pls/110/horned-kavu"
 },
 "horned loch-whale": {
 "art": "front/9/6/96a05063-0556-42e4-8d4c-8e92be160ef5.jpg?1783915120",
@@ -107129,6 +107285,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Cat Bard Druid",
 "uri": "https://scryfall.com/card/ncc/4/kitt-kanto-mayhem-diva"
+},
+"kivni, orb weaver": {
+"art": "front/5/f/5f5a13ff-8763-4923-a610-8cfd08bc8d2b.jpg?1783905464",
+"artist": "Alexander Mokhov",
+"cmc": 2.0,
+"colors": "BR",
+"img": "front/5/f/5f5a13ff-8763-4923-a610-8cfd08bc8d2b.jpg?1783905464",
+"mana": "{B}{R}",
+"name": "Scarlet Spider, Kaine",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Creature — Spider Human Hero",
+"uri": "https://scryfall.com/card/om1/141/scarlet-spider-kaine"
 },
 "kjeldoran dead": {
 "art": "front/5/8/581c6102-99cd-4768-a5d3-3e724490db17.jpg?1783942621",
@@ -126184,6 +126353,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/me1/21/moat"
 },
+"mob justice": {
+"art": "front/b/7/b790d789-bb21-4119-a0e3-43af9bef8acc.jpg?1783946554",
+"artist": "Ron Spencer",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/b/7/b790d789-bb21-4119-a0e3-43af9bef8acc.jpg?1783946554",
+"mana": "{1}{R}",
+"name": "Mob Justice",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/sth/90/mob-justice"
+},
 "mob lookout": {
 "art": "front/3/a/3a9d6068-dd7b-4cbe-a9d6-5f716d8d1917.jpg?1783903002",
 "artist": "David Palumbo",
@@ -139964,6 +140146,19 @@
 "type_line": "Enchantment — Aura",
 "uri": "https://scryfall.com/card/pip/18/overencumbered"
 },
+"overflow submatrix": {
+"art": "front/7/e/7e5654a7-ce83-4801-8978-7294a39dbef8.jpg?1793100705",
+"artist": "Carlos Dattoli",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/7/e/7e5654a7-ce83-4801-8978-7294a39dbef8.jpg?1793100705",
+"mana": "{2}{B}",
+"name": "Overflow Submatrix",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Artifact Creature — Borg",
+"uri": "https://scryfall.com/card/trk/122/overflow-submatrix"
+},
 "overflowing basin": {
 "art": "front/6/3/6357d665-2b28-4747-ab43-b90176d78d42.jpg?1783903723",
 "artist": "Sarah Finnigan",
@@ -148764,6 +148959,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/sos/213/proctors-gaze"
+},
+"prodigal sorcerer": {
+"art": "front/5/0/50aef269-55f9-4d84-8bc5-29e794297f11.jpg?1783937607",
+"artist": "Eric Deschamps",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/5/0/50aef269-55f9-4d84-8bc5-29e794297f11.jpg?1783937607",
+"mana": "{2}{U}",
+"name": "Prodigal Sorcerer",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Human Wizard Sorcerer",
+"uri": "https://scryfall.com/card/ema/67/prodigal-sorcerer"
 },
 "prodigy's prototype": {
 "art": "front/b/e/be046e0a-6509-450b-b34f-29d5a5e3472e.jpg?1783923831",
@@ -231401,6 +231609,19 @@
 "type": "Creature",
 "type_line": "Creature — Tyranid",
 "uri": "https://scryfall.com/card/40k/149/zoanthrope"
+},
+"zodiac dragon": {
+"art": "front/1/d/1dfb3f91-5ecd-405d-9d67-655f2734a147.jpg?1783942214",
+"artist": "Qi Baocheng",
+"cmc": 9.0,
+"colors": "R",
+"img": "front/1/d/1dfb3f91-5ecd-405d-9d67-655f2734a147.jpg?1783942214",
+"mana": "{7}{R}{R}",
+"name": "Zodiac Dragon",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Dragon",
+"uri": "https://scryfall.com/card/me3/112/zodiac-dragon"
 },
 "zodiac goat": {
 "art": "front/5/2/52510462-2802-4e16-87d4-da376ee2e3be.jpg?1783946102",
