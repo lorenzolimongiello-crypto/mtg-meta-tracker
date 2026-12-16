@@ -103152,6 +103152,19 @@
 "type_line": "Land",
 "uri": "https://scryfall.com/card/ncc/408/jund-panorama"
 },
+"jund sojourners": {
+"art": "front/8/9/893c08b2-1391-4aaf-b79c-d1125b232f73.jpg?1783942416",
+"artist": "John Avon",
+"cmc": 3.0,
+"colors": "BGR",
+"img": "front/8/9/893c08b2-1391-4aaf-b79c-d1125b232f73.jpg?1783942416",
+"mana": "{B}{R}{G}",
+"name": "Jund Sojourners",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Lizard Shaman",
+"uri": "https://scryfall.com/card/arb/116/jund-sojourners"
+},
 "june, bounty hunter": {
 "art": "front/1/4/148bbaab-bc7b-46ab-8e18-ade69d71d847.jpg?1783904969",
 "artist": "Shiren",
@@ -124142,6 +124155,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/m15/70/mind-sculpt"
+},
+"mind sludge": {
+"art": "front/7/a/7aaedf6d-171b-4845-8815-debbe06b5b66.jpg?1783942150",
+"artist": "Howard Lyon",
+"cmc": 5.0,
+"colors": "B",
+"img": "front/7/a/7aaedf6d-171b-4845-8815-debbe06b5b66.jpg?1783942150",
+"mana": "{4}{B}",
+"name": "Mind Sludge",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/zen/102/mind-sludge"
 },
 "mind spring": {
 "art": "front/e/7/e7e7d174-eb7c-41ad-a241-cfbfdc71e3a7.jpg?1783910741",
