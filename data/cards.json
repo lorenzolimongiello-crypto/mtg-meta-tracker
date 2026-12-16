@@ -130357,6 +130357,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/cmm/108/mystic-confluence"
 },
+"mystic crusader": {
+"art": "front/2/7/27ce1baf-8a89-4884-b0f7-19311bfc8c4c.jpg?1783945275",
+"artist": "Kev Walker",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/2/7/27ce1baf-8a89-4884-b0f7-19311bfc8c4c.jpg?1783945275",
+"mana": "{1}{W}{W}",
+"name": "Mystic Crusader",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Human Nomad Mystic",
+"uri": "https://scryfall.com/card/ody/33/mystic-crusader"
+},
 "mystic enforcer": {
 "art": "front/1/8/187ebb67-1bdd-4a9c-aeeb-554e7580ce24.jpg?1783918428",
 "artist": "Gary Ruddell",
