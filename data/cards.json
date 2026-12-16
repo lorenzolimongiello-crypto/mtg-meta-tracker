@@ -26504,6 +26504,19 @@
 "type_line": "Creature — Vampire Warrior",
 "uri": "https://scryfall.com/card/lcc/187/butcher-of-malakir"
 },
+"butcher orgg": {
+"art": "front/7/f/7f2a29cf-4b2e-44c0-af73-512d6fed0dae.jpg?1783945058",
+"artist": "Kev Walker",
+"cmc": 7.0,
+"colors": "R",
+"img": "front/7/f/7f2a29cf-4b2e-44c0-af73-512d6fed0dae.jpg?1783945058",
+"mana": "{4}{R}{R}{R}",
+"name": "Butcher Orgg",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Orgg",
+"uri": "https://scryfall.com/card/ons/192/butcher-orgg"
+},
 "butterbur, bree innkeeper": {
 "art": "front/f/3/f3fd9ff1-278b-4e6a-b30b-90250d8b5762.jpg?1783916255",
 "artist": "Ryan Yee",
@@ -39828,6 +39841,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/tla/47/crashing-wave"
+},
+"crater hellion": {
+"art": "front/c/e/ce5c02ae-e390-4da6-9904-ec138abbe047.jpg?1783937583",
+"artist": "Daren Bader",
+"cmc": 6.0,
+"colors": "R",
+"img": "front/c/e/ce5c02ae-e390-4da6-9904-ec138abbe047.jpg?1783937583",
+"mana": "{4}{R}{R}",
+"name": "Crater Hellion",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Hellion Beast",
+"uri": "https://scryfall.com/card/ema/124/crater-hellion"
 },
 "craterclaw colossus": {
 "art": "front/4/7/47793a51-08c6-4ad2-a7e5-a4484d83a5cd.jpg?1788329298",
@@ -54297,6 +54323,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/dft/159/dredgers-insight"
+},
+"dreg mangler": {
+"art": "front/1/6/162a865b-617d-40bf-900f-4aeca3602600.jpg?1783921839",
+"artist": "Svetlin Velinov",
+"cmc": 3.0,
+"colors": "BG",
+"img": "front/1/6/162a865b-617d-40bf-900f-4aeca3602600.jpg?1783921839",
+"mana": "{1}{B}{G}",
+"name": "Dreg Mangler",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Plant Zombie",
+"uri": "https://scryfall.com/card/2x2/204/dreg-mangler"
 },
 "dregs of sorrow": {
 "art": "front/3/c/3c004cd1-9190-4356-ad68-5012c7ef63de.jpg?1783938843",
