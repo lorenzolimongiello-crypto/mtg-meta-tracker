@@ -19380,6 +19380,19 @@
 "type_line": "Instant — Arcane",
 "uri": "https://scryfall.com/card/bok/96/blazing-shoal"
 },
+"blazing specter": {
+"art": "front/0/4/048dbfec-b1d4-4bb2-8709-21a5f0f3d8ab.jpg?1783939246",
+"artist": "Marc Fishman",
+"cmc": 4.0,
+"colors": "BR",
+"img": "front/0/4/048dbfec-b1d4-4bb2-8709-21a5f0f3d8ab.jpg?1783939246",
+"mana": "{2}{B}{R}",
+"name": "Blazing Specter",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Specter",
+"uri": "https://scryfall.com/card/vma/245/blazing-specter"
+},
 "blazing sunsteel": {
 "art": "front/6/9/69d276fe-5f2b-41aa-80fa-64d3b60fd54f.jpg?1783928737",
 "artist": "Tyler Jacobson",
@@ -127237,6 +127250,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/voc/148/molten-echoes"
 },
+"molten exhale": {
+"art": "front/0/a/0ab95aab-a4bf-4131-83a0-2c138b6f20c3.jpg?1783907360",
+"artist": "Nathaniel Himawan",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/0/a/0ab95aab-a4bf-4131-83a0-2c138b6f20c3.jpg?1783907360",
+"mana": "{1}{R}",
+"name": "Molten Exhale",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/tdm/113/molten-exhale"
+},
 "molten firebird": {
 "art": "front/d/d/dddda66c-2df4-452e-8eca-7e100213fd98.jpg?1783943143",
 "artist": "Christopher Moeller",
@@ -144903,6 +144929,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Saga",
 "uri": "https://scryfall.com/card/moc/266/phyrexian-scriptures"
+},
+"phyrexian scuta": {
+"art": "front/5/b/5b5b3b5c-121a-406e-a31a-537991309399.jpg?1783918471",
+"artist": "Scott M. Fischer",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/5/b/5b5b3b5c-121a-406e-a31a-537991309399.jpg?1783918471",
+"mana": "{3}{B}",
+"name": "Phyrexian Scuta",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Phyrexian Zombie",
+"uri": "https://scryfall.com/card/dmr/100/phyrexian-scuta"
 },
 "phyrexian soulgorger": {
 "art": "front/9/d/9d4325ea-2e84-4871-a8d6-a42b1d3d6765.jpg?1783943318",
@@ -188579,6 +188618,19 @@
 "type": "Creature",
 "type_line": "Creature — Insect Bat",
 "uri": "https://scryfall.com/card/clb/150/stirge"
+},
+"stirring bard": {
+"art": "front/d/0/d06d9d83-d1e6-4499-a1ac-6f865159f6b6.jpg?1783922729",
+"artist": "Raluca Marinescu",
+"cmc": 4.0,
+"colors": "R",
+"img": "front/d/0/d06d9d83-d1e6-4499-a1ac-6f865159f6b6.jpg?1783922729",
+"mana": "{3}{R}",
+"name": "Stirring Bard",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Dragon Bard",
+"uri": "https://scryfall.com/card/clb/195/stirring-bard"
 },
 "stirring hopesinger": {
 "art": "front/2/1/21375667-b318-47f8-a482-9c8c2b5b14c0.jpg?1783903698",
