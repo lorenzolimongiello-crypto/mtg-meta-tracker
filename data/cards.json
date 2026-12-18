@@ -180522,6 +180522,19 @@
 "type_line": "Land",
 "uri": "https://scryfall.com/card/plst/DMR-257/smoldering-crater"
 },
+"smoldering egg": {
+"art": "front/4/1/41b6381f-4ff8-49e9-bf00-cfe32851318b.jpg?1783925599",
+"artist": "Simon Dominic",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/4/1/41b6381f-4ff8-49e9-bf00-cfe32851318b.jpg?1783925599",
+"mana": "{1}{R}",
+"name": "Smoldering Egg",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Dragon Egg // Creature — Dragon",
+"uri": "https://scryfall.com/card/mid/159/smoldering-egg-ashmouth-dragon"
+},
 "smoldering marsh": {
 "art": "front/e/f/efcacf88-b6f2-4acd-948e-04dad8ea472d.jpg?1793197613",
 "artist": "Enora Mercier",
