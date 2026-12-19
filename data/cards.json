@@ -12971,6 +12971,19 @@
 "type_line": "Creature — Bird Soldier",
 "uri": "https://scryfall.com/card/dmr/41/aven-fisher"
 },
+"aven fogbringer": {
+"art": "front/c/0/c0ee9e09-c4b1-4133-90a3-350677f0b72a.jpg?1783945131",
+"artist": "Edward P. Beard, Jr.",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/c/0/c0ee9e09-c4b1-4133-90a3-350677f0b72a.jpg?1783945131",
+"mana": "{3}{U}",
+"name": "Aven Fogbringer",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Bird Wizard",
+"uri": "https://scryfall.com/card/jud/34/aven-fogbringer"
+},
 "aven gagglemaster": {
 "art": "front/c/5/c5b57247-81cc-44ec-b5a9-0702111a98a8.jpg?1783930746",
 "artist": "Mike Bierek",
@@ -16493,6 +16506,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/ody/229/bearscape"
+},
+"beast attack": {
+"art": "front/0/1/011f805f-3ebb-4748-a5de-8a10b5f47dcd.jpg?1783936566",
+"artist": "Ciruelo",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/0/1/011f805f-3ebb-4748-a5de-8a10b5f47dcd.jpg?1783936566",
+"mana": "{2}{G}{G}{G}",
+"name": "Beast Attack",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/dds/43/beast-attack"
 },
 "beast whisperer": {
 "art": "front/d/a/daf4bcd2-3ae4-4803-9ea1-3bcc3de5ca59.jpg?1783912531",
@@ -97730,6 +97756,19 @@
 "type": "Creature",
 "type_line": "Creature — Klingon Warrior Doctor",
 "uri": "https://scryfall.com/card/trc/19/indelicate-healer"
+},
+"indentured djinn": {
+"art": "front/d/a/dae62ce7-852b-42c6-9cbe-4807d8bf5740.jpg?1783945965",
+"artist": "Val Mayerik",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/d/a/dae62ce7-852b-42c6-9cbe-4807d8bf5740.jpg?1783945965",
+"mana": "{1}{U}{U}",
+"name": "Indentured Djinn",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Djinn",
+"uri": "https://scryfall.com/card/mmq/85/indentured-djinn"
 },
 "index": {
 "art": "front/7/8/785fd0b8-7e98-44f5-8012-b9dadb31f9b0.jpg?1783940505",
@@ -207573,6 +207612,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/mm3/113/thunderous-wrath"
 },
+"thunderscape battlemage": {
+"art": "front/d/d/ddb1475d-abee-4eec-8615-bf5e286afb4a.jpg?1783942022",
+"artist": "Mike Ploog",
+"cmc": 3.0,
+"colors": "BGR",
+"img": "front/d/d/ddb1475d-abee-4eec-8615-bf5e286afb4a.jpg?1783942022",
+"mana": "{2}{R}",
+"name": "Thunderscape Battlemage",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Human Wizard",
+"uri": "https://scryfall.com/card/dde/41/thunderscape-battlemage"
+},
 "thunderscape familiar": {
 "art": "front/2/6/26c9c0aa-9412-4320-aaee-e05369b8bc7b.jpg?1783945614",
 "artist": "Daren Bader",
@@ -224499,6 +224551,19 @@
 "type_line": "Creature — Shapeshifter Wall",
 "uri": "https://scryfall.com/card/c19/13/wall-of-stolen-identity"
 },
+"wall of tears": {
+"art": "front/4/6/4638d815-fb86-490c-84d6-777a1c6131d6.jpg?1783946564",
+"artist": "Rebecca Guay",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/4/6/4638d815-fb86-490c-84d6-777a1c6131d6.jpg?1783946564",
+"mana": "{1}{U}",
+"name": "Wall of Tears",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Wall",
+"uri": "https://scryfall.com/card/sth/50/wall-of-tears"
+},
 "wall off": {
 "art": "front/8/5/858182cb-060c-429f-86e9-3d88d2a3b205.jpg?1783903077",
 "artist": "Simon Dominic",
@@ -227527,6 +227592,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Noble",
 "uri": "https://scryfall.com/card/pip/124/white-glove-gourmand"
+},
+"white knight": {
+"art": "front/6/6/660f69ef-c04f-4f53-80e6-8190549ab12a.jpg?1783941349",
+"artist": "Christopher Moeller",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/6/6/660f69ef-c04f-4f53-80e6-8190549ab12a.jpg?1783941349",
+"mana": "{W}{W}",
+"name": "White Knight",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Human Knight",
+"uri": "https://scryfall.com/card/ddg/9/white-knight"
 },
 "white lotus hideout": {
 "art": "front/2/4/24d1e22c-0d99-4ed5-94f0-fd055fd8e2be.jpg?1783904909",
