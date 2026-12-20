@@ -25893,6 +25893,19 @@
 "type_line": "Legendary Creature — Human Advisor",
 "uri": "https://scryfall.com/card/rvr/35/bruvac-the-grandiloquent"
 },
+"bubble matrix": {
+"art": "front/0/c/0ca9c239-84ff-4527-aa23-bdb11856744c.jpg?1783946716",
+"artist": "Brom",
+"cmc": 4.0,
+"colors": "",
+"img": "front/0/c/0ca9c239-84ff-4527-aa23-bdb11856744c.jpg?1783946716",
+"mana": "{4}",
+"name": "Bubble Matrix",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/wth/146/bubble-matrix"
+},
 "bubbling cauldron": {
 "art": "front/9/5/955aa79b-448e-4752-8e36-0fe80c18280c.jpg?1783930341",
 "artist": "Eric Deschamps",
@@ -29766,6 +29779,19 @@
 "type": "Creature",
 "type_line": "Artifact Creature — Construct",
 "uri": "https://scryfall.com/card/moc/176/cataclysmic-gearhulk"
+},
+"catalog": {
+"art": "front/1/b/1b069516-1465-4acf-b4b9-ca7f1238b4fe.jpg?1783937803",
+"artist": "Johannes Voss",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/1/b/1b069516-1465-4acf-b4b9-ca7f1238b4fe.jpg?1783937803",
+"mana": "{2}{U}",
+"name": "Catalog",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/soi/51/catalog"
 },
 "catalyst elemental": {
 "art": "front/e/8/e83a678b-19d4-47a5-aa1c-c2437e5009c0.jpg?1783934556",
@@ -61279,6 +61305,19 @@
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/bro/234/energy-refractor"
 },
+"energy storm": {
+"art": "front/a/8/a8628e29-3d20-4601-8693-70524dac3f98.jpg?1783942642",
+"artist": "Sandra Everingham",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/a/8/a8628e29-3d20-4601-8693-70524dac3f98.jpg?1783942642",
+"mana": "{1}{W}",
+"name": "Energy Storm",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/me2/11/energy-storm"
+},
 "energy tap": {
 "art": "front/9/f/9f67692d-9df6-4841-a36b-26c28110b63b.jpg?1783947861",
 "artist": "Daniel Gelon",
@@ -62227,6 +62266,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/kld/45/era-of-innovation"
+},
+"eradicate": {
+"art": "front/0/2/02d6e0e5-798c-4791-85fe-24d0838df8f4.jpg?1783944200",
+"artist": "Glen Angus",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/0/2/02d6e0e5-798c-4791-85fe-24d0838df8f4.jpg?1783944200",
+"mana": "{2}{B}{B}",
+"name": "Eradicate",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/bok/65/eradicate"
 },
 "erase": {
 "art": "front/d/1/d1dd0e10-2ad7-467f-8d4b-c70b95bf2e9c.jpg?1783939095",
@@ -71965,6 +72017,19 @@
 "type_line": "Creature — Merfolk",
 "uri": "https://scryfall.com/card/dsk/59/floodpits-drowner"
 },
+"floodwater dam": {
+"art": "front/0/f/0f1bc264-1f28-4bd4-be23-baae9734c3d9.jpg?1783941415",
+"artist": "Randy Gallegos",
+"cmc": 3.0,
+"colors": "",
+"img": "front/0/f/0f1bc264-1f28-4bd4-be23-baae9734c3d9.jpg?1783941415",
+"mana": "{3}",
+"name": "Floodwater Dam",
+"rarity": "rare",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/me4/200/floodwater-dam"
+},
 "floral evoker": {
 "art": "front/4/4/4452f54b-1b44-4ccf-be99-7d3c2614d89a.jpg?1783907165",
 "artist": "Monztre",
@@ -78231,6 +78296,19 @@
 "type_line": "Land",
 "uri": "https://scryfall.com/card/j25/155/ghitu-encampment"
 },
+"ghitu fire": {
+"art": "front/7/8/78827acd-a526-411b-bd22-ab9b538c75dd.jpg?1783945685",
+"artist": "Glen Angus",
+"cmc": 1.0,
+"colors": "R",
+"img": "front/7/8/78827acd-a526-411b-bd22-ab9b538c75dd.jpg?1783945685",
+"mana": "{X}{R}",
+"name": "Ghitu Fire",
+"rarity": "rare",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/inv/144/ghitu-fire"
+},
 "ghitu lavarunner": {
 "art": "front/8/9/8940d76d-c09f-4d72-a037-439c70ee8d9d.jpg?1783908923",
 "artist": "Jesper Ejsing",
@@ -81610,6 +81688,19 @@
 "type": "Creature",
 "type_line": "Creature — Goblin Artificer",
 "uri": "https://scryfall.com/card/mh1/128/goblin-engineer"
+},
+"goblin festival": {
+"art": "front/a/c/ac067eb8-427f-4bfa-b392-0bb41ac8370e.jpg?1783946069",
+"artist": "Jeff Laubenstein",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/a/c/ac067eb8-427f-4bfa-b392-0bb41ac8370e.jpg?1783946069",
+"mana": "{1}{R}",
+"name": "Goblin Festival",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/uds/83/goblin-festival"
 },
 "goblin firebomb": {
 "art": "front/5/5/55ab3f99-9541-4100-818c-5d9e916791e4.jpg?1783908944",
@@ -88487,6 +88578,19 @@
 "type": "Creature",
 "type_line": "Creature — Merfolk Wizard",
 "uri": "https://scryfall.com/card/fdn/593/harbinger-of-the-tides"
+},
+"hard cover": {
+"art": "front/e/1/e16c9f3a-534b-42d4-9765-8d1cb15375aa.jpg?1783933008",
+"artist": "PINDURSKI",
+"cmc": 1.0,
+"colors": "U",
+"img": "front/e/1/e16c9f3a-534b-42d4-9765-8d1cb15375aa.jpg?1783933008",
+"mana": "{U}",
+"name": "Hard Cover",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/m20/63/hard-cover"
 },
 "hard evidence": {
 "art": "front/5/0/501599d6-1072-4124-b05d-01f96de153f3.jpg?1783926878",
@@ -135128,6 +135232,19 @@
 "type_line": "Creature — Faerie Rogue",
 "uri": "https://scryfall.com/card/j25/335/nightveil-sprite"
 },
+"nightwind glider": {
+"art": "front/0/9/0968401d-522f-4def-92a1-d504471ac54e.jpg?1783945978",
+"artist": "Randy Gallegos",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/0/9/0968401d-522f-4def-92a1-d504471ac54e.jpg?1783945978",
+"mana": "{2}{W}",
+"name": "Nightwind Glider",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Rebel",
+"uri": "https://scryfall.com/card/mmq/31/nightwind-glider"
+},
 "nihil spellbomb": {
 "art": "front/e/5/e5892a23-efae-4731-9b8f-41c87960fe93.jpg?1783935110",
 "artist": "Franz Vohwinkel",
@@ -148882,6 +148999,19 @@
 "type_line": "Creature — Human Villain",
 "uri": "https://scryfall.com/card/msh/179/powerful-broker"
 },
+"powerstone minefield": {
+"art": "front/b/1/b17807b9-8feb-48ac-813a-829577f5b9e8.jpg?1783945331",
+"artist": "Greg Hildebrandt",
+"cmc": 4.0,
+"colors": "RW",
+"img": "front/b/1/b17807b9-8feb-48ac-813a-829577f5b9e8.jpg?1783945331",
+"mana": "{2}{R}{W}",
+"name": "Powerstone Minefield",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/apc/115/powerstone-minefield"
+},
 "powerstone shard": {
 "art": "front/d/6/d62fd366-c287-48c3-9ded-5dc63a34518c.jpg?1783934955",
 "artist": "Lindsey Look",
@@ -161190,6 +161320,19 @@
 "type": "Creature",
 "type_line": "Creature — Elemental",
 "uri": "https://scryfall.com/card/2x2/26/reveillark"
+},
+"reveka, wizard savant": {
+"art": "front/2/7/27c32cc5-b4da-4345-9118-1fe46a5049cb.jpg?1783942234",
+"artist": "Susan Van Camp",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/2/7/27c32cc5-b4da-4345-9118-1fe46a5049cb.jpg?1783942234",
+"mana": "{2}{U}{U}",
+"name": "Reveka, Wizard Savant",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Creature — Dwarf Wizard",
+"uri": "https://scryfall.com/card/me3/49/reveka-wizard-savant"
 },
 "revel in riches": {
 "art": "front/7/9/79b0e035-8716-469d-99ae-a530cd96ef09.jpg?1783935756",
@@ -211213,6 +211356,19 @@
 "type_line": "Creature — Dinosaur",
 "uri": "https://scryfall.com/card/mat/24/tranquil-frillback"
 },
+"tranquil grove": {
+"art": "front/1/1/1177118a-6455-4177-8a6d-a43a03160ab3.jpg?1783946154",
+"artist": "Dylan Martens",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/1/1/1177118a-6455-4177-8a6d-a43a03160ab3.jpg?1783946154",
+"mana": "{1}{G}",
+"name": "Tranquil Grove",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/6ed/258/tranquil-grove"
+},
 "tranquil landscape": {
 "art": "front/2/2/228a8488-f2f2-4a60-b9ec-60cb5649c15c.jpg?1793281524",
 "artist": "Enora Mercier",
@@ -212344,6 +212500,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/mm2/132/tribal-flames"
 },
+"tribal forcemage": {
+"art": "front/1/0/104735d7-6cea-4d4a-8cc8-e1934883da97.jpg?1783944897",
+"artist": "Greg Staples",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/1/0/104735d7-6cea-4d4a-8cc8-e1934883da97.jpg?1783944897",
+"mana": "{1}{G}",
+"name": "Tribal Forcemage",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Elf Wizard",
+"uri": "https://scryfall.com/card/lgn/142/tribal-forcemage"
+},
 "tribal unity": {
 "art": "front/f/1/f1379753-0a37-4e33-ac46-8ef33cb98b06.jpg?1783942317",
 "artist": "Ron Spears",
@@ -213188,6 +213357,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Dinosaur Berserker",
 "uri": "https://scryfall.com/card/mbc/53/tsagan-raider-warlord"
+},
+"tsunami": {
+"art": "front/f/8/f83a6709-f26d-41fc-b63a-739377ba49f9.jpg?1783941422",
+"artist": "Richard Thomas",
+"cmc": 4.0,
+"colors": "G",
+"img": "front/f/8/f83a6709-f26d-41fc-b63a-739377ba49f9.jpg?1783941422",
+"mana": "{3}{G}",
+"name": "Tsunami",
+"rarity": "rare",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/me4/171/tsunami"
 },
 "tui and la, moon and ocean": {
 "art": "front/e/d/edf0d06a-4eef-40cb-951c-74d7e0ffae13.jpg?1783904828",
