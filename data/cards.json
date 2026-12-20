@@ -44132,6 +44132,19 @@
 "type_line": "Land — Lair",
 "uri": "https://scryfall.com/card/dmr/243/darigaazs-caldera"
 },
+"daring apprentice": {
+"art": "front/6/c/6c5becbf-77ac-4bd2-912d-7f7c944c2a0b.jpg?1783944056",
+"artist": "Dany Orizio",
+"cmc": 3.0,
+"colors": "U",
+"img": "front/6/c/6c5becbf-77ac-4bd2-912d-7f7c944c2a0b.jpg?1783944056",
+"mana": "{1}{U}{U}",
+"name": "Daring Apprentice",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Human Wizard",
+"uri": "https://scryfall.com/card/9ed/72/daring-apprentice"
+},
 "daring discovery": {
 "art": "front/d/9/d95018a4-be10-4c46-b14d-4b1eba838bc0.jpg?1783913764",
 "artist": "Michele Giorgi",
@@ -61525,6 +61538,19 @@
 "type": "Artifact",
 "type_line": "Artifact — Equipment",
 "uri": "https://scryfall.com/card/neo/96/enormous-energy-blade"
+},
+"enrage": {
+"art": "front/2/f/2f10e9f0-32c6-40cc-b16d-5590662cdb33.jpg?1783943972",
+"artist": "Justin Sweet",
+"cmc": 1.0,
+"colors": "R",
+"img": "front/2/f/2f10e9f0-32c6-40cc-b16d-5590662cdb33.jpg?1783943972",
+"mana": "{X}{R}",
+"name": "Enrage",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/9ed/180/enrage"
 },
 "enraged flamecaster": {
 "art": "front/1/0/104baa2c-75c5-44fc-a3b9-b19efcf3d7c2.jpg?1783904448",
@@ -95612,6 +95638,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/msh/58/i-am-iron-man"
 },
+"i'm a doctor, not a . . .": {
+"art": "front/c/0/c07979d4-8a58-4cfb-bffa-74e8bd97c7ff.jpg?1785981585",
+"artist": "Joel Chaim Holtzman",
+"cmc": 1.0,
+"colors": "G",
+"img": "front/c/0/c07979d4-8a58-4cfb-bffa-74e8bd97c7ff.jpg?1785981585",
+"mana": "{G}",
+"name": "I'm a Doctor, Not a . . .",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/trk/203/im-a-doctor-not-a-"
+},
 "i.k.s. negh'var, imperial flagship": {
 "art": "front/1/a/1a9b48d4-3954-4073-a629-a4e31b9bc962.jpg?1793197435",
 "artist": "Jetfreak-7",
@@ -101500,6 +101539,19 @@
 "type": "Land",
 "type_line": "Land",
 "uri": "https://scryfall.com/card/c18/59/isolated-watchtower"
+},
+"isolinear processor": {
+"art": "front/8/c/8c1a2c13-5e36-4707-9d90-18c2e58a2b26.jpg?1793273907",
+"artist": "David Álvarez",
+"cmc": 2.0,
+"colors": "",
+"img": "front/8/c/8c1a2c13-5e36-4707-9d90-18c2e58a2b26.jpg?1793273907",
+"mana": "{2}",
+"name": "Isolinear Processor",
+"rarity": "uncommon",
+"type": "Artifact",
+"type_line": "Artifact",
+"uri": "https://scryfall.com/card/trk/266/isolinear-processor"
 },
 "isperia, supreme judge": {
 "art": "front/1/e/1e3b82a7-ebef-4190-9f50-40b992ba89c9.jpg?1783931147",
@@ -116813,6 +116865,19 @@
 "type_line": "Creature — Elephant Soldier",
 "uri": "https://scryfall.com/card/rav/25/loxodon-gatekeeper"
 },
+"loxodon restorer": {
+"art": "front/1/e/1ead2166-a7ca-49cb-bf93-2f59c37b4cb9.jpg?1783934196",
+"artist": "Svetlin Velinov",
+"cmc": 6.0,
+"colors": "W",
+"img": "front/1/e/1ead2166-a7ca-49cb-bf93-2f59c37b4cb9.jpg?1783934196",
+"mana": "{4}{W}{W}",
+"name": "Loxodon Restorer",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Elephant Cleric",
+"uri": "https://scryfall.com/card/grn/20/loxodon-restorer"
+},
 "loxodon smiter": {
 "art": "front/6/9/69247168-2bfb-4cce-a2a6-61459a0fbce4.jpg?1783940336",
 "artist": "Ryan Barger",
@@ -117423,6 +117488,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/emn/68/lunar-force"
+},
+"lunar frenzy": {
+"art": "front/b/5/b5fb18c4-1386-4ea0-97c1-4bdd1e7eb5a6.jpg?1783925597",
+"artist": "Alix Branwyn",
+"cmc": 1.0,
+"colors": "R",
+"img": "front/b/5/b5fb18c4-1386-4ea0-97c1-4bdd1e7eb5a6.jpg?1783925597",
+"mana": "{X}{R}",
+"name": "Lunar Frenzy",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/mid/147/lunar-frenzy"
 },
 "lunar hatchling": {
 "art": "front/2/c/2cd60763-8954-4502-99ef-f4f38bf7671b.jpg?1783914629",
@@ -137338,6 +137416,19 @@
 "type_line": "Legendary Enchantment",
 "uri": "https://scryfall.com/card/aer/131/oath-of-ajani"
 },
+"oath of chandra": {
+"art": "front/f/5/f570b0cb-2f38-422d-89d6-22c85e085328.jpg?1783937906",
+"artist": "Wesley Burt",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/f/5/f570b0cb-2f38-422d-89d6-22c85e085328.jpg?1783937906",
+"mana": "{1}{R}",
+"name": "Oath of Chandra",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Legendary Enchantment",
+"uri": "https://scryfall.com/card/ogw/113/oath-of-chandra"
+},
 "oath of druids": {
 "art": "front/9/d/9dad6b50-c415-4c55-8eac-bbc9d656c2fc.jpg?1783937057",
 "artist": "Daren Bader",
@@ -143929,6 +144020,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/trk/27/peace-in-our-time"
 },
+"peace of mind": {
+"art": "front/3/6/36e37aa2-d898-47f5-9679-5717bfa25688.jpg?1783937513",
+"artist": "Christopher Moeller",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/3/6/36e37aa2-d898-47f5-9679-5717bfa25688.jpg?1783937513",
+"mana": "{1}{W}",
+"name": "Peace of Mind",
+"rarity": "uncommon",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/emn/36/peace-of-mind"
+},
 "peacekeeper": {
 "art": "front/5/9/592a5683-5f2f-4933-9fc3-5f7773f72f93.jpg?1783946746",
 "artist": "Donato Giancola",
@@ -144032,6 +144136,19 @@
 "type": "Land",
 "type_line": "Land",
 "uri": "https://scryfall.com/card/dsk/265/peculiar-lighthouse"
+},
+"pedal to the metal": {
+"art": "front/7/5/75d07295-78b7-4f90-82c7-e7a639db9993.jpg?1783907878",
+"artist": "Anthony Devine",
+"cmc": 1.0,
+"colors": "R",
+"img": "front/7/5/75d07295-78b7-4f90-82c7-e7a639db9993.jpg?1783907878",
+"mana": "{X}{R}",
+"name": "Pedal to the Metal",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/dft/141/pedal-to-the-metal"
 },
 "peek": {
 "art": "front/8/6/869a6c06-eae5-418e-9a5c-26598a929416.jpg?1783943054",
@@ -167561,6 +167678,19 @@
 "type_line": "Legendary Creature — Halfling Peasant",
 "uri": "https://scryfall.com/card/ltr/28/samwise-the-stouthearted"
 },
+"sanar, innovative first-year": {
+"art": "front/1/1/11215561-bbcd-4564-a2e4-a1d77d177a1d.jpg?1783904403",
+"artist": "Steven Belledin",
+"cmc": 4.0,
+"colors": "RU",
+"img": "front/1/1/11215561-bbcd-4564-a2e4-a1d77d177a1d.jpg?1783904403",
+"mana": "{2}{U/R}{U/R}",
+"name": "Sanar, Innovative First-Year",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Goblin Sorcerer",
+"uri": "https://scryfall.com/card/ecl/241/sanar-innovative-first-year"
+},
 "sanar, unfinished genius": {
 "art": "front/1/7/173157aa-712d-44f2-89ba-dd2511a07f26.jpg?1783903631",
 "artist": "Justin Gerard",
@@ -183433,6 +183563,19 @@
 "type": "Planeswalker",
 "type_line": "Legendary Planeswalker — Sorin",
 "uri": "https://scryfall.com/card/vow/131/sorin-the-mirthless"
+},
+"sorin's thirst": {
+"art": "front/c/0/c0dacbb2-21e1-4220-bf43-75a0729cdc60.jpg?1783932906",
+"artist": "Karl Kopinski",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/c/0/c0dacbb2-21e1-4220-bf43-75a0729cdc60.jpg?1783932906",
+"mana": "{B}{B}",
+"name": "Sorin's Thirst",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/m20/325/sorins-thirst"
 },
 "sorin's vengeance": {
 "art": "front/2/c/2cb62846-c5da-4c7c-b0d7-9b677dce68d1.jpg?1783941077",
