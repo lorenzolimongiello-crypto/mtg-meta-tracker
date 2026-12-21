@@ -73525,6 +73525,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/ltc/56/forth-eorlingas!"
 },
+"fortified beachhead": {
+"art": "front/e/2/e248204c-865d-42d9-b745-8ff73225b4a1.jpg?1783920008",
+"artist": "Christian Dimitrov",
+"cmc": 0,
+"colors": "UW",
+"img": "front/e/2/e248204c-865d-42d9-b745-8ff73225b4a1.jpg?1783920008",
+"mana": "",
+"name": "Fortified Beachhead",
+"rarity": "rare",
+"type": "Land",
+"type_line": "Land",
+"uri": "https://scryfall.com/card/bro/262/fortified-beachhead"
+},
 "fortified rampart": {
 "art": "front/5/0/5095e2ab-a7f5-45bc-8b2f-31198ea27bba.jpg?1783938220",
 "artist": "David Gaillet",
@@ -103320,6 +103333,19 @@
 "type": "Artifact",
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/mh3/292/jet-medallion"
+},
+"jet's brainwashing": {
+"art": "front/b/1/b17e8bdb-4b91-4a9d-bfe1-8a55f0bd040b.jpg?1783904955",
+"artist": "Enishi",
+"cmc": 1.0,
+"colors": "R",
+"img": "front/b/1/b17e8bdb-4b91-4a9d-bfe1-8a55f0bd040b.jpg?1783904955",
+"mana": "{R}",
+"name": "Jet's Brainwashing",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/tla/143/jets-brainwashing"
 },
 "jet, rebel leader": {
 "art": "front/7/9/79d4b68c-36b9-4597-83f8-a869c5cf4b93.jpg?1783904834",
@@ -176011,6 +176037,19 @@
 "type_line": "Legendary Creature — Gamma Hero",
 "uri": "https://scryfall.com/card/msh/188/she-hulk-jade-defender"
 },
+"she-hulk, jennifer walters": {
+"art": "front/1/b/1b5f334a-ff12-493c-b710-0ee3c0ea43bd.jpg?1783903097",
+"artist": "Leroy Steinmann",
+"cmc": 4.0,
+"colors": "R",
+"img": "front/1/b/1b5f334a-ff12-493c-b710-0ee3c0ea43bd.jpg?1783903097",
+"mana": "{3}{R}",
+"name": "She-Hulk, Jennifer Walters",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Legendary Creature — Gamma Berserker Hero",
+"uri": "https://scryfall.com/card/msc/554/she-hulk-jennifer-walters"
+},
 "she-hulk, wallbreaker": {
 "art": "front/8/c/8c57fb16-f4a3-437c-be27-d1c00a2be01e.jpg?1783903280",
 "artist": "Julia Vasilyeva",
@@ -178857,6 +178896,19 @@
 "type": "Creature",
 "type_line": "Creature — Merfolk Wizard",
 "uri": "https://scryfall.com/card/ecl/69/silvergill-mentor"
+},
+"silverglade elemental": {
+"art": "front/e/f/ef0f6574-9035-4020-90ec-22a1e3816d00.jpg?1783942317",
+"artist": "Chippy",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/e/f/ef0f6574-9035-4020-90ec-22a1e3816d00.jpg?1783942317",
+"mana": "{4}{G}",
+"name": "Silverglade Elemental",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Elemental",
+"uri": "https://scryfall.com/card/hop/78/silverglade-elemental"
 },
 "silverquill campus": {
 "art": "front/3/5/354efff0-aea5-4274-94d6-9fce02430255.jpg?1783903721",
@@ -184213,6 +184265,19 @@
 "type": "Sorcery",
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/nec/131/souls-majesty"
+},
+"soul's might": {
+"art": "front/d/c/dcd32c85-3cc5-4987-8156-4def6d0004d6.jpg?1783928784",
+"artist": "Kev Walker",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/d/c/dcd32c85-3cc5-4987-8156-4def6d0004d6.jpg?1783928784",
+"mana": "{4}{G}",
+"name": "Soul's Might",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/cmr/257/souls-might"
 },
 "soul-guide lantern": {
 "art": "front/f/4/f4907e7b-d6d5-4e9b-968f-bce34ae4a577.jpg?1783906018",
