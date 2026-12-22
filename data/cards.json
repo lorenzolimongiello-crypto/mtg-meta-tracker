@@ -77425,6 +77425,19 @@
 "type_line": "Creature — Zombie",
 "uri": "https://scryfall.com/card/lgn/70/gempalm-polluter"
 },
+"gempalm strider": {
+"art": "front/5/7/574b1d7e-beee-4744-a266-bce9c93bf1ca.jpg?1783938775",
+"artist": "Tim Hildebrandt",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/5/7/574b1d7e-beee-4744-a266-bce9c93bf1ca.jpg?1783938775",
+"mana": "{1}{G}",
+"name": "Gempalm Strider",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Elf",
+"uri": "https://scryfall.com/card/evg/6/gempalm-strider"
+},
 "gemrazer": {
 "art": "front/0/0/0095245c-a30e-4e2a-88c9-632c678e9f03.jpg?1783931035",
 "artist": "Svetlin Velinov",
@@ -158177,6 +158190,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/ori/195/reclaim"
 },
+"reclaiming vines": {
+"art": "front/1/8/18be4c1a-58d7-409e-b7e0-aadb5ccf814d.jpg?1783938185",
+"artist": "Bastien L. Deharme",
+"cmc": 4.0,
+"colors": "G",
+"img": "front/1/8/18be4c1a-58d7-409e-b7e0-aadb5ccf814d.jpg?1783938185",
+"mana": "{2}{G}{G}",
+"name": "Reclaiming Vines",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/bfz/185/reclaiming-vines"
+},
 "reclamation sage": {
 "art": "front/1/9/1918ea65-ab7f-4d40-97fd-a656c892a2a1.jpg?1783909055",
 "artist": "Christopher Moeller",
@@ -183043,6 +183069,19 @@
 "type": "Instant",
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/gvl/53/snuff-out"
+},
+"so tiny": {
+"art": "front/4/2/421650f2-1b34-4a36-9675-9424997c9d0b.jpg?1783932650",
+"artist": "Randy Vargas",
+"cmc": 1.0,
+"colors": "U",
+"img": "front/4/2/421650f2-1b34-4a36-9675-9424997c9d0b.jpg?1783932650",
+"mana": "{U}",
+"name": "So Tiny",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/eld/64/so-tiny"
 },
 "soaring lightbringer": {
 "art": "front/f/c/fc7895bf-a5fe-45bd-bc57-c4abe0703900.jpg?1783909663",
