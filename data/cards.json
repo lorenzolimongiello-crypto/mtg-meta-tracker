@@ -223433,6 +223433,19 @@
 "type_line": "Legendary Creature — Phyrexian Merfolk Wizard",
 "uri": "https://scryfall.com/card/dmu/226/vohar-vodalian-desecrator"
 },
+"voice of all": {
+"art": "front/d/8/d84b1c31-fb33-4f5c-b766-6ca8ad6e0976.jpg?1783918502",
+"artist": "rk post",
+"cmc": 4.0,
+"colors": "W",
+"img": "front/d/8/d84b1c31-fb33-4f5c-b766-6ca8ad6e0976.jpg?1783918502",
+"mana": "{2}{W}{W}",
+"name": "Voice of All",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Angel",
+"uri": "https://scryfall.com/card/dmr/34/voice-of-all"
+},
 "voice of many": {
 "art": "front/f/c/fccfa714-7fa0-4846-88c9-570f13683aa4.jpg?1783928309",
 "artist": "Greg Staples",
