@@ -224330,6 +224330,19 @@
 "type_line": "Creature — Alien Insect",
 "uri": "https://scryfall.com/card/msc/735/voracious-brood"
 },
+"voracious cobra": {
+"art": "front/9/d/9d8c5669-11a9-4d95-8431-7065037f1fb6.jpg?1783945652",
+"artist": "Terese Nielsen",
+"cmc": 4.0,
+"colors": "GR",
+"img": "front/9/d/9d8c5669-11a9-4d95-8431-7065037f1fb6.jpg?1783945652",
+"mana": "{2}{R}{G}",
+"name": "Voracious Cobra",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Snake",
+"uri": "https://scryfall.com/card/inv/288/voracious-cobra"
+},
 "voracious fell beast": {
 "art": "front/d/9/d9b7d7f8-503d-4660-9a18-6a8e2fcaa25f.jpg?1783916295",
 "artist": "John Tedrick",
@@ -226618,6 +226631,19 @@
 "type_line": "Creature — Human Wizard",
 "uri": "https://scryfall.com/card/mh1/76/watcher-for-tomorrow"
 },
+"watcher in the web": {
+"art": "front/b/e/be1ee2d4-5992-4081-9907-4bc26750aff0.jpg?1783937715",
+"artist": "Vincent Proce",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/b/e/be1ee2d4-5992-4081-9907-4bc26750aff0.jpg?1783937715",
+"mana": "{4}{G}",
+"name": "Watcher in the Web",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Spider",
+"uri": "https://scryfall.com/card/soi/239/watcher-in-the-web"
+},
 "watcher of the spheres": {
 "art": "front/3/5/354b9ea4-3d55-48cc-b426-c46b1d1bb397.jpg?1783930659",
 "artist": "G-host Lee",
@@ -228437,6 +228463,19 @@
 "type": "Creature",
 "type_line": "Creature — Mouse Bard",
 "uri": "https://scryfall.com/card/blb/40/whiskervale-forerunner"
+},
+"whisper agent": {
+"art": "front/5/2/521d1016-6f80-49a2-a76b-59e86d3fae3e.jpg?1783912511",
+"artist": "Deruchenko Alexander",
+"cmc": 3.0,
+"colors": "BU",
+"img": "front/5/2/521d1016-6f80-49a2-a76b-59e86d3fae3e.jpg?1783912511",
+"mana": "{1}{U/B}{U/B}",
+"name": "Whisper Agent",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Rogue",
+"uri": "https://scryfall.com/card/clu/218/whisper-agent"
 },
 "whisper of the dross": {
 "art": "front/5/8/58d287e8-5297-415a-97d5-02002470c52b.jpg?1783918038",
