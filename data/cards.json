@@ -37385,6 +37385,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/j25/182/conclave-tribunal"
 },
+"conclave's blessing": {
+"art": "front/8/6/86235d9f-ba69-417d-9203-812ab428b374.jpg?1783943702",
+"artist": "Shishizaru",
+"cmc": 4.0,
+"colors": "W",
+"img": "front/8/6/86235d9f-ba69-417d-9203-812ab428b374.jpg?1783943702",
+"mana": "{3}{W}",
+"name": "Conclave's Blessing",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/rav/11/conclaves-blessing"
+},
 "concord with the kami": {
 "art": "front/c/3/c3e38dec-178b-497a-bfbd-371905690a39.jpg?1783923990",
 "artist": "Marta Nael",
@@ -106090,6 +106103,19 @@
 "type_line": "Legendary Creature — Alien Hero",
 "uri": "https://scryfall.com/card/msc/694/karolina-dean-runaway"
 },
+"karona, false god": {
+"art": "front/d/e/de53d083-251e-42a4-9e2e-c2978c80615b.jpg?1783944864",
+"artist": "Matthew D. Wilson",
+"cmc": 6.0,
+"colors": "BGRUW",
+"img": "front/d/e/de53d083-251e-42a4-9e2e-c2978c80615b.jpg?1783944864",
+"mana": "{1}{W}{U}{B}{R}{G}",
+"name": "Karona, False God",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Legendary Creature — Avatar",
+"uri": "https://scryfall.com/card/scg/138/karona-false-god"
+},
 "karoo": {
 "art": "front/a/0/a0eeca39-6f76-488e-b3c0-99441539705f.jpg?1783938808",
 "artist": "Zina Saunders",
@@ -166351,6 +166377,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Aura Rune",
 "uri": "https://scryfall.com/card/khm/108/rune-of-mortality"
+},
+"rune of protection: black": {
+"art": "front/3/f/3f69050b-c54d-43f2-8348-2801c365dc4c.jpg?1783946369",
+"artist": "Scott M. Fischer",
+"cmc": 2.0,
+"colors": "W",
+"img": "front/3/f/3f69050b-c54d-43f2-8348-2801c365dc4c.jpg?1783946369",
+"mana": "{1}{W}",
+"name": "Rune of Protection: Black",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/usg/36/rune-of-protection:-black"
 },
 "rune of protection: red": {
 "art": "front/2/9/2916023b-cf67-443f-9ac7-f03313f9d3b7.jpg?1783946368",
@@ -233065,6 +233104,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Scout",
 "uri": "https://scryfall.com/card/tdm/236/yathan-roadwatcher"
+},
+"yavimaya ants": {
+"art": "front/4/1/41fba6db-fc52-43f2-a5d6-72001be126af.jpg?1783942933",
+"artist": "Pat Lewis",
+"cmc": 4.0,
+"colors": "G",
+"img": "front/4/1/41fba6db-fc52-43f2-a5d6-72001be126af.jpg?1783942933",
+"mana": "{2}{G}{G}",
+"name": "Yavimaya Ants",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Insect",
+"uri": "https://scryfall.com/card/me1/140/yavimaya-ants"
 },
 "yavimaya bloomsage": {
 "art": "front/f/c/fc962e45-ab71-47e2-b736-644901ffe7d6.jpg?1783903851",
