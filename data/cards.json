@@ -39881,6 +39881,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/plst/WOC-22/court-of-vantress"
 },
+"court street denizen": {
+"art": "front/c/4/c45b1d32-5a3a-4ec3-af11-d0ba947de175.jpg?1783928886",
+"artist": "Volkan Baǵa",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/c/4/c45b1d32-5a3a-4ec3-af11-d0ba947de175.jpg?1783928886",
+"mana": "{2}{W}",
+"name": "Court Street Denizen",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Soldier",
+"uri": "https://scryfall.com/card/cmr/17/court-street-denizen"
+},
 "cover of darkness": {
 "art": "front/0/d/0d6d7d88-d82b-40f4-bf57-ec5d7c480689.jpg?1783945072",
 "artist": "Kev Walker",
@@ -61226,6 +61239,19 @@
 "type": "Land",
 "type_line": "Land — Desert",
 "uri": "https://scryfall.com/card/c20/272/endless-sands"
+},
+"endless wurm": {
+"art": "front/5/3/53772435-e20e-4b9e-a2f1-c1c6a4dcac79.jpg?1783946317",
+"artist": "DiTerlizzi",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/5/3/53772435-e20e-4b9e-a2f1-c1c6a4dcac79.jpg?1783946317",
+"mana": "{3}{G}{G}",
+"name": "Endless Wurm",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Wurm",
+"uri": "https://scryfall.com/card/usg/249/endless-wurm"
 },
 "endrek sahr, master breeder": {
 "art": "front/1/2/123490fb-5908-45f2-b376-7959ccdf9c3e.jpg?1783915678",
