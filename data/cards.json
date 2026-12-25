@@ -28142,6 +28142,19 @@
 "type_line": "Creature — Phyrexian Fungus",
 "uri": "https://scryfall.com/card/one/161/cankerbloom"
 },
+"cannibalize": {
+"art": "front/9/c/9cdf1311-1660-4ad0-a383-f3ff508ff574.jpg?1783938488",
+"artist": "Robert Bliss",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/9/c/9cdf1311-1660-4ad0-a383-f3ff508ff574.jpg?1783938488",
+"mana": "{1}{B}",
+"name": "Cannibalize",
+"rarity": "uncommon",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/tpr/83/cannibalize"
+},
 "canoptek scarab swarm": {
 "art": "front/3/c/3ce2021c-1422-4901-a554-2d4fab72c8e4.jpg?1783920826",
 "artist": "Alexey Kruglov",
@@ -45198,6 +45211,32 @@
 "type_line": "Creature — Dauthi Horror",
 "uri": "https://scryfall.com/card/clb/748/dauthi-horror"
 },
+"dauthi jackal": {
+"art": "front/3/7/37b3667e-c7e5-4304-bc73-5b3ec7ac224a.jpg?1783938483",
+"artist": "Adam Rex",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/3/7/37b3667e-c7e5-4304-bc73-5b3ec7ac224a.jpg?1783938483",
+"mana": "{2}{B}",
+"name": "Dauthi Jackal",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Dauthi Jackal",
+"uri": "https://scryfall.com/card/tpr/95/dauthi-jackal"
+},
+"dauthi mercenary": {
+"art": "front/1/f/1f4d6a3b-5880-447f-9095-84ea9e28e5a9.jpg?1783939292",
+"artist": "Matthew D. Wilson",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/1/f/1f4d6a3b-5880-447f-9095-84ea9e28e5a9.jpg?1783939292",
+"mana": "{2}{B}",
+"name": "Dauthi Mercenary",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Dauthi Knight Mercenary",
+"uri": "https://scryfall.com/card/vma/114/dauthi-mercenary"
+},
 "dauthi slayer": {
 "art": "front/c/2/c289baab-04ee-4639-bc9b-9f032752fa69.jpg?1783938483",
 "artist": "Dermot Power",
@@ -46328,6 +46367,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Cleric",
 "uri": "https://scryfall.com/card/me1/7/death-speakers"
+},
+"death stroke": {
+"art": "front/e/d/edff316e-e3a3-4d88-a124-51eab1c7953f.jpg?1783938482",
+"artist": "Colin MacNeil",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/e/d/edff316e-e3a3-4d88-a124-51eab1c7953f.jpg?1783938482",
+"mana": "{B}{B}",
+"name": "Death Stroke",
+"rarity": "common",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/tpr/100/death-stroke"
 },
 "death to our enemies": {
 "art": "front/f/2/f2a8f518-c0b5-4e15-aab2-49b5ef29fb41.jpg?1783902933",
@@ -94701,6 +94753,19 @@
 "type": "Instant",
 "type_line": "Instant — Lesson",
 "uri": "https://scryfall.com/card/tla/140/how-to-start-a-riot"
+},
+"howl from beyond": {
+"art": "front/9/0/90ef6b1c-2a86-415f-a5e3-c4b4f73a4de0.jpg?1783918477",
+"artist": "Dave Dorman",
+"cmc": 1.0,
+"colors": "B",
+"img": "front/9/0/90ef6b1c-2a86-415f-a5e3-c4b4f73a4de0.jpg?1783918477",
+"mana": "{X}{B}",
+"name": "Howl from Beyond",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/dmr/88/howl-from-beyond"
 },
 "howl of the hunt": {
 "art": "front/7/a/7a48a42e-5cc5-4f9a-8745-99936f4cae5f.jpg?1783925578",
@@ -187267,6 +187332,19 @@
 "type_line": "Creature — Drake",
 "uri": "https://scryfall.com/card/10e/111/spiketail-hatchling"
 },
+"spinal graft": {
+"art": "front/a/c/ace63a68-82cc-47fb-b403-7deaeabd6b3e.jpg?1783938476",
+"artist": "Ron Spencer",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/a/c/ace63a68-82cc-47fb-b403-7deaeabd6b3e.jpg?1783938476",
+"mana": "{1}{B}",
+"name": "Spinal Graft",
+"rarity": "common",
+"type": "Enchantment",
+"type_line": "Enchantment — Aura",
+"uri": "https://scryfall.com/card/tpr/119/spinal-graft"
+},
 "spine of ish sah": {
 "art": "front/f/e/fe28640d-a030-4da4-882d-87b6e1678bbd.jpg?1783917105",
 "artist": "Daniel Ljunggren",
@@ -219623,6 +219701,19 @@
 "type": "Creature",
 "type_line": "Creature — Vampire",
 "uri": "https://scryfall.com/card/afr/123/vampire-spawn"
+},
+"vampire's bite": {
+"art": "front/5/7/57003079-3d0f-48fe-8fc1-94d38a94d1a8.jpg?1783940081",
+"artist": "Christopher Moeller",
+"cmc": 1.0,
+"colors": "B",
+"img": "front/5/7/57003079-3d0f-48fe-8fc1-94d38a94d1a8.jpg?1783940081",
+"mana": "{B}",
+"name": "Vampire's Bite",
+"rarity": "common",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/ddk/19/vampires-bite"
 },
 "vampire's kiss": {
 "art": "front/9/7/974bf8cc-4259-48cc-8e7f-1580bb010d3f.jpg?1783924846",
