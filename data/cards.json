@@ -25,6 +25,17 @@
 "type_line": "Creature — Goblin Guest",
 "uri": "https://scryfall.com/card/unf/107m/name-sticker-goblin"
 },
+"50a16634-ebf7-477f-ad6f-23332599f838": {
+"art": null,
+"artist": null,
+"cmc": 0,
+"colors": "",
+"img": null,
+"mana": "",
+"missing": true,
+"name": "50a16634-ebf7-477f-ad6f-23332599f838",
+"type": "Other"
+},
 "70,000 light-years from home": {
 "art": "front/0/2/02080f42-863a-471b-992b-67e35ef1b7b7.jpg?1786005780",
 "artist": "Ariel Orea",
@@ -52763,6 +52774,19 @@
 "type": "Creature",
 "type_line": "Creature — Nightmare Demon",
 "uri": "https://scryfall.com/card/mkc/128/doom-whisperer"
+},
+"doom's servo-guards": {
+"art": "front/f/0/f0f35123-a6c2-4887-aa1f-8812c599dc33.jpg?1783903106",
+"artist": "Lixin Yin",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/f/0/f0f35123-a6c2-4887-aa1f-8812c599dc33.jpg?1783903106",
+"mana": "{1}{B}",
+"name": "Doom's Servo-Guards",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Artifact Creature — Robot Villain",
+"uri": "https://scryfall.com/card/msc/535/dooms-servo-guards"
 },
 "doom's time platform": {
 "art": "front/6/f/6f7935d1-d588-40ca-804f-bac56d986d74.jpg?1783903262",
