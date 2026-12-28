@@ -8380,6 +8380,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/otc/13/arcane-heist"
 },
+"arcane investigator": {
+"art": "front/d/c/dc457520-9947-4f65-bbe7-9b95bd2c23af.jpg?1783926518",
+"artist": "Bram Sels",
+"cmc": 2.0,
+"colors": "U",
+"img": "front/d/c/dc457520-9947-4f65-bbe7-9b95bd2c23af.jpg?1783926518",
+"mana": "{1}{U}",
+"name": "Arcane Investigator",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Elf Wizard",
+"uri": "https://scryfall.com/card/afr/46/arcane-investigator"
+},
 "arcane laboratory": {
 "art": "front/f/9/f9e3bcd7-60f8-472a-ada0-c3147cf06588.jpg?1783945556",
 "artist": "Brian Snõddy",
@@ -74407,6 +74420,19 @@
 "type_line": "Creature — Human Rogue",
 "uri": "https://scryfall.com/card/aer/60/fourth-bridge-prowler"
 },
+"fractal anomaly": {
+"art": "front/e/1/e1975a61-aef0-49a6-a6d6-c3a37e2e2b22.jpg?1783903693",
+"artist": "Steve Ellis",
+"cmc": 1.0,
+"colors": "U",
+"img": "front/e/1/e1975a61-aef0-49a6-a6d6-c3a37e2e2b22.jpg?1783903693",
+"mana": "{U}",
+"name": "Fractal Anomaly",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/sos/50/fractal-anomaly"
+},
 "fractal harness": {
 "art": "front/8/d/8d196dcf-80bc-4a0a-83c9-ae87da5e74bf.jpg?1783903766",
 "artist": "Yeong-Hao Han",
@@ -87640,6 +87666,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — El-Aurian Advisor",
 "uri": "https://scryfall.com/card/trc/17/guinan-ancient-advisor"
+},
+"gulf squid": {
+"art": "front/b/f/bf424982-a0ab-4db9-8889-f3cef10966c6.jpg?1783945792",
+"artist": "Wayne England",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/b/f/bf424982-a0ab-4db9-8889-f3cef10966c6.jpg?1783945792",
+"mana": "{3}{U}",
+"name": "Gulf Squid",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Squid Beast",
+"uri": "https://scryfall.com/card/pcy/35/gulf-squid"
 },
 "gulping scraptrap": {
 "art": "front/2/8/28f48394-c6aa-4453-954a-68195d9bd6ea.jpg?1783918045",
@@ -137089,6 +137128,19 @@
 "type_line": "Land",
 "uri": "https://scryfall.com/card/ody/322/nomad-stadium"
 },
+"nomadic elf": {
+"art": "front/f/c/fc4a26f7-36df-4018-8dab-a1294c36b0f0.jpg?1783942023",
+"artist": "D. J. Cleland-Hura",
+"cmc": 2.0,
+"colors": "G",
+"img": "front/f/c/fc4a26f7-36df-4018-8dab-a1294c36b0f0.jpg?1783942023",
+"mana": "{1}{G}",
+"name": "Nomadic Elf",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Elf Nomad",
+"uri": "https://scryfall.com/card/dde/38/nomadic-elf"
+},
 "nomads en-kor": {
 "art": "front/4/8/48ed076a-909f-4ef0-b85e-a1935b1c2827.jpg?1783938507",
 "artist": "Val Mayerik",
@@ -167272,6 +167324,19 @@
 "type": "Land",
 "type_line": "Artifact Land",
 "uri": "https://scryfall.com/card/eoc/175/rustvale-bridge"
+},
+"rustvine cultivator": {
+"art": "front/6/b/6b71fd8f-e688-4210-bc5b-a3f19b5b3497.jpg?1783918010",
+"artist": "Lauren K. Cannon",
+"cmc": 1.0,
+"colors": "G",
+"img": "front/6/b/6b71fd8f-e688-4210-bc5b-a3f19b5b3497.jpg?1783918010",
+"mana": "{G}",
+"name": "Rustvine Cultivator",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Phyrexian Elf Druid",
+"uri": "https://scryfall.com/card/one/181/rustvine-cultivator"
 },
 "ruthless disposal": {
 "art": "front/f/e/fe81c78f-e3e2-4513-9711-896e6a1e6aba.jpg?1783937476",
@@ -222598,6 +222663,19 @@
 "type": "Creature",
 "type_line": "Legendary Creature — Dwarf Warlock",
 "uri": "https://scryfall.com/card/otc/8/vihaan-goldwaker"
+},
+"vile consumption": {
+"art": "front/7/f/7f7e5716-77f3-45d2-a40a-f5bf500f6ad7.jpg?1783945653",
+"artist": "Heather Hudson",
+"cmc": 3.0,
+"colors": "BU",
+"img": "front/7/f/7f7e5716-77f3-45d2-a40a-f5bf500f6ad7.jpg?1783945653",
+"mana": "{1}{U}{B}",
+"name": "Vile Consumption",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/inv/285/vile-consumption"
 },
 "vile deacon": {
 "art": "front/b/2/b2641bd5-c845-47a1-8038-bb28b06f896e.jpg?1783944910",
