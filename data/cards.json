@@ -44598,6 +44598,19 @@
 "type_line": "Creature — Human Rogue",
 "uri": "https://scryfall.com/card/jou/36/daring-thief"
 },
+"daring thunder-thief": {
+"art": "front/b/4/b41a2bf7-248c-4f8b-92ec-3010d276cb59.jpg?1783911848",
+"artist": "Inkognit",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/b/4/b41a2bf7-248c-4f8b-92ec-3010d276cb59.jpg?1783911848",
+"mana": "{3}{U}",
+"name": "Daring Thunder-Thief",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Turtle Rogue",
+"uri": "https://scryfall.com/card/otj/41/daring-thunder-thief"
+},
 "daring waverider": {
 "art": "front/1/9/19422406-0c1a-497e-bed1-708bc556491a.jpg?1783910852",
 "artist": "Wisnu Tan",
@@ -60523,6 +60536,19 @@
 "type_line": "Creature — Mouse Warrior",
 "uri": "https://scryfall.com/card/blb/133/emberheart-challenger"
 },
+"embermage goblin": {
+"art": "front/f/5/f50f60a8-e99a-4891-b474-a21abee38970.jpg?1783945057",
+"artist": "Pete Venters",
+"cmc": 4.0,
+"colors": "R",
+"img": "front/f/5/f50f60a8-e99a-4891-b474-a21abee38970.jpg?1783945057",
+"mana": "{3}{R}",
+"name": "Embermage Goblin",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Goblin Wizard",
+"uri": "https://scryfall.com/card/ons/200/embermage-goblin"
+},
 "emberwilde captain": {
 "art": "front/3/6/362850cd-d33c-4f61-9b3a-5de748adee7c.jpg?1783928816",
 "artist": "Tyler Walpole",
@@ -67165,6 +67191,19 @@
 "type": "Creature",
 "type_line": "Creature — Angel",
 "uri": "https://scryfall.com/card/a25/91/fallen-angel"
+},
+"fallen askari": {
+"art": "front/a/9/a99c4859-038b-4dd0-80d0-28a881f4a564.jpg?1783939290",
+"artist": "Adrian Smith",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/a/9/a99c4859-038b-4dd0-80d0-28a881f4a564.jpg?1783939290",
+"mana": "{1}{B}",
+"name": "Fallen Askari",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Knight",
+"uri": "https://scryfall.com/card/vma/119/fallen-askari"
 },
 "fallen ideal": {
 "art": "front/f/5/f54acc9f-d128-49d4-b1a9-47a7ece13833.jpg?1783903820",
@@ -84898,6 +84937,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/cmm/823/grasp-of-fate"
 },
+"grasping dunes": {
+"art": "front/a/8/a8fcc939-6a31-4fb3-abe7-7663b85868dd.jpg?1783936446",
+"artist": "Daarken",
+"cmc": 0,
+"colors": "",
+"img": "front/a/8/a8fcc939-6a31-4fb3-abe7-7663b85868dd.jpg?1783936446",
+"mana": "",
+"name": "Grasping Dunes",
+"rarity": "uncommon",
+"type": "Land",
+"type_line": "Land — Desert",
+"uri": "https://scryfall.com/card/akh/244/grasping-dunes"
+},
 "grasping scoundrel": {
 "art": "front/9/f/9fd574a9-2034-402c-9fd6-83c4b9db83d1.jpg?1783934477",
 "artist": "Steve Prescott",
@@ -95102,6 +95154,19 @@
 "type": "Creature",
 "type_line": "Creature — Ogre Rogue Detective",
 "uri": "https://scryfall.com/card/big/10/hostile-investigator"
+},
+"hostile negotiations": {
+"art": "front/f/8/f827a9a0-7b72-49e2-85fa-adcce1e8fdda.jpg?1783920085",
+"artist": "David Auden Nash",
+"cmc": 4.0,
+"colors": "B",
+"img": "front/f/8/f827a9a0-7b72-49e2-85fa-adcce1e8fdda.jpg?1783920085",
+"mana": "{3}{B}",
+"name": "Hostile Negotiations",
+"rarity": "rare",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/bro/105/hostile-negotiations"
 },
 "hostility": {
 "art": "front/9/b/9b54945a-d355-40fd-b1fd-9ecb2d696de5.jpg?1783934741",
@@ -117916,6 +117981,19 @@
 "type_line": "Artifact",
 "uri": "https://scryfall.com/card/tpr/225/lotus-petal"
 },
+"lotus ring": {
+"art": "front/0/2/02267717-66e0-41f7-8009-75586a4aa4be.jpg?1783911995",
+"artist": "Alayna Danner",
+"cmc": 3.0,
+"colors": "",
+"img": "front/0/2/02267717-66e0-41f7-8009-75586a4aa4be.jpg?1783911995",
+"mana": "{3}",
+"name": "Lotus Ring",
+"rarity": "mythic",
+"type": "Artifact",
+"type_line": "Artifact — Equipment",
+"uri": "https://scryfall.com/card/big/24/lotus-ring"
+},
 "lotus vale": {
 "art": "front/2/e/2e5cd12a-2a07-44a8-8eac-de00d26fe9e3.jpg?1783946708",
 "artist": "John Avon",
@@ -128899,6 +128977,19 @@
 "type_line": "Artifact — Vehicle",
 "uri": "https://scryfall.com/card/otj/245/mobile-homestead"
 },
+"mobilization": {
+"art": "front/f/c/fc25a245-4d47-45fe-82ae-4e0ecd4ed34e.jpg?1783938857",
+"artist": "Carl Critchlow",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/f/c/fc25a245-4d47-45fe-82ae-4e0ecd4ed34e.jpg?1783938857",
+"mana": "{2}{W}",
+"name": "Mobilization",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/c14/81/mobilization"
+},
 "mobilize": {
 "art": "front/9/7/9712ecaa-4059-44ba-98b7-07bfe7411b5b.jpg?1783946805",
 "artist": "Rebecca Guay",
@@ -134423,6 +134514,19 @@
 "type": "Artifact",
 "type_line": "Legendary Artifact",
 "uri": "https://scryfall.com/card/hoc/12/necklace-of-girion"
+},
+"necratog": {
+"art": "front/f/b/fb19c519-c09a-44a0-8d4b-ab6c15dabdef.jpg?1783946733",
+"artist": "Bryan Talbot",
+"cmc": 3.0,
+"colors": "B",
+"img": "front/f/b/fb19c519-c09a-44a0-8d4b-ab6c15dabdef.jpg?1783946733",
+"mana": "{1}{B}{B}",
+"name": "Necratog",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Creature — Atog",
+"uri": "https://scryfall.com/card/wth/76/necratog"
 },
 "necravolver": {
 "art": "front/2/3/232c32d9-9b0c-458d-b1b3-e4219bd34c82.jpg?1783945348",
@@ -142419,6 +142523,19 @@
 "type_line": "Land",
 "uri": "https://scryfall.com/card/spm/182/oscorp-industries"
 },
+"oscorp research team": {
+"art": "front/a/8/a800ffb4-0c48-41eb-b221-cf1d855131d9.jpg?1783905350",
+"artist": "Gal Or",
+"cmc": 4.0,
+"colors": "U",
+"img": "front/a/8/a800ffb4-0c48-41eb-b221-cf1d855131d9.jpg?1783905350",
+"mana": "{3}{U}",
+"name": "Oscorp Research Team",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Human Scientist",
+"uri": "https://scryfall.com/card/spm/40/oscorp-research-team"
+},
 "osgood, operation double": {
 "art": "front/d/1/d180a882-84d9-4e38-8aed-1fc6ecd1df72.jpg?1783914609",
 "artist": "Justyna Dura",
@@ -146760,6 +146877,19 @@
 "type": "Enchantment",
 "type_line": "Enchantment — Aura",
 "uri": "https://scryfall.com/card/me4/56/phantasmal-terrain"
+},
+"phantom blade": {
+"art": "front/e/c/ec5ec61b-5393-422b-b021-46b80bb42ac4.jpg?1783910980",
+"artist": "Craig J Spearing",
+"cmc": 5.0,
+"colors": "B",
+"img": "front/e/c/ec5ec61b-5393-422b-b021-46b80bb42ac4.jpg?1783910980",
+"mana": "{4}{B}",
+"name": "Phantom Blade",
+"rarity": "uncommon",
+"type": "Artifact",
+"type_line": "Artifact — Equipment",
+"uri": "https://scryfall.com/card/acr/29/phantom-blade"
 },
 "phantom centaur": {
 "art": "front/c/4/c421c2f1-2137-41bd-9a89-74d8a76fb5c5.jpg?1783945109",
