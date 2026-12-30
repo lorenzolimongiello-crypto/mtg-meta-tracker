@@ -63851,6 +63851,19 @@
 "type_line": "Artifact Creature — Wizard",
 "uri": "https://scryfall.com/card/eoc/136/etched-oracle"
 },
+"etched slith": {
+"art": "front/4/2/428e255d-bdda-4265-91cf-d02962e818e4.jpg?1783911281",
+"artist": "Allen Williams",
+"cmc": 2.0,
+"colors": "B",
+"img": "front/4/2/428e255d-bdda-4265-91cf-d02962e818e4.jpg?1783911281",
+"mana": "{1}{B}",
+"name": "Etched Slith",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Artifact Creature — Phyrexian Slith",
+"uri": "https://scryfall.com/card/mh3/91/etched-slith"
+},
 "etchings of the chosen": {
 "art": "front/4/9/496e4759-9d6b-42fa-833c-1fff2c9d03f2.jpg?1783913851",
 "artist": "Chuck Lukacs",
