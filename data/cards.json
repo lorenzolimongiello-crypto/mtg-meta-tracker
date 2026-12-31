@@ -52567,6 +52567,19 @@
 "type_line": "Legendary Creature — Human Doctor Hero",
 "uri": "https://scryfall.com/card/msc/591/doctor-strange-surgeon"
 },
+"dodecapod": {
+"art": "front/1/5/156afb5a-df38-4555-b59b-f3fa64ce5bff.jpg?1783918416",
+"artist": "John Howe",
+"cmc": 4.0,
+"colors": "",
+"img": "front/1/5/156afb5a-df38-4555-b59b-f3fa64ce5bff.jpg?1783918416",
+"mana": "{4}",
+"name": "Dodecapod",
+"rarity": "uncommon",
+"type": "Creature",
+"type_line": "Artifact Creature — Golem",
+"uri": "https://scryfall.com/card/dmr/220/dodecapod"
+},
 "does machines": {
 "art": "front/9/8/989da63a-2cbd-41a9-9bbb-99f4ad1c6a25.jpg?1783904118",
 "artist": "Aeron Ng",
@@ -164205,6 +164218,19 @@
 "type_line": "Sorcery",
 "uri": "https://scryfall.com/card/ltr/220/ringsight"
 },
+"ringwraiths": {
+"art": "front/2/a/2a8495c3-96cf-40ab-b68a-1b5711b7659e.jpg?1783916220",
+"artist": "Warren Mahy",
+"cmc": 6.0,
+"colors": "B",
+"img": "front/2/a/2a8495c3-96cf-40ab-b68a-1b5711b7659e.jpg?1783916220",
+"mana": "{4}{B}{B}",
+"name": "Ringwraiths",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Wraith Knight",
+"uri": "https://scryfall.com/card/ltr/284/ringwraiths"
+},
 "rinoa, angel wing": {
 "art": "front/7/6/76a9b08e-53f7-48d7-a024-3e2bf2318391.jpg?1783904654",
 "artist": "Lius Lasahido",
@@ -176762,6 +176788,19 @@
 "type": "Creature",
 "type_line": "Creature — Human Wizard",
 "uri": "https://scryfall.com/card/otc/240/shadowmage-infiltrator"
+},
+"shadows' verdict": {
+"art": "front/5/2/52470883-b44d-415b-9324-8074e66f79ae.jpg?1783929366",
+"artist": "Lius Lasahido",
+"cmc": 5.0,
+"colors": "B",
+"img": "front/5/2/52470883-b44d-415b-9324-8074e66f79ae.jpg?1783929366",
+"mana": "{3}{B}{B}",
+"name": "Shadows' Verdict",
+"rarity": "rare",
+"type": "Sorcery",
+"type_line": "Sorcery",
+"uri": "https://scryfall.com/card/znr/124/shadows-verdict"
 },
 "shadowspear": {
 "art": "front/9/3/939c6e19-4b27-4023-bb9c-ae440f91e21c.jpg?1783931515",
