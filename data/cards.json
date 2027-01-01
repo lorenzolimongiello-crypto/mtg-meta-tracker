@@ -192322,6 +192322,19 @@
 "type_line": "Enchantment",
 "uri": "https://scryfall.com/card/blb/194/stocking-the-pantry"
 },
+"stockpiling celebrant": {
+"art": "front/0/2/0214ebc6-c59f-4170-8dd2-ce07caa6e6ad.jpg?1783915126",
+"artist": "Raluca Marinescu",
+"cmc": 3.0,
+"colors": "W",
+"img": "front/0/2/0214ebc6-c59f-4170-8dd2-ce07caa6e6ad.jpg?1783915126",
+"mana": "{2}{W}",
+"name": "Stockpiling Celebrant",
+"rarity": "common",
+"type": "Creature",
+"type_line": "Creature — Dwarf Knight",
+"uri": "https://scryfall.com/card/woe/32/stockpiling-celebrant"
+},
 "stoic angel": {
 "art": "front/3/7/37fd303a-0a51-4931-9735-704ce8179a98.jpg?1783936607",
 "artist": "Volkan Baǵa",
