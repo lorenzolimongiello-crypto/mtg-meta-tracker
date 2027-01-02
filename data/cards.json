@@ -125974,6 +125974,19 @@
 "type_line": "Instant",
 "uri": "https://scryfall.com/card/ecl/182/midnight-tilling"
 },
+"midsummer revel": {
+"art": "front/b/4/b40a7f65-10fe-4ce5-ad1c-be53a635d7a9.jpg?1783946311",
+"artist": "Steve Firchow",
+"cmc": 5.0,
+"colors": "G",
+"img": "front/b/4/b40a7f65-10fe-4ce5-ad1c-be53a635d7a9.jpg?1783946311",
+"mana": "{3}{G}{G}",
+"name": "Midsummer Revel",
+"rarity": "rare",
+"type": "Enchantment",
+"type_line": "Enchantment",
+"uri": "https://scryfall.com/card/usg/268/midsummer-revel"
+},
 "might of oaks": {
 "art": "front/4/3/438a324b-cf3e-4a0f-95c4-cd548586f7e5.jpg?1783942360",
 "artist": "Jeremy Jarvis",
@@ -156185,6 +156198,19 @@
 "type": "Creature",
 "type_line": "Creature — Rhino Warrior",
 "uri": "https://scryfall.com/card/otj/175/railway-brawler"
+},
+"rain of blades": {
+"art": "front/f/3/f3bd6ca4-c4ed-41c3-834c-23e0c1741b72.jpg?1783940514",
+"artist": "Rob Alexander",
+"cmc": 1.0,
+"colors": "W",
+"img": "front/f/3/f3bd6ca4-c4ed-41c3-834c-23e0c1741b72.jpg?1783940514",
+"mana": "{W}",
+"name": "Rain of Blades",
+"rarity": "uncommon",
+"type": "Instant",
+"type_line": "Instant",
+"uri": "https://scryfall.com/card/m13/28/rain-of-blades"
 },
 "rain of embers": {
 "art": "front/2/d/2d5391a9-6c30-4f9b-b746-a4427a3e63fc.jpg?1783943648",
@@ -209845,6 +209871,19 @@
 "type": "Creature",
 "type_line": "Creature — Dinosaur",
 "uri": "https://scryfall.com/card/j25/726/thundering-spineback"
+},
+"thunderkin awakener": {
+"art": "front/2/8/289b649b-c93a-44ad-bdd6-866f8b2f1bc2.jpg?1783932968",
+"artist": "Yongjae Choi",
+"cmc": 2.0,
+"colors": "R",
+"img": "front/2/8/289b649b-c93a-44ad-bdd6-866f8b2f1bc2.jpg?1783932968",
+"mana": "{1}{R}",
+"name": "Thunderkin Awakener",
+"rarity": "rare",
+"type": "Creature",
+"type_line": "Creature — Elemental Shaman",
+"uri": "https://scryfall.com/card/m20/162/thunderkin-awakener"
 },
 "thundermane dragon": {
 "art": "front/7/c/7ca93b31-d6ec-4265-b2ff-d46090086f07.jpg?1783907172",
